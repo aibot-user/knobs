@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knobs: learn AI by turning its knobs</title>
+<meta name="description" content="Free, interactive labs on how AI works, from one neuron to a tiny GPT. Every model trains live in your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="src/theme.js"></script>
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<header class="bar"><button id="menu" type="button" aria-expanded="false" aria-controls="course">Labs</button><a class="brand" href="#/"><img src="icon.svg" alt="" width="22" height="22">Knobs</a><button id="theme" type="button">Dark theme</button></header>
+<nav id="course" aria-label="Course"></nav>
+<main id="main"></main>
+<noscript>Knobs trains models in your browser, so it needs JavaScript.</noscript>
+</body>
+</html>
