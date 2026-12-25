@@ -6,7 +6,7 @@
 - [x] 4. Browser test: mount, move every control, phone width, dark theme, unmount (R6.2)
 - [x] 5. Labs, in parallel. Each owns `src/labs/<id>.js` and `test/<id>.test.js` only.
 - [x] 6. Independent review: correctness of teaching, then visual
-- [ ] 7. CI, publish, check the live site
+- [x] 7. CI, publish, check the live site
 
 ## Definition of done for a lab
 1. Follows the contract in design.md and the pattern in `network.js`.

@@ -16,7 +16,9 @@ function home() {
       el('p', {}, `${labs.length} labs, from one neuron to a tiny GPT. The models train here, in your browser, while you change them.`),
       el('p', { class: 'buttons' }, el('a', { class: 'button primary', href: `#/${labs[0].id}` }, 'Start with one neuron'), el('a', { class: 'button', href: '#/transformer' }, 'Jump to the transformer'))), cv),
     ...groups.map((g) => el('section', { class: 'track' }, el('div', {}, el('h2', {}, g.title), el('p', {}, g.blurb)),
-      el('ol', {}, g.labs.map((l) => { const d = doneCount(l.id); return el('li', {}, el('a', { href: `#/${l.id}` }, el('strong', {}, l.title), el('span', {}, l.line), d ? el('small', {}, `${d} done`) : null)); })))));
+      el('ol', {}, g.labs.map((l) => { const d = doneCount(l.id); return el('li', {}, el('a', { href: `#/${l.id}` }, el('strong', {}, l.title), el('span', {}, l.line), d ? el('small', {}, `${d} done`) : null)); })))),
+    el('section', { class: 'track' }, el('div', {}, el('h2', {}, 'Read the research'), el('p', {}, 'What 2026 papers say about context and memory for AI agents, with four small tests you can rerun.')),
+      el('ol', {}, el('li', {}, el('a', { href: 'paper/' }, el('strong', {}, 'Keep the record, date the facts'), el('span', {}, 'A survey of 2026 research, about 20 minutes'))))));
   dropHero = hero(cv);
 }
 

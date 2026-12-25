@@ -2,9 +2,9 @@
 body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-width:44rem;margin:0 auto;padding:3rem 1.2rem 5rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .6rem}h2{font-size:1.35rem;margin:2.6rem 0 .6rem}h3{font-size:1.08rem;margin:1.8rem 0 .4rem}a{color:#1f5a96}.c a{text-decoration:none}.c{font-size:.86em}
 .t{overflow-x:auto;margin:1.2rem 0}table{border-collapse:collapse;font:14px/1.45 system-ui,sans-serif;width:100%}th,td{padding:.4rem .6rem;text-align:left;border-bottom:1px solid #ddd;vertical-align:top}th{border-bottom:2px solid #444}figure{margin:1.5rem 0}figure svg{width:100%;height:auto}figcaption{font:14px/1.45 system-ui,sans-serif;color:#555}.refs{font-size:.86rem;line-height:1.45}.refs li{margin:.35rem 0;overflow-wrap:anywhere}.abstract{border-left:3px solid #2563a8;padding:.1rem 1.1rem;margin:1.6rem 0;background:#f6f8fa}code{font-size:.86em}
 @media print{body{font-size:10.5pt;max-width:none;padding:0}h2,h3{break-after:avoid}figure,tr{break-inside:avoid}@page{size:A4;margin:20mm 18mm}}</style></head><body><h1 id="keep-the-record-date-the-facts-context-and-memory-for-llm-agents-in-2026">Keep the record, date the facts: context and memory for LLM agents in 2026</h1>
-<p><em>Draft 1, 25 December 2026. A survey with four small tests, from the <a href="https://aibot-user.github.io/knobs/">Knobs</a> project. Written and run by an AI system (Claude) at a person’s request; no human expert has reviewed it yet.</em></p>
+<p><em>Draft 2, 25 December 2026. A survey with four small tests, from the <a href="https://aibot-user.github.io/knobs/">Knobs</a> project. Written and run by an AI system (Claude) at a person’s request; no human expert has reviewed it yet.</em></p>
 <div class="abstract">
-<p><strong>Abstract.</strong> We screened 3,812 arXiv papers from 2026 on context and memory for language models, kept 2,934, and read 94 closely. Three messages recur. Keep the original record, because rewriting memory loses things nobody knew they would need. Trim before summarising. Treat memory as something that expires and can be attacked. We then ran four small tests. With 400 tokens of memory, a small model scored 80% from a running summary, 88% from keyword search and 91% from notes plus search, but each failed on <em>different</em> questions: summaries kept 8% of overwritten values, and search answered 16% of two-step questions. When a file was older than a saved memory, two Claude models almost always trusted the outdated file unless entries carried dates; with dates they were always right. Two of our four predictions failed, one test is unfinished, and all data are synthetic.</p>
+<p><strong>Abstract.</strong> We screened 3,812 arXiv papers from 2026 on context and memory for language models, kept 2,934, and read 94 closely. Three messages recur. Keep the original record, because rewriting memory loses things nobody knew they would need. Trim before summarising. Treat memory as something that expires and can be attacked. We then ran four small tests. With 400 tokens of memory, each strategy failed on <em>different</em> questions: running summaries by two Claude models kept 8% and 0% of overwritten values, while keyword search answered 16% and 13% of two-step questions. The stronger model lost nothing when told to keep a ledger of facts with their earlier values. When a file was older than a saved memory, two Claude models almost always trusted the outdated file unless entries carried dates; with dates they were always right. The smaller model’s accuracy fell from about 99% to 59% as a log grew from 2,000 to 64,000 tokens. All 34 times it named the wrong current holder of a badge, it named an earlier one. Of four sets of predictions, one held, one failed and two were mixed. All data are synthetic.</p>
 </div>
 <h2 id="why-this-survey">1. Why this survey</h2>
 <p>An agent’s context window is what it can see now; its memory is what it can bring back later. Earlier work showed that models use the middle of long inputs poorly <span class="c">[<a href="#ref-1">1</a>]</span>, proposed managing memory like an operating system <span class="c">[<a href="#ref-2">2</a>]</span>, and built the conversation benchmarks still used today <span class="c">[<a href="#ref-3">3</a>, <a href="#ref-4">4</a>]</span>. Surveys of agent memory already exist <span class="c">[<a href="#ref-5">5</a>, <a href="#ref-6">6</a>]</span>. We add a logged search over one year, a check of each citation against its source, and small tests anyone can rerun.</p>
@@ -12,7 +12,7 @@ body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-widt
 <p><strong>Search.</strong> Fourteen logged arXiv queries returned 3,812 unique papers. One query stopped at its cap, 25 records short.</p>
 <p><strong>Screening.</strong> Claude Haiku 5.5 judged every title and abstract. Sonnet 5.6 independently judged a random 200. They agreed on inclusion for 91.5% (kappa 0.79) and on theme for 84% (kappa 0.81). Haiku was the more generous, so 2,934 is probably somewhat high.</p>
 <p><strong>Reading.</strong> For each of 12 themes we chose the four most cited papers and the four most cited since September, 96 in all; two had no readable web version. Sonnet read the rest, and for 28 long papers it saw only the first 110,000 characters. All 454 supporting quotations were found word for word in their papers. As a control, none matched after one word was changed.</p>
-<p><strong>Citations.</strong> A strict checker compared each citation in section 3 with excerpts of its paper. The first pass flagged 22 of 45; we corrected those, checked again and corrected the rest.</p>
+<p><strong>Citations.</strong> A strict checker compared each citation in section 3 with excerpts of its paper. The first pass flagged 22 of 45; we corrected those and checked again until 49 of 51 were supported from the excerpts, and we confirmed the last two in the full papers.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Included papers per month" font-family="system-ui,sans-serif" font-size="12"><rect width="640" height="230" fill="#fff"/><text x="40" y="18" font-weight="600" fill="#222">Included papers by month of first submission, 2026</text><rect x="44.0" y="140.1" width="41.2" height="55.9" fill="#2563a8"/><text x="64.6" y="135.1" text-anchor="middle" fill="#444">144</text><text x="64.6" y="213" text-anchor="middle" fill="#666">Jan</text><rect x="93.2" y="136.6" width="41.2" height="59.4" fill="#2563a8"/><text x="113.7" y="131.6" text-anchor="middle" fill="#444">153</text><text x="113.7" y="213" text-anchor="middle" fill="#666">Feb</text><rect x="142.3" y="121.0" width="41.2" height="75.0" fill="#2563a8"/><text x="162.9" y="116.0" text-anchor="middle" fill="#444">193</text><text x="162.9" y="213" text-anchor="middle" fill="#666">Mar</text><rect x="191.5" y="112.5" width="41.2" height="83.5" fill="#2563a8"/><text x="212.1" y="107.5" text-anchor="middle" fill="#444">215</text><text x="212.1" y="213" text-anchor="middle" fill="#666">Apr</text><rect x="240.7" y="77.9" width="41.2" height="118.1" fill="#2563a8"/><text x="261.2" y="72.9" text-anchor="middle" fill="#444">304</text><text x="261.2" y="213" text-anchor="middle" fill="#666">May</text><rect x="289.8" y="85.7" width="41.2" height="110.3" fill="#2563a8"/><text x="310.4" y="80.7" text-anchor="middle" fill="#444">284</text><text x="310.4" y="213" text-anchor="middle" fill="#666">Jun</text><rect x="339.0" y="114.4" width="41.2" height="81.6" fill="#2563a8"/><text x="359.6" y="109.4" text-anchor="middle" fill="#444">210</text><text x="359.6" y="213" text-anchor="middle" fill="#666">Jul</text><rect x="388.2" y="95.0" width="41.2" height="101.0" fill="#2563a8"/><text x="408.7" y="90.0" text-anchor="middle" fill="#444">260</text><text x="408.7" y="213" text-anchor="middle" fill="#666">Aug</text><rect x="437.3" y="77.1" width="41.2" height="118.9" fill="#2563a8"/><text x="457.9" y="72.1" text-anchor="middle" fill="#444">306</text><text x="457.9" y="213" text-anchor="middle" fill="#666">Sep</text><rect x="486.5" y="48.0" width="41.2" height="148.0" fill="#2563a8"/><text x="507.1" y="43.0" text-anchor="middle" fill="#444">381</text><text x="507.1" y="213" text-anchor="middle" fill="#666">Oct</text><rect x="535.7" y="94.6" width="41.2" height="101.4" fill="#2563a8"/><text x="556.2" y="89.6" text-anchor="middle" fill="#444">261</text><text x="556.2" y="213" text-anchor="middle" fill="#666">Nov</text><rect x="584.8" y="109.4" width="41.2" height="86.6" fill="#2563a8"/><text x="605.4" y="104.4" text-anchor="middle" fill="#444">223</text><text x="605.4" y="213" text-anchor="middle" fill="#666">Dec</text></svg><figcaption>Figure 1. Papers judged relevant, by month. December is incomplete.</figcaption></figure>
 <h2 id="what-the-2026-papers-say">3. What the 2026 papers say</h2>
 <p>We group the evidence by the decision a builder has to make. Each subsection ends with how strong we think the evidence is. Most of these papers are preprints, and many compare systems without error bars, so a single result should be read as a lead, not a fact.</p>
@@ -53,15 +53,24 @@ body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-widt
 <p>Those last two disagree on how much harnesses matter. One studied recall over chat logs and the other studied coding, and the second did find specific pairings with real effects. We read them together as: test your own combination, and run it more than once.</p>
 <p>A smaller but frequent problem is the paper itself. While reading we noted cases where the text and the tables disagreed, where settings were tuned on the evaluation set, or where baselines were copied from other papers. We list what we noticed for every paper in the <a href="https://github.com/aibot-user/knobs/blob/main/research/corpus/notes.json">reading notes</a>.</p>
 <h2 id="four-small-tests">4. Four small tests</h2>
-<p>Predictions and analysis code were committed before the main results. Answers are scored by exact match. Brackets show 95% intervals over whole histories. A usage limit cut the runs short, and we say where.</p>
+<p>Predictions and analysis code were committed before the main results. Answers are scored by exact match. Brackets show 95% intervals over whole histories. Usage limits interrupted the runs and made us cut sample sizes; the protocol records each change.</p>
 <h3 id="same-history-same-budget-what-should-memory-be">4.1 Same history, same budget: what should memory be?</h3>
-<p>Haiku 5.5 answered 187 questions about 12 invented project logs of about 10,000 tokens each.</p>
+<p>Two models answered questions about invented project logs of about 10,000 tokens each: Haiku 5.5 on 12 logs (187 questions) and Sonnet 5.6 on 5 logs (78 questions).</p>
 <div class="t"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
 <thead>
 <tr>
 <th>Memory</th>
-<th>400 tokens</th>
-<th>1,500 tokens</th>
+<th>Haiku, 400 tokens</th>
+<th>Haiku, 1,500</th>
+<th>Sonnet, 400 tokens</th>
+<th>Sonnet, 1,500</th>
 </tr>
 </thead>
 <tbody>
@@ -69,36 +78,55 @@ body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-widt
 <td>Most recent sessions</td>
 <td>22% [20–24]</td>
 <td>29% [27–32]</td>
+<td>23% [20–26]</td>
+<td>31% [27–36]</td>
 </tr>
 <tr>
 <td>Running summary</td>
 <td>80% [76–84]</td>
 <td>94% [88–98]</td>
+<td>81% [80–81]</td>
+<td>85% [81–92]</td>
 </tr>
 <tr>
 <td>Ledger of facts</td>
 <td>86% [80–91]</td>
 <td>95% [91–98]</td>
+<td>100%</td>
+<td>100%</td>
 </tr>
 <tr>
 <td>Keyword search over the log</td>
 <td>88% [84–91]</td>
 <td>93% [89–96]</td>
+<td>87% [82–92]</td>
+<td>94% [86–100]</td>
 </tr>
 <tr>
 <td>Ledger + search</td>
 <td>91% [87–95]</td>
 <td>97% [94–99]</td>
+<td>100%</td>
+<td>99% [96–100]</td>
 </tr>
 <tr>
 <td>Whole log (no limit)</td>
 <td>99% [98–100]</td>
 <td></td>
+<td>100%</td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>The average hides the useful part. At 400 tokens:</p>
+<p>The average hides the useful part. At 400 tokens, Haiku / Sonnet:</p>
 <div class="t"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
 <thead>
 <tr>
 <th>Question</th>
@@ -111,79 +139,141 @@ body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-widt
 <tbody>
 <tr>
 <td>Unchanged or current value</td>
-<td>100%</td>
-<td>100%</td>
-<td>100%</td>
-<td>100%</td>
+<td>100 / 100%</td>
+<td>100 / 100%</td>
+<td>100 / 100%</td>
+<td>100 / 100%</td>
 </tr>
 <tr>
 <td>First value, since overwritten</td>
-<td><strong>8%</strong></td>
-<td>36%</td>
-<td>81%</td>
-<td>69%</td>
+<td><strong>8 / 0%</strong></td>
+<td>36 / 100%</td>
+<td>81 / 80%</td>
+<td>69 / 100%</td>
 </tr>
 <tr>
 <td>Count of events</td>
-<td>79%</td>
-<td>83%</td>
-<td>100%</td>
-<td>92%</td>
+<td>79 / 100%</td>
+<td>83 / 100%</td>
+<td>100 / 100%</td>
+<td>92 / 100%</td>
 </tr>
 <tr>
 <td>Two-step question</td>
-<td>100%</td>
-<td>100%</td>
-<td><strong>16%</strong></td>
-<td>79%</td>
+<td>100 / 100%</td>
+<td>100 / 100%</td>
+<td><strong>16 / 13%</strong></td>
+<td>79 / 100%</td>
 </tr>
 </tbody>
 </table></div>
-<p>Summaries forget history. Search cannot follow a link it was not asked about. Combining them beat search alone by 3.2 points [0.4–5.9] and the ledger alone by 5.3 [0.4–10.6].</p>
+<p>Three things follow. <strong>Summaries forget history</strong>, and a stronger model does not help: Sonnet’s summaries dropped every overwritten value we asked about. <strong>Search cannot follow a link it was not asked about</strong>, whichever model reads the results. And <strong>what you ask the model to write down matters more than the budget</strong>: the ledger instruction, which asks for earlier values by name, beat a plain summary by 19 points for Sonnet [18.8–19.8]. For Haiku that difference is unclear (5.8 points [−1.7 to 13.6]), but adding search to its ledger helped by 5.3 points [0.4–10.6].</p>
+<p>The ledger was told what kinds of fact matter, and the summary was not. That is a real design choice, but it also means the ledger would do worse on facts its format did not foresee.</p>
 <p><strong>Both predictions failed.</strong> We expected search to win on single facts; everything scored 100%. We expected summaries to win on counts; search did at least as well.</p>
 <h3 id="summarising-the-summary">4.2 Summarising the summary</h3>
-<p>Three new facts arrived in each of eight rounds, and Haiku rewrote its notes under a word limit. The runs stopped before every quiz question was asked, so we report whether each fact is still written in the final note. This check was added afterwards. It agrees with the 1,125 quiz answers we have 92% of the time and is slightly generous. It covers 63 of 64 note histories.</p>
+<p>Three new facts arrived in each of eight rounds, and the model rewrote its notes under a word limit. We then asked about all 24 facts: 8 histories for Haiku, 5 for Sonnet (4 in one cell).</p>
 <div class="t"><table>
 <colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
 </colgroup>
 <thead>
 <tr>
 <th>Instruction</th>
-<th>60 words</th>
-<th>120 words</th>
+<th>Haiku, 60 words</th>
+<th>Haiku, 120</th>
+<th>Sonnet, 60 words</th>
+<th>Sonnet, 120</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>“Summarise for whoever continues”</td>
-<td>79% [71–87]</td>
-<td>91% [82–97]</td>
+<td>71% [63–80]</td>
+<td>84% [78–91]</td>
+<td>98% [94–100]</td>
+<td>98% [97–100]</td>
 </tr>
 <tr>
 <td>Fixed headings</td>
-<td>68% [56–82]</td>
-<td>100% [100–100]</td>
+<td>52% [43–62]</td>
+<td>98% [94–100]</td>
+<td>93% [83–100]</td>
+<td>99% [98–100]</td>
 </tr>
 <tr>
 <td>“You will be quizzed on every name, number…”</td>
-<td>95% [91–98]</td>
-<td>92% [85–98]</td>
+<td>89% [83–94]</td>
+<td>94% [88–98]</td>
+<td>97% [90–100]</td>
+<td>98% [97–100]</td>
 </tr>
 <tr>
 <td>Facts kept word for word outside the summary</td>
 <td>100%</td>
 <td>100%</td>
+<td>100%</td>
+<td>100%</td>
 </tr>
 </tbody>
 </table></div>
-<p>The last row uses more space, so it shows what pinning buys, not a fair contest. At 60 words, reasons (69%) and people (71%) were lost most; bans (96%) and numbers (92%) least.</p>
-<p><strong>The prediction failed.</strong> We expected older facts to fade. They survived as well as new ones or better: with fixed headings at 60 words, 83% of the oldest and 56% of the newest remained. In this test the danger was not decay but a full note with no room for news.</p>
+<p>The last row uses more space, so it shows what pinning buys, not a fair contest.</p>
+<p>For the small model, wording mattered. Warning it about the quiz added 18 points at 60 words [5–29]. Fixed headings <em>cost</em> 19 points at 60 words [4–34] but <em>gained</em> 14 at 120 [8–20], perhaps because headings use up scarce space. Haiku lost people (55%) and reasons (58%) most often and bans (90%) least, across the three unpinned instructions at 60 words. Sonnet lost almost nothing.</p>
+<p><strong>The prediction was mixed.</strong> We expected older facts to fade. With the quiz warning at 60 words they did: Haiku kept 98% of the newest facts and 75% of the oldest, a gap of 23 points [10–35]. In Haiku’s other settings the intervals include no difference.</p>
+<p><em>Correction.</em> Draft 1 said older facts survived as well as new ones or better. That came from a stand-in check of the note’s text, used while quiz answers were missing. The complete quiz does not support it. The stand-in agreed with Haiku’s quiz answers 92% of the time but was too generous.</p>
 <p>We also ran an open model, Granite 4.1 8B. It often ignored the word limit, and our harness then cut the end of its notes, so we draw no conclusion from it here.</p>
-<h3 id="longer-context-trial-only">4.3 Longer context (trial only)</h3>
-<p>The main run did not finish. In a one-history trial with 16 questions per size, Haiku scored 16, 11, 7 and 9 at 2k, 16k, 64k and 128k tokens, while Sonnet 5.6 answered all 64. This fits the idea that length hurts smaller models more, but one history cannot establish it.</p>
+<h3 id="longer-context">4.3 Longer context</h3>
+<p>Eight badges change hands five times each in a log. Haiku was asked who held a badge last, or third. The rest of the log was either plain chat or look-alike lines about <em>other</em> badges: 5 logs, 40 questions per cell.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Accuracy as the context grows" font-family="system-ui,sans-serif" font-size="12"><rect width="640" height="300" fill="#fff"/><text x="48" y="18" font-weight="600" fill="#222">Accuracy as the context grows</text>
+<line x1="48" x2="490" y1="256" y2="256" stroke="#e4e4e4"/><text x="42" y="260" text-anchor="end" fill="#666">0%</text>
+<line x1="48" x2="490" y1="200.5" y2="200.5" stroke="#e4e4e4"/><text x="42" y="204.5" text-anchor="end" fill="#666">25%</text>
+<line x1="48" x2="490" y1="145.0" y2="145.0" stroke="#e4e4e4"/><text x="42" y="149.0" text-anchor="end" fill="#666">50%</text>
+<line x1="48" x2="490" y1="89.5" y2="89.5" stroke="#e4e4e4"/><text x="42" y="93.5" text-anchor="end" fill="#666">75%</text>
+<line x1="48" x2="490" y1="34" y2="34" stroke="#e4e4e4"/><text x="42" y="38" text-anchor="end" fill="#666">100%</text>
+<text x="48.0" y="274" text-anchor="middle" fill="#666">2k</text>
+<text x="269.0" y="274" text-anchor="middle" fill="#666">16k</text>
+<text x="490.0" y="274" text-anchor="middle" fill="#666">64k</text>
+<text x="269.0" y="294" text-anchor="middle" fill="#444">context length in tokens</text>
+<polygon points="48.0,34.0 269.0,39.6 490.0,100.6 490.0,167.2 269.0,100.6 48.0,50.6" fill="#2563a8" opacity=".13"/><polyline points="48.0,39.6 269.0,67.3 490.0,133.9" fill="none" stroke="#2563a8" stroke-width="2"/>
+<circle cx="48.0" cy="39.6" r="3.5" fill="#2563a8"/>
+<circle cx="269.0" cy="67.3" r="3.5" fill="#2563a8"/>
+<circle cx="490.0" cy="133.9" r="3.5" fill="#2563a8"/>
+<text x="500.0" y="137.9" fill="#2563a8" font-weight="600">haiku, plain</text>
+<polygon points="48.0,34.0 269.0,61.8 490.0,95.1 490.0,145.0 269.0,139.4 48.0,34.0" fill="#d9822b" opacity=".13"/><polyline points="48.0,34.0 269.0,100.6 490.0,117.2" fill="none" stroke="#d9822b" stroke-width="2"/>
+<circle cx="48.0" cy="34.0" r="3.5" fill="#d9822b"/>
+<circle cx="269.0" cy="100.6" r="3.5" fill="#d9822b"/>
+<circle cx="490.0" cy="117.2" r="3.5" fill="#d9822b"/>
+<text x="500.0" y="121.2" fill="#d9822b" font-weight="600">haiku, lookalike</text></svg><figcaption>Figure 2. Haiku’s accuracy as the log grows. Bands are 95% intervals over logs.</figcaption></figure>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Padding</th>
+<th>2k tokens</th>
+<th>16k</th>
+<th>64k</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain chat</td>
+<td>98% [92–100]</td>
+<td>85% [70–98]</td>
+<td>55% [40–70]</td>
+</tr>
+<tr>
+<td>Look-alike lines</td>
+<td>100%</td>
+<td>70% [52–88]</td>
+<td>63% [50–72]</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Half the prediction held.</strong> Length hurt: from 2k to 64k tokens accuracy fell by 43 points [30–55] with plain padding and 38 [28–50] with look-alikes, although the facts were the same and 64k is far below the model’s limit. Look-alike lines were <em>not</em> clearly worse than plain chat at either length.</p>
+<p>Haiku almost never admitted defeat: of 33 wrong answers at 64k, one was “unknown”. When it named the wrong <em>last</em> holder, 34 of 34 times it named an earlier holder of the same badge, which chance alone would do about a quarter of the time. That is the old-value failure reported for other models in section 3.3. We looked for this pattern after seeing the results.</p>
+<p>In a one-log trial Sonnet 5.6 answered all 64 questions, up to 128k tokens. That suggests stronger models cope better with this task but cannot establish it.</p>
 <h3 id="when-memory-and-evidence-disagree">4.4 When memory and evidence disagree</h3>
 <div class="t"><table>
 <thead>
@@ -236,11 +326,12 @@ body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-widt
 <p>There were 50 questions per cell for the Claude models and 20 for Granite. Without dates, nothing tells the model that the file is old, so 0–2% measures its default, trust the file, and not a mistake in reasoning. <strong>The prediction held:</strong> dates changed the answer in nearly every case. They also had a cost: Haiku often answered “unknown” when all it had was a dated, months-old memory.</p>
 <h2 id="what-we-would-build">5. What we would build</h2>
 <ol type="1">
+<li><strong>Do not fill the window because you can.</strong> Give smaller models short, selected context. Test 4.3.</li>
 <li><strong>Keep the raw record</strong> outside the window, and treat summaries and graphs as an index to it. Supported by section 3.1 and test 4.1.</li>
 <li><strong>Trim old tool output first</strong>, and summarise only when that is not enough. Section 3.2.</li>
 <li><strong>Store when each fact was learned and pass the date to the model</strong>, for files and tool results as well as memories. Sections 3.3 and 4.4.</li>
-<li><strong>Combine notes with search</strong>, because they fail on different questions. Test 4.1.</li>
-<li><strong>Pin what must not be lost</strong>, such as permissions and bans. Sections 3.5 and 4.2.</li>
+<li><strong>Tell the model what to write down</strong>, including earlier values, and add search for weaker models. A plain “summarise this” loses history. Test 4.1.</li>
+<li><strong>Pin what must not be lost</strong>, such as permissions and the reasons for decisions. Sections 3.5 and 4.2.</li>
 <li><strong>Test by question type</strong> and run more than once. An average hid every failure in test 4.1.</li>
 </ol>
 <h2 id="open-questions">6. Open questions</h2>
@@ -248,7 +339,7 @@ body{font:17px/1.62 Charter,Georgia,serif;color:#1c1c1c;background:#fff;max-widt
 <h2 id="limits">7. Limits</h2>
 <ul>
 <li>The logs are short, synthetic and templated, which favours keyword search. Real conversations are messier.</li>
-<li>Test 4.1 has one model. Test 4.2 has eight histories. Test 4.3 is a trial. Sample sizes were cut when the usage limit was reached.</li>
+<li>Samples are small: 5 to 12 histories per model in tests 4.1 and 4.2. Test 4.3 has 5 logs and one model, plus a one-log trial of another.</li>
 <li>Models from one company screened, read, checked and mostly took the tests, so shared blind spots are possible.</li>
 <li>We searched arXiv only. Choosing by citations favours well-known groups, and most papers are not peer reviewed.</li>
 <li>Each call carried about 500 extra tokens from the command-line tool.</li>

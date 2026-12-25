@@ -8,9 +8,13 @@
 <text x="269.0" y="274" text-anchor="middle" fill="#666">16k</text>
 <text x="490.0" y="274" text-anchor="middle" fill="#666">64k</text>
 <text x="269.0" y="294" text-anchor="middle" fill="#444">context length in tokens</text>
-<polygon points="48.0,34.0 48.0,34.0" fill="#2563a8" opacity=".13"/><polyline points="48.0,34.0" fill="none" stroke="#2563a8" stroke-width="2"/>
-<circle cx="48.0" cy="34.0" r="3.5" fill="#2563a8"/>
-<text x="58.0" y="38.0" fill="#2563a8" font-weight="600">haiku, plain</text>
-<polygon points="48.0,34.0 48.0,34.0" fill="#d9822b" opacity=".13"/><polyline points="48.0,34.0" fill="none" stroke="#d9822b" stroke-width="2"/>
+<polygon points="48.0,34.0 269.0,39.6 490.0,100.6 490.0,167.2 269.0,100.6 48.0,50.6" fill="#2563a8" opacity=".13"/><polyline points="48.0,39.6 269.0,67.3 490.0,133.9" fill="none" stroke="#2563a8" stroke-width="2"/>
+<circle cx="48.0" cy="39.6" r="3.5" fill="#2563a8"/>
+<circle cx="269.0" cy="67.3" r="3.5" fill="#2563a8"/>
+<circle cx="490.0" cy="133.9" r="3.5" fill="#2563a8"/>
+<text x="500.0" y="137.9" fill="#2563a8" font-weight="600">haiku, plain</text>
+<polygon points="48.0,34.0 269.0,61.8 490.0,95.1 490.0,145.0 269.0,139.4 48.0,34.0" fill="#d9822b" opacity=".13"/><polyline points="48.0,34.0 269.0,100.6 490.0,117.2" fill="none" stroke="#d9822b" stroke-width="2"/>
 <circle cx="48.0" cy="34.0" r="3.5" fill="#d9822b"/>
-<text x="58.0" y="53.0" fill="#d9822b" font-weight="600">haiku, lookalike</text></svg>
+<circle cx="269.0" cy="100.6" r="3.5" fill="#d9822b"/>
+<circle cx="490.0" cy="117.2" r="3.5" fill="#d9822b"/>
+<text x="500.0" y="121.2" fill="#d9822b" font-weight="600">haiku, lookalike</text></svg>

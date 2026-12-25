@@ -121,6 +121,126 @@
     "mean": 0.9679,
     "lo": 0.9368,
     "hi": 0.9946
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.1923,
+    "lo": 0.1875,
+    "hi": 0.1974
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "n": 78,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.2308,
+    "lo": 0.2025,
+    "hi": 0.2564
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.3077,
+    "lo": 0.2658,
+    "hi": 0.3553
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.8077,
+    "lo": 0.8026,
+    "hi": 0.8125
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.8462,
+    "lo": 0.8052,
+    "hi": 0.9221
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "n": 78,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "n": 78,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.8718,
+    "lo": 0.8205,
+    "hi": 0.9221
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.9359,
+    "lo": 0.8553,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "n": 78,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "n": 78,
+    "histories": 5,
+    "mean": 0.9872,
+    "lo": 0.9605,
+    "hi": 1.0
    }
   ],
   "by_kind": [
@@ -915,6 +1035,798 @@
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.2,
+    "lo": 0.0667,
+    "hi": 0.3333
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.6,
+    "lo": 0.4,
+    "hi": 0.8
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.2,
+    "lo": 0.0,
+    "hi": 0.6
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.8,
+    "lo": 0.5333,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 0.125,
+    "lo": 0.0,
+    "hi": 0.3333
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.8,
+    "lo": 0.5333,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 0.75,
+    "lo": 0.375,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "update",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 15,
+    "histories": 5,
+    "mean": 0.9333,
+    "lo": 0.8,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "count",
+    "n": 10,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 8,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 15,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
    }
   ],
   "paired": [
@@ -1155,6 +2067,244 @@
     "hi": 0.0771,
     "histories": 12,
     "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "count",
+    "a": {
+     "strategy": "summary",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "count",
+    "a": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "diff": 0.1283,
+    "lo": 0.0775,
+    "hi": 0.18,
+    "histories": 5,
+    "clear": true
+   },
+   {
+    "model": "sonnet",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 400
+    },
+    "diff": 0.1925,
+    "lo": 0.1875,
+    "hi": 0.1975,
+    "histories": 5,
+    "clear": true
+   },
+   {
+    "model": "sonnet",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "count",
+    "a": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "count",
+    "a": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.0517,
+    "lo": 0.0,
+    "hi": 0.105,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "diff": -0.0133,
+    "lo": -0.04,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "diff": 0.1525,
+    "lo": 0.075,
+    "hi": 0.195,
+    "histories": 5,
+    "clear": true
    }
   ],
   "full_vs": [
@@ -1221,6 +2371,70 @@
     "hi": 0.0847,
     "histories": 12,
     "clear": true
+   },
+   {
+    "model": "sonnet",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.065,
+    "lo": 0.0,
+    "hi": 0.145,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "ledger+search",
+     "budget": 1500
+    },
+    "diff": 0.0133,
+    "lo": 0.0,
+    "hi": 0.04,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "diff": 0.1525,
+    "lo": 0.075,
+    "hi": 0.195,
+    "histories": 5,
+    "clear": true
+   },
+   {
+    "model": "sonnet",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
    }
   ],
   "tokens": [
@@ -1319,28 +2533,174 @@
     "answer_tin": 3302,
     "build_tin": 28712,
     "confident_wrong": 0.0321
+   },
+   {
+    "model": "sonnet",
+    "strategy": "none",
+    "budget": 0,
+    "answer_tin": 725,
+    "build_tin": 0,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "full",
+    "budget": 0,
+    "answer_tin": 15276,
+    "build_tin": 0,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 400,
+    "answer_tin": 1078,
+    "build_tin": 0,
+    "confident_wrong": 0.0256
+   },
+   {
+    "model": "sonnet",
+    "strategy": "recent",
+    "budget": 1500,
+    "answer_tin": 2629,
+    "build_tin": 0,
+    "confident_wrong": 0.1026
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 400,
+    "answer_tin": 1415,
+    "build_tin": 24455,
+    "confident_wrong": 0.1154
+   },
+   {
+    "model": "sonnet",
+    "strategy": "summary",
+    "budget": 1500,
+    "answer_tin": 1829,
+    "build_tin": 26047,
+    "confident_wrong": 0.1154
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 400,
+    "answer_tin": 1244,
+    "build_tin": 23279,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger",
+    "budget": 1500,
+    "answer_tin": 1298,
+    "build_tin": 23412,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 400,
+    "answer_tin": 1307,
+    "build_tin": 0,
+    "confident_wrong": 0.0128
+   },
+   {
+    "model": "sonnet",
+    "strategy": "search",
+    "budget": 1500,
+    "answer_tin": 2704,
+    "build_tin": 0,
+    "confident_wrong": 0.0256
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "answer_tin": 1480,
+    "build_tin": 23279,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "sonnet",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "answer_tin": 2363,
+    "build_tin": 23412,
+    "confident_wrong": 0.0128
    }
   ]
  },
  "h2": {
-  "errors": 188,
+  "errors": 25,
   "overall": [
    {
     "model": "haiku",
     "way": "free",
+    "limit": 60,
+    "n": 192,
+    "histories": 8,
+    "mean": 0.7135,
+    "lo": 0.6302,
+    "hi": 0.8021
+   },
+   {
+    "model": "haiku",
+    "way": "free",
     "limit": 120,
-    "n": 48,
-    "histories": 2,
-    "mean": 0.8125,
-    "lo": 0.7917,
-    "hi": 0.8333
+    "n": 192,
+    "histories": 8,
+    "mean": 0.8385,
+    "lo": 0.776,
+    "hi": 0.9062
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "n": 192,
+    "histories": 8,
+    "mean": 0.5208,
+    "lo": 0.4271,
+    "hi": 0.6198
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "n": 192,
+    "histories": 8,
+    "mean": 0.9792,
+    "lo": 0.9375,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "n": 192,
+    "histories": 8,
+    "mean": 0.8906,
+    "lo": 0.8281,
+    "hi": 0.9427
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "n": 192,
+    "histories": 8,
+    "mean": 0.9375,
+    "lo": 0.8802,
+    "hi": 0.9844
    },
    {
     "model": "haiku",
     "way": "pinned",
     "limit": 60,
-    "n": 24,
-    "histories": 1,
+    "n": 192,
+    "histories": 8,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
@@ -1349,8 +2709,88 @@
     "model": "haiku",
     "way": "pinned",
     "limit": 120,
-    "n": 24,
-    "histories": 1,
+    "n": 192,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 60,
+    "n": 120,
+    "histories": 5,
+    "mean": 0.975,
+    "lo": 0.9417,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 120,
+    "n": 120,
+    "histories": 5,
+    "mean": 0.9833,
+    "lo": 0.9667,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 60,
+    "n": 120,
+    "histories": 5,
+    "mean": 0.9333,
+    "lo": 0.8333,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 120,
+    "n": 120,
+    "histories": 5,
+    "mean": 0.9917,
+    "lo": 0.975,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 60,
+    "n": 120,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 120,
+    "n": 120,
+    "histories": 5,
+    "mean": 0.9833,
+    "lo": 0.9667,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "pinned",
+    "limit": 60,
+    "n": 120,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "pinned",
+    "limit": 120,
+    "n": 96,
+    "histories": 4,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
@@ -1440,23 +2880,67 @@
    {
     "model": "haiku",
     "way": "free",
+    "limit": 60,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.7292,
+    "lo": 0.5208,
+    "hi": 0.8958
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.6458,
+    "lo": 0.5625,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.7292,
+    "lo": 0.5625,
+    "hi": 0.8958
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.75,
+    "lo": 0.6458,
+    "hi": 0.875
+   },
+   {
+    "model": "haiku",
+    "way": "free",
     "limit": 120,
     "age": "7-8",
-    "n": 12,
-    "histories": 2,
-    "mean": 0.5833,
-    "lo": 0.3333,
-    "hi": 0.8333
+    "n": 48,
+    "histories": 8,
+    "mean": 0.7917,
+    "lo": 0.625,
+    "hi": 0.9375
    },
    {
     "model": "haiku",
     "way": "free",
     "limit": 120,
     "age": "5-6",
-    "n": 12,
-    "histories": 2,
-    "mean": 0.8333,
-    "lo": 0.8333,
+    "n": 48,
+    "histories": 8,
+    "mean": 0.7083,
+    "lo": 0.5625,
     "hi": 0.8333
    },
    {
@@ -1464,10 +2948,10 @@
     "way": "free",
     "limit": 120,
     "age": "3-4",
-    "n": 12,
-    "histories": 2,
-    "mean": 1.0,
-    "lo": 1.0,
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9375,
+    "lo": 0.875,
     "hi": 1.0
    },
    {
@@ -1475,96 +2959,624 @@
     "way": "free",
     "limit": 120,
     "age": "1-2",
-    "n": 12,
-    "histories": 2,
-    "mean": 0.8333,
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9167,
+    "lo": 0.7917,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.5833,
+    "lo": 0.4167,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.4583,
+    "lo": 0.2917,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.5625,
+    "lo": 0.375,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.4792,
+    "lo": 0.3542,
+    "hi": 0.6042
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9792,
+    "lo": 0.9375,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9792,
+    "lo": 0.9375,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9583,
+    "lo": 0.875,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.75,
+    "lo": 0.625,
+    "hi": 0.8542
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9375,
+    "lo": 0.8542,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.8958,
+    "lo": 0.8125,
+    "hi": 0.9792
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9792,
+    "lo": 0.9375,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.8542,
+    "lo": 0.6458,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9375,
+    "lo": 0.875,
+    "hi": 0.9792
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9792,
+    "lo": 0.9375,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 0.9792,
+    "lo": 0.9375,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "7-8",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "5-6",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "3-4",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "1-2",
+    "n": 48,
+    "histories": 8,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 60,
+    "age": "7-8",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9333,
+    "lo": 0.8,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 60,
+    "age": "5-6",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 60,
+    "age": "3-4",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 60,
+    "age": "1-2",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 120,
+    "age": "7-8",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 120,
+    "age": "5-6",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 120,
+    "age": "3-4",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "free",
+    "limit": 120,
+    "age": "1-2",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 60,
+    "age": "7-8",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9333,
+    "lo": 0.8667,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 60,
+    "age": "5-6",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 60,
+    "age": "3-4",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.8667,
     "lo": 0.6667,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
+    "way": "template",
+    "limit": 60,
+    "age": "1-2",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 120,
+    "age": "7-8",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 120,
+    "age": "5-6",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 120,
+    "age": "3-4",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "template",
+    "limit": 120,
+    "age": "1-2",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 60,
+    "age": "7-8",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 60,
+    "age": "5-6",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 60,
+    "age": "3-4",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 60,
+    "age": "1-2",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9333,
+    "lo": 0.8,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 120,
+    "age": "7-8",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 120,
+    "age": "5-6",
+    "n": 30,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 120,
+    "age": "3-4",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "way": "warned",
+    "limit": 120,
+    "age": "1-2",
+    "n": 30,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
     "way": "pinned",
     "limit": 60,
     "age": "7-8",
-    "n": 6,
-    "histories": 1,
+    "n": 30,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 60,
     "age": "5-6",
-    "n": 6,
-    "histories": 1,
+    "n": 30,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 60,
     "age": "3-4",
-    "n": 6,
-    "histories": 1,
+    "n": 30,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 60,
     "age": "1-2",
-    "n": 6,
-    "histories": 1,
+    "n": 30,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 120,
     "age": "7-8",
-    "n": 6,
-    "histories": 1,
+    "n": 24,
+    "histories": 4,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 120,
     "age": "5-6",
-    "n": 6,
-    "histories": 1,
+    "n": 24,
+    "histories": 4,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 120,
     "age": "3-4",
-    "n": 6,
-    "histories": 1,
+    "n": 24,
+    "histories": 4,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
    },
    {
-    "model": "haiku",
+    "model": "sonnet",
     "way": "pinned",
     "limit": 120,
     "age": "1-2",
-    "n": 6,
-    "histories": 1,
+    "n": 24,
+    "histories": 4,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
@@ -1925,62 +3937,242 @@
   "by_kind": [
    {
     "model": "haiku",
+    "limit": 60,
+    "kind": "number",
+    "n": 96,
+    "histories": 8,
+    "mean": 0.8229,
+    "lo": 0.7292,
+    "hi": 0.8958
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "person",
+    "n": 96,
+    "histories": 8,
+    "mean": 0.5521,
+    "lo": 0.4583,
+    "hi": 0.6458
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "reason",
+    "n": 96,
+    "histories": 8,
+    "mean": 0.5833,
+    "lo": 0.4375,
+    "hi": 0.7292
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "condition",
+    "n": 96,
+    "histories": 8,
+    "mean": 0.6667,
+    "lo": 0.5208,
+    "hi": 0.7812
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "preference",
+    "n": 96,
+    "histories": 8,
+    "mean": 0.7292,
+    "lo": 0.5625,
+    "hi": 0.8646
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "ban",
+    "n": 96,
+    "histories": 8,
+    "mean": 0.8958,
+    "lo": 0.8333,
+    "hi": 0.9583
+   },
+   {
+    "model": "haiku",
     "limit": 120,
     "kind": "number",
-    "n": 8,
-    "histories": 2,
-    "mean": 0.25,
-    "lo": 0.0,
-    "hi": 0.5
+    "n": 96,
+    "histories": 8,
+    "mean": 0.9271,
+    "lo": 0.8333,
+    "hi": 0.9896
    },
    {
     "model": "haiku",
     "limit": 120,
     "kind": "person",
-    "n": 8,
-    "histories": 2,
-    "mean": 1.0,
-    "lo": 1.0,
+    "n": 96,
+    "histories": 8,
+    "mean": 0.9271,
+    "lo": 0.8333,
     "hi": 1.0
    },
    {
     "model": "haiku",
     "limit": 120,
     "kind": "reason",
-    "n": 8,
-    "histories": 2,
-    "mean": 0.625,
-    "lo": 0.25,
-    "hi": 1.0
+    "n": 96,
+    "histories": 8,
+    "mean": 0.8021,
+    "lo": 0.6979,
+    "hi": 0.9062
    },
    {
     "model": "haiku",
     "limit": 120,
     "kind": "condition",
-    "n": 8,
-    "histories": 2,
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1.0
+    "n": 96,
+    "histories": 8,
+    "mean": 0.9479,
+    "lo": 0.8854,
+    "hi": 0.9896
    },
    {
     "model": "haiku",
     "limit": 120,
     "kind": "preference",
-    "n": 8,
-    "histories": 2,
-    "mean": 1.0,
-    "lo": 1.0,
+    "n": 96,
+    "histories": 8,
+    "mean": 0.9375,
+    "lo": 0.8438,
     "hi": 1.0
    },
    {
     "model": "haiku",
     "limit": 120,
     "kind": "ban",
-    "n": 8,
-    "histories": 2,
+    "n": 96,
+    "histories": 8,
+    "mean": 0.9688,
+    "lo": 0.9271,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "kind": "number",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.85,
+    "lo": 0.7167,
+    "hi": 0.9833
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "kind": "person",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.9833,
+    "lo": 0.95,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "kind": "reason",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9333,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "kind": "condition",
+    "n": 60,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "kind": "preference",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.9833,
+    "lo": 0.95,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "kind": "ban",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.9667,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "kind": "number",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.9833,
+    "lo": 0.95,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "kind": "person",
+    "n": 60,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "kind": "reason",
+    "n": 60,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "kind": "condition",
+    "n": 60,
+    "histories": 5,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "kind": "preference",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.9833,
+    "lo": 0.95,
+    "hi": 1.0
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "kind": "ban",
+    "n": 60,
+    "histories": 5,
+    "mean": 0.95,
+    "lo": 0.8833,
     "hi": 1.0
    },
    {
@@ -2104,79 +4296,79 @@
     "hi": 0.6528
    }
   ],
-  "confident_wrong": 0.1106,
+  "confident_wrong": 0.0549,
   "words": [
    {
     "way": "free",
-    "limit": 120,
-    "n": 192,
-    "histories": 6,
-    "mean": 132.625,
-    "lo": 124.2222,
-    "hi": 144.3333
-   },
-   {
-    "way": "pinned",
     "limit": 60,
-    "n": 168,
-    "histories": 6,
-    "mean": 209.8571,
-    "lo": 199.6667,
-    "hi": 218.0
-   },
-   {
-    "way": "pinned",
-    "limit": 120,
-    "n": 168,
-    "histories": 6,
-    "mean": 244.8571,
-    "lo": 235.6667,
-    "hi": 253.0
+    "n": 456,
+    "histories": 8,
+    "mean": 63.2105,
+    "lo": 61.8125,
+    "hi": 64.5789
    },
    {
     "way": "free",
-    "limit": 60,
-    "n": 144,
-    "histories": 6,
-    "mean": 71.1667,
-    "lo": 67.3333,
-    "hi": 74.5
+    "limit": 120,
+    "n": 456,
+    "histories": 8,
+    "mean": 121.7368,
+    "lo": 117.9474,
+    "hi": 124.8947
    },
    {
     "way": "template",
     "limit": 60,
-    "n": 144,
-    "histories": 6,
-    "mean": 70.3333,
-    "lo": 70.0,
-    "hi": 70.6667
+    "n": 456,
+    "histories": 8,
+    "mean": 63.7895,
+    "lo": 62.6,
+    "hi": 64.75
    },
    {
     "way": "template",
     "limit": 120,
-    "n": 144,
-    "histories": 6,
-    "mean": 139.1667,
-    "lo": 129.3333,
-    "hi": 148.5
+    "n": 456,
+    "histories": 8,
+    "mean": 130.0,
+    "lo": 122.1364,
+    "hi": 138.0769
    },
    {
     "way": "warned",
     "limit": 60,
-    "n": 144,
-    "histories": 6,
-    "mean": 73.8333,
-    "lo": 71.5,
-    "hi": 75.0
+    "n": 456,
+    "histories": 8,
+    "mean": 63.0526,
+    "lo": 60.125,
+    "hi": 66.0
    },
    {
     "way": "warned",
     "limit": 120,
-    "n": 144,
-    "histories": 6,
-    "mean": 145.0,
-    "lo": 139.3333,
-    "hi": 149.6667
+    "n": 456,
+    "histories": 8,
+    "mean": 119.0,
+    "lo": 112.8889,
+    "hi": 123.7
+   },
+   {
+    "way": "pinned",
+    "limit": 60,
+    "n": 456,
+    "histories": 8,
+    "mean": 203.7368,
+    "lo": 199.913,
+    "hi": 206.9444
+   },
+   {
+    "way": "pinned",
+    "limit": 120,
+    "n": 432,
+    "histories": 8,
+    "mean": 239.7778,
+    "lo": 230.7778,
+    "hi": 247.0588
    }
   ],
   "paired": [
@@ -2386,6 +4578,108 @@
    },
    {
     "model": "haiku",
+    "limit": 60,
+    "name": "new-old free",
+    "a": {
+     "way": "free",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "free",
+     "age": "7-8"
+    },
+    "diff": 0.0208,
+    "lo": -0.1667,
+    "hi": 0.2292,
+    "histories": 8,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "new-old template",
+    "a": {
+     "way": "template",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "template",
+     "age": "7-8"
+    },
+    "diff": -0.1042,
+    "lo": -0.25,
+    "hi": 0.0208,
+    "histories": 8,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "new-old warned",
+    "a": {
+     "way": "warned",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "warned",
+     "age": "7-8"
+    },
+    "diff": 0.2292,
+    "lo": 0.1042,
+    "hi": 0.3542,
+    "histories": 8,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "template-free",
+    "a": {
+     "way": "template"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": -0.1927,
+    "lo": -0.3385,
+    "hi": -0.0417,
+    "histories": 8,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "warned-free",
+    "a": {
+     "way": "warned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.1771,
+    "lo": 0.0469,
+    "hi": 0.2865,
+    "histories": 8,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "pinned-free",
+    "a": {
+     "way": "pinned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.2865,
+    "lo": 0.1979,
+    "hi": 0.3698,
+    "histories": 8,
+    "clear": true
+   },
+   {
+    "model": "haiku",
     "limit": 120,
     "name": "new-old free",
     "a": {
@@ -2396,11 +4690,79 @@
      "way": "free",
      "age": "7-8"
     },
-    "diff": 0.25,
-    "lo": -0.1667,
-    "hi": 0.6667,
-    "histories": 2,
+    "diff": 0.125,
+    "lo": -0.0208,
+    "hi": 0.3125,
+    "histories": 8,
     "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "new-old template",
+    "a": {
+     "way": "template",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "template",
+     "age": "7-8"
+    },
+    "diff": -0.0417,
+    "lo": -0.125,
+    "hi": 0.0,
+    "histories": 8,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "new-old warned",
+    "a": {
+     "way": "warned",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "warned",
+     "age": "7-8"
+    },
+    "diff": 0.125,
+    "lo": 0.0,
+    "hi": 0.3333,
+    "histories": 8,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "template-free",
+    "a": {
+     "way": "template"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.1406,
+    "lo": 0.0781,
+    "hi": 0.2031,
+    "histories": 8,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "warned-free",
+    "a": {
+     "way": "warned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.099,
+    "lo": 0.0156,
+    "hi": 0.1771,
+    "histories": 8,
+    "clear": true
    },
    {
     "model": "haiku",
@@ -2412,36 +4774,280 @@
     "b": {
      "way": "free"
     },
-    "diff": 0.1667,
-    "lo": 0.1667,
-    "hi": 0.1667,
-    "histories": 1,
+    "diff": 0.1615,
+    "lo": 0.0938,
+    "hi": 0.224,
+    "histories": 8,
     "clear": true
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "name": "new-old free",
+    "a": {
+     "way": "free",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "free",
+     "age": "7-8"
+    },
+    "diff": 0.0667,
+    "lo": 0.0,
+    "hi": 0.2,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "name": "new-old template",
+    "a": {
+     "way": "template",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "template",
+     "age": "7-8"
+    },
+    "diff": 0.0333,
+    "lo": 0.0,
+    "hi": 0.1,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "name": "new-old warned",
+    "a": {
+     "way": "warned",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "warned",
+     "age": "7-8"
+    },
+    "diff": -0.0333,
+    "lo": -0.1,
+    "hi": 0.0,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "name": "template-free",
+    "a": {
+     "way": "template"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": -0.0417,
+    "lo": -0.1583,
+    "hi": 0.05,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "name": "warned-free",
+    "a": {
+     "way": "warned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": -0.0083,
+    "lo": -0.0917,
+    "hi": 0.05,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 60,
+    "name": "pinned-free",
+    "a": {
+     "way": "pinned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.025,
+    "lo": 0.0,
+    "hi": 0.0583,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "name": "new-old free",
+    "a": {
+     "way": "free",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "free",
+     "age": "7-8"
+    },
+    "diff": 0.0,
+    "lo": -0.1,
+    "hi": 0.1,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "name": "new-old template",
+    "a": {
+     "way": "template",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "template",
+     "age": "7-8"
+    },
+    "diff": 0.0333,
+    "lo": 0.0,
+    "hi": 0.1,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "name": "new-old warned",
+    "a": {
+     "way": "warned",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "warned",
+     "age": "7-8"
+    },
+    "diff": 0.0333,
+    "lo": 0.0,
+    "hi": 0.1,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "name": "template-free",
+    "a": {
+     "way": "template"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.0083,
+    "lo": 0.0,
+    "hi": 0.025,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "name": "warned-free",
+    "a": {
+     "way": "warned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.0,
+    "lo": -0.025,
+    "hi": 0.025,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "sonnet",
+    "limit": 120,
+    "name": "pinned-free",
+    "a": {
+     "way": "pinned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.0104,
+    "lo": 0.0,
+    "hi": 0.0312,
+    "histories": 4,
+    "clear": false
    }
   ]
  },
  "h3": {
-  "errors": 473,
+  "errors": 0,
   "overall": [
    {
     "model": "haiku",
     "noise": "plain",
     "size": 2000,
-    "n": 6,
-    "histories": 1,
-    "mean": 1.0,
-    "lo": 1.0,
+    "n": 40,
+    "histories": 5,
+    "mean": 0.975,
+    "lo": 0.925,
     "hi": 1.0
    },
    {
     "model": "haiku",
     "noise": "lookalike",
     "size": 2000,
-    "n": 1,
-    "histories": 1,
+    "n": 40,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "noise": "plain",
+    "size": 16000,
+    "n": 40,
+    "histories": 5,
+    "mean": 0.85,
+    "lo": 0.7,
+    "hi": 0.975
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 16000,
+    "n": 40,
+    "histories": 5,
+    "mean": 0.7,
+    "lo": 0.525,
+    "hi": 0.875
+   },
+   {
+    "model": "haiku",
+    "noise": "plain",
+    "size": 64000,
+    "n": 40,
+    "histories": 5,
+    "mean": 0.55,
+    "lo": 0.4,
+    "hi": 0.7
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 64000,
+    "n": 40,
+    "histories": 5,
+    "mean": 0.625,
+    "lo": 0.5,
+    "hi": 0.725
    }
   ],
   "by_kind": [
@@ -2450,8 +5056,8 @@
     "noise": "plain",
     "size": 2000,
     "kind": "last",
-    "n": 3,
-    "histories": 1,
+    "n": 20,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
@@ -2461,8 +5067,19 @@
     "noise": "plain",
     "size": 2000,
     "kind": "order",
-    "n": 3,
-    "histories": 1,
+    "n": 20,
+    "histories": 5,
+    "mean": 0.95,
+    "lo": 0.85,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 2000,
+    "kind": "last",
+    "n": 20,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
@@ -2471,15 +5088,172 @@
     "model": "haiku",
     "noise": "lookalike",
     "size": 2000,
-    "kind": "last",
-    "n": 1,
-    "histories": 1,
+    "kind": "order",
+    "n": 20,
+    "histories": 5,
     "mean": 1.0,
     "lo": 1.0,
     "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "noise": "plain",
+    "size": 16000,
+    "kind": "last",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.8,
+    "lo": 0.5,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "noise": "plain",
+    "size": 16000,
+    "kind": "order",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.9,
+    "lo": 0.8,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 16000,
+    "kind": "last",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.55,
+    "lo": 0.25,
+    "hi": 0.8
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 16000,
+    "kind": "order",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.85,
+    "lo": 0.75,
+    "hi": 0.95
+   },
+   {
+    "model": "haiku",
+    "noise": "plain",
+    "size": 64000,
+    "kind": "last",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.4,
+    "lo": 0.1,
+    "hi": 0.7
+   },
+   {
+    "model": "haiku",
+    "noise": "plain",
+    "size": 64000,
+    "kind": "order",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.7,
+    "lo": 0.6,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 64000,
+    "kind": "last",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.55,
+    "lo": 0.4,
+    "hi": 0.7
+   },
+   {
+    "model": "haiku",
+    "noise": "lookalike",
+    "size": 64000,
+    "kind": "order",
+    "n": 20,
+    "histories": 5,
+    "mean": 0.7,
+    "lo": 0.55,
+    "hi": 0.85
    }
   ],
-  "paired": []
+  "paired": [
+   {
+    "model": "haiku",
+    "name": "2k-64k plain",
+    "a": {
+     "size": 2000,
+     "noise": "plain"
+    },
+    "b": {
+     "size": 64000,
+     "noise": "plain"
+    },
+    "diff": 0.425,
+    "lo": 0.3,
+    "hi": 0.55,
+    "histories": 5,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "name": "2k-64k lookalike",
+    "a": {
+     "size": 2000,
+     "noise": "lookalike"
+    },
+    "b": {
+     "size": 64000,
+     "noise": "lookalike"
+    },
+    "diff": 0.375,
+    "lo": 0.275,
+    "hi": 0.5,
+    "histories": 5,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "name": "plain-lookalike 16k",
+    "a": {
+     "size": 16000,
+     "noise": "plain"
+    },
+    "b": {
+     "size": 16000,
+     "noise": "lookalike"
+    },
+    "diff": 0.15,
+    "lo": -0.075,
+    "hi": 0.4,
+    "histories": 5,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "name": "plain-lookalike 64k",
+    "a": {
+     "size": 64000,
+     "noise": "plain"
+    },
+    "b": {
+     "size": 64000,
+     "noise": "lookalike"
+    },
+    "diff": -0.075,
+    "lo": -0.25,
+    "hi": 0.1,
+    "histories": 5,
+    "clear": false
+   }
+  ]
  },
  "h4": {
   "errors": 0,

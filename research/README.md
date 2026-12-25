@@ -1,5 +1,5 @@
 # Context and memory for LLM agents in 2026
 
-**[Read the paper (draft 1)](paper/paper.md)** · [Protocol](PROTOCOL.md) · [Reading notes](corpus/notes.json)
+**[Read the paper (draft 2)](https://aibot-user.github.io/knobs/paper/)** · [PDF](https://aibot-user.github.io/knobs/paper/paper.pdf) · [Markdown](paper/paper.md) · [Protocol](PROTOCOL.md) · [Reading notes](corpus/notes.json)
 
-Not finished: the main length test (H3), the Sonnet run of H1, and the remaining H2 quiz questions. Finished calls are cached only on the machine that ran them. `results/h2-drift.json` and `results/h3-length-haiku.json` are partial and contain error rows; the paper does not use them.
+H1, H3 and H4 are complete at the sizes in the protocol. H2 is complete for Haiku; Sonnet has 5 of 8 histories. Finished calls are cached only on the machine that ran them. Rows with `error` are calls stopped by a usage limit and are left out of the analysis. `h2-drift-text.json` is the stand-in check that draft 1 used.

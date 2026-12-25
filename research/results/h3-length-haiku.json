@@ -1,8 +1,8 @@
 {
 "meta": {
-"when": "2026-12-25 04:05",
+"when": "2026-12-25 13:45",
 "n": 240,
-"errors": 233
+"errors": 0
 },
 "rows": [
 {
@@ -90,12 +90,32 @@
 "ms": 2034
 },
 {
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'plain', 6)"
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 3733,
+"tout": 314,
+"cost": 0.0009034000000000001,
+"ms": 1497
 },
 {
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'plain', 7)"
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 3740,
+"tout": 414,
+"cost": 0.0009548,
+"ms": 1830
 },
 {
 "model": "haiku",
@@ -112,928 +132,3238 @@
 "ms": 1930
 },
 {
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 2000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 16000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 0, 64000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 2000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 16000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 1, 64000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 2000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 16000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 2, 64000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 2000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 16000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 3, 64000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 2000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 16000, 'lookalike', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'plain', 7)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 0)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 1)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 2)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 3)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 4)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 5)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 6)"
-},
-{
-"error": "RuntimeError('stopped: usage limit')",
-"item": "('haiku', 4, 64000, 'lookalike', 7)"
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 4799,
+"tout": 519,
+"cost": 0.0012191,
+"ms": 2168
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 4792,
+"tout": 656,
+"cost": 0.0012862000000000001,
+"ms": 2864
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 4799,
+"tout": 687,
+"cost": 0.0013031,
+"ms": 2803
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 4792,
+"tout": 962,
+"cost": 0.0014392,
+"ms": 3896
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"tin": 4799,
+"tout": 639,
+"cost": 0.0012791,
+"ms": 2926
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 4792,
+"tout": 549,
+"cost": 0.0012327000000000002,
+"ms": 2546
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 4799,
+"tout": 688,
+"cost": 0.0013036,
+"ms": 3015
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 23506,
+"tout": 3117,
+"cost": 0.0062595,
+"ms": 11963
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Chen",
+"answer": "Imran",
+"ok": false,
+"tin": 23513,
+"tout": 6343,
+"cost": 0.0078739,
+"ms": 24263
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 23506,
+"tout": 8750,
+"cost": 0.009076,
+"ms": 29197
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 23513,
+"tout": 959,
+"cost": 0.0051819,
+"ms": 4193
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 23506,
+"tout": 2552,
+"cost": 0.0059770000000000005,
+"ms": 10264
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"tin": 23513,
+"tout": 1420,
+"cost": 0.0054124,
+"ms": 5751
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Farah",
+"ok": false,
+"tin": 23506,
+"tout": 3035,
+"cost": 0.0062185,
+"ms": 12104
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 23513,
+"tout": 2500,
+"cost": 0.0059524,
+"ms": 10075
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Imran",
+"ok": false,
+"tin": 32933,
+"tout": 7047,
+"cost": 0.010109900000000002,
+"ms": 23692
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 32940,
+"tout": 1274,
+"cost": 0.007224800000000001,
+"ms": 5044
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Jonas",
+"ok": false,
+"tin": 32933,
+"tout": 6767,
+"cost": 0.0099699,
+"ms": 24649
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 32940,
+"tout": 10111,
+"cost": 0.0116433,
+"ms": 36602
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 32933,
+"tout": 7402,
+"cost": 0.0102874,
+"ms": 26883
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"tin": 32940,
+"tout": 8179,
+"cost": 0.0106773,
+"ms": 30386
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 32933,
+"tout": 4128,
+"cost": 0.0086504,
+"ms": 15400
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Mina",
+"answer": "Farah",
+"ok": false,
+"tin": 32940,
+"tout": 11787,
+"cost": 0.0124813,
+"ms": 43428
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Imran",
+"ok": false,
+"tin": 91456,
+"tout": 2877,
+"cost": 0.0197295,
+"ms": 12019
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 91463,
+"tout": 669,
+"cost": 0.018626900000000002,
+"ms": 2924
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Jonas",
+"ok": false,
+"tin": 91456,
+"tout": 3361,
+"cost": 0.0199715,
+"ms": 13492
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 91463,
+"tout": 919,
+"cost": 0.018751900000000002,
+"ms": 3938
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Bruno",
+"ok": false,
+"tin": 91456,
+"tout": 4318,
+"cost": 0.02045,
+"ms": 17473
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Bruno",
+"answer": "Chen",
+"ok": false,
+"tin": 91463,
+"tout": 4793,
+"cost": 0.020688900000000003,
+"ms": 19287
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Farah",
+"ok": false,
+"tin": 91456,
+"tout": 4848,
+"cost": 0.020715,
+"ms": 19370
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 91463,
+"tout": 1515,
+"cost": 0.0190499,
+"ms": 6210
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 129327,
+"tout": 1964,
+"cost": 0.134236,
+"ms": 7869
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 129334,
+"tout": 1656,
+"cost": 0.133473,
+"ms": 6585
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Emeka",
+"ok": false,
+"tin": 129327,
+"tout": 2906,
+"cost": 0.136591,
+"ms": 11908
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 129334,
+"tout": 1713,
+"cost": 0.1336155,
+"ms": 6700
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Chen",
+"ok": false,
+"tin": 129327,
+"tout": 3449,
+"cost": 0.1379485,
+"ms": 13717
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"tin": 129334,
+"tout": 4147,
+"cost": 0.1397005,
+"ms": 16046
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 129327,
+"tout": 3021,
+"cost": 0.1368785,
+"ms": 11471
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 129334,
+"tout": 3866,
+"cost": 0.138998,
+"ms": 14905
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 3750,
+"tout": 394,
+"cost": 0.0009468,
+"ms": 2020
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 3757,
+"tout": 405,
+"cost": 0.0009537,
+"ms": 1810
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 3750,
+"tout": 596,
+"cost": 0.0010478,
+"ms": 2536
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Dalia",
+"answer": "Dalia",
+"ok": true,
+"tin": 3757,
+"tout": 461,
+"cost": 0.0009817,
+"ms": 2052
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 3750,
+"tout": 638,
+"cost": 0.0010688,
+"ms": 2965
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 3757,
+"tout": 408,
+"cost": 0.0009552,
+"ms": 2027
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 3750,
+"tout": 441,
+"cost": 0.0009703,
+"ms": 2067
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 3757,
+"tout": 391,
+"cost": 0.0009467000000000001,
+"ms": 1799
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 4774,
+"tout": 592,
+"cost": 0.0012506000000000001,
+"ms": 2596
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 4781,
+"tout": 356,
+"cost": 0.001134,
+"ms": 2042
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 4774,
+"tout": 739,
+"cost": 0.0013241000000000001,
+"ms": 3147
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Dalia",
+"answer": "Dalia",
+"ok": true,
+"tin": 4781,
+"tout": 1037,
+"cost": 0.0014745000000000001,
+"ms": 4568
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 4774,
+"tout": 1748,
+"cost": 0.0018286,
+"ms": 6727
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 4781,
+"tout": 1122,
+"cost": 0.0015170000000000001,
+"ms": 5076
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 4774,
+"tout": 2267,
+"cost": 0.0020881,
+"ms": 8105
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 4781,
+"tout": 978,
+"cost": 0.001445,
+"ms": 3919
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 23531,
+"tout": 5058,
+"cost": 0.007235,
+"ms": 19379
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 23538,
+"tout": 880,
+"cost": 0.005147400000000001,
+"ms": 3807
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 23531,
+"tout": 1633,
+"cost": 0.0055225000000000005,
+"ms": 6595
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Dalia",
+"answer": "Dalia",
+"ok": true,
+"tin": 23538,
+"tout": 688,
+"cost": 0.005051400000000001,
+"ms": 3054
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 23531,
+"tout": 1316,
+"cost": 0.005364000000000001,
+"ms": 5429
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 23538,
+"tout": 1082,
+"cost": 0.005248400000000001,
+"ms": 4397
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 23531,
+"tout": 1365,
+"cost": 0.0053885,
+"ms": 5630
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 23538,
+"tout": 1252,
+"cost": 0.005333400000000001,
+"ms": 5272
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 32908,
+"tout": 3323,
+"cost": 0.0082429,
+"ms": 12998
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Noor",
+"answer": "Luca",
+"ok": false,
+"tin": 32915,
+"tout": 7475,
+"cost": 0.010320300000000001,
+"ms": 28988
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 32908,
+"tout": 1600,
+"cost": 0.0073814,
+"ms": 6229
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Dalia",
+"answer": "Dalia",
+"ok": true,
+"tin": 32915,
+"tout": 6979,
+"cost": 0.0100723,
+"ms": 27025
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 32908,
+"tout": 5613,
+"cost": 0.0093879,
+"ms": 20668
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 32915,
+"tout": 2549,
+"cost": 0.0078573,
+"ms": 9844
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Luca",
+"answer": "Jonas",
+"ok": false,
+"tin": 32908,
+"tout": 5280,
+"cost": 0.0092214,
+"ms": 19781
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 32915,
+"tout": 3978,
+"cost": 0.008571800000000001,
+"ms": 15447
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 91305,
+"tout": 1253,
+"cost": 0.0188873,
+"ms": 5376
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 91312,
+"tout": 3399,
+"cost": 0.0199617,
+"ms": 13625
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 91305,
+"tout": 980,
+"cost": 0.018750799999999998,
+"ms": 4340
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Dalia",
+"answer": "Dalia",
+"ok": true,
+"tin": 91312,
+"tout": 1581,
+"cost": 0.0190527,
+"ms": 6139
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Kavya",
+"ok": false,
+"tin": 91305,
+"tout": 1126,
+"cost": 0.018823799999999998,
+"ms": 4910
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Asha",
+"ok": false,
+"tin": 91312,
+"tout": 1881,
+"cost": 0.0192027,
+"ms": 7425
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Luca",
+"answer": "Chen",
+"ok": false,
+"tin": 91305,
+"tout": 3518,
+"cost": 0.020019799999999997,
+"ms": 14266
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Chen",
+"answer": "Asha",
+"ok": false,
+"tin": 91312,
+"tout": 4172,
+"cost": 0.0203482,
+"ms": 17095
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Asha",
+"answer": "Luca",
+"ok": false,
+"tin": 129313,
+"tout": 2245,
+"cost": 0.1349245,
+"ms": 9231
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 129320,
+"tout": 5826,
+"cost": 0.14388399999999998,
+"ms": 22142
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 129313,
+"tout": 2993,
+"cost": 0.1367945,
+"ms": 11814
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Dalia",
+"answer": "Dalia",
+"ok": true,
+"tin": 129320,
+"tout": 3504,
+"cost": 0.13807899999999998,
+"ms": 14107
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Noor",
+"ok": false,
+"tin": 129313,
+"tout": 3192,
+"cost": 0.137292,
+"ms": 12381
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Noor",
+"ok": false,
+"tin": 129320,
+"tout": 3077,
+"cost": 0.13701149999999998,
+"ms": 11591
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Luca",
+"answer": "Asha",
+"ok": false,
+"tin": 129313,
+"tout": 2991,
+"cost": 0.1367895,
+"ms": 12076
+},
+{
+"model": "haiku",
+"seed": 1,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Chen",
+"answer": "UNKNOWN",
+"ok": false,
+"tin": 129320,
+"tout": 3431,
+"cost": 0.13789649999999998,
+"ms": 14147
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 3765,
+"tout": 279,
+"cost": 0.0008923,
+"ms": 1364
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 3772,
+"tout": 288,
+"cost": 0.0008982,
+"ms": 1314
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 3765,
+"tout": 357,
+"cost": 0.0009312999999999999,
+"ms": 1810
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 3772,
+"tout": 278,
+"cost": 0.0008932,
+"ms": 1360
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 3765,
+"tout": 374,
+"cost": 0.0009398,
+"ms": 1803
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 3772,
+"tout": 312,
+"cost": 0.0009102,
+"ms": 1576
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 3765,
+"tout": 271,
+"cost": 0.0008883,
+"ms": 1453
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 3772,
+"tout": 503,
+"cost": 0.0010057,
+"ms": 2078
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 4788,
+"tout": 945,
+"cost": 0.0014299,
+"ms": 3425
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 4795,
+"tout": 662,
+"cost": 0.0012898000000000002,
+"ms": 2613
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 4788,
+"tout": 1654,
+"cost": 0.0017844000000000002,
+"ms": 6033
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 4795,
+"tout": 1120,
+"cost": 0.0015188,
+"ms": 4431
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 4788,
+"tout": 1392,
+"cost": 0.0016534000000000002,
+"ms": 4909
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 4795,
+"tout": 2345,
+"cost": 0.0021313,
+"ms": 9153
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 4788,
+"tout": 1399,
+"cost": 0.0016569000000000002,
+"ms": 5415
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 4795,
+"tout": 671,
+"cost": 0.0012943000000000002,
+"ms": 2713
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 23698,
+"tout": 876,
+"cost": 0.0051773999999999995,
+"ms": 3825
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 23705,
+"tout": 434,
+"cost": 0.0049578,
+"ms": 2021
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 23698,
+"tout": 4609,
+"cost": 0.0070439000000000005,
+"ms": 17704
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 23705,
+"tout": 1303,
+"cost": 0.0053923,
+"ms": 5205
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 23698,
+"tout": 6849,
+"cost": 0.0081639,
+"ms": 25126
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 23705,
+"tout": 787,
+"cost": 0.0051343000000000005,
+"ms": 3577
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 23698,
+"tout": 4958,
+"cost": 0.0072184,
+"ms": 19634
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 23705,
+"tout": 790,
+"cost": 0.0051358,
+"ms": 3399
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Hana",
+"answer": "Dalia",
+"ok": false,
+"tin": 32883,
+"tout": 12681,
+"cost": 0.0129169,
+"ms": 45096
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 32890,
+"tout": 1201,
+"cost": 0.0071783,
+"ms": 4841
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Asha",
+"ok": false,
+"tin": 32883,
+"tout": 3488,
+"cost": 0.0083204,
+"ms": 13538
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 32890,
+"tout": 1622,
+"cost": 0.0073888,
+"ms": 6580
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Noor",
+"answer": "Dalia",
+"ok": false,
+"tin": 32883,
+"tout": 3027,
+"cost": 0.0080899,
+"ms": 11595
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 32890,
+"tout": 2395,
+"cost": 0.007775300000000001,
+"ms": 9264
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Kavya",
+"ok": false,
+"tin": 32883,
+"tout": 3207,
+"cost": 0.0081799,
+"ms": 12352
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Hana",
+"ok": false,
+"tin": 32890,
+"tout": 6924,
+"cost": 0.0100398,
+"ms": 26650
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Hana",
+"answer": "Farah",
+"ok": false,
+"tin": 91428,
+"tout": 2711,
+"cost": 0.0196409,
+"ms": 11165
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 91435,
+"tout": 2467,
+"cost": 0.0195203,
+"ms": 9603
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 91428,
+"tout": 3753,
+"cost": 0.020161899999999996,
+"ms": 14725
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 91435,
+"tout": 4758,
+"cost": 0.0206658,
+"ms": 19341
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 91428,
+"tout": 1545,
+"cost": 0.0190579,
+"ms": 6359
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 91435,
+"tout": 1797,
+"cost": 0.0191853,
+"ms": 7299
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 91428,
+"tout": 2109,
+"cost": 0.019339899999999997,
+"ms": 8611
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Hana",
+"ok": false,
+"tin": 91435,
+"tout": 2941,
+"cost": 0.0197573,
+"ms": 12338
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Hana",
+"answer": "Dalia",
+"ok": false,
+"tin": 129266,
+"tout": 903,
+"cost": 0.1315225,
+"ms": 4116
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 129273,
+"tout": 3240,
+"cost": 0.137372,
+"ms": 12987
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 129266,
+"tout": 3055,
+"cost": 0.13690249999999998,
+"ms": 11698
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 129273,
+"tout": 2805,
+"cost": 0.1362845,
+"ms": 11377
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 129266,
+"tout": 2336,
+"cost": 0.135105,
+"ms": 8918
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Hana",
+"answer": "Priya",
+"ok": false,
+"tin": 129273,
+"tout": 4853,
+"cost": 0.1414045,
+"ms": 17828
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 129266,
+"tout": 3826,
+"cost": 0.13882999999999998,
+"ms": 15252
+},
+{
+"model": "haiku",
+"seed": 2,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 129273,
+"tout": 4533,
+"cost": 0.1406045,
+"ms": 17958
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 3724,
+"tout": 448,
+"cost": 0.0009686000000000001,
+"ms": 2195
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 3731,
+"tout": 268,
+"cost": 0.00088,
+"ms": 1451
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 3724,
+"tout": 533,
+"cost": 0.0010111,
+"ms": 2515
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 3731,
+"tout": 430,
+"cost": 0.000961,
+"ms": 1974
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 3724,
+"tout": 537,
+"cost": 0.0010131,
+"ms": 2439
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 3731,
+"tout": 547,
+"cost": 0.0010195,
+"ms": 2409
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 3724,
+"tout": 753,
+"cost": 0.0011211,
+"ms": 3427
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Asha",
+"answer": "Goran",
+"ok": false,
+"tin": 3731,
+"tout": 424,
+"cost": 0.0009580000000000001,
+"ms": 2000
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 4774,
+"tout": 1169,
+"cost": 0.0015391,
+"ms": 4270
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 4781,
+"tout": 560,
+"cost": 0.0012360000000000001,
+"ms": 2431
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 4774,
+"tout": 665,
+"cost": 0.0012871000000000002,
+"ms": 3047
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 4781,
+"tout": 587,
+"cost": 0.0012495000000000002,
+"ms": 2641
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 4774,
+"tout": 1084,
+"cost": 0.0014966,
+"ms": 4449
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 4781,
+"tout": 927,
+"cost": 0.0014195000000000002,
+"ms": 4318
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 4774,
+"tout": 1037,
+"cost": 0.0014731000000000002,
+"ms": 3986
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 4781,
+"tout": 699,
+"cost": 0.0013055000000000002,
+"ms": 3162
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 23598,
+"tout": 8589,
+"cost": 0.009013899999999998,
+"ms": 31880
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 23605,
+"tout": 977,
+"cost": 0.0052093,
+"ms": 4321
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 23598,
+"tout": 9135,
+"cost": 0.0092869,
+"ms": 32642
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 23605,
+"tout": 1283,
+"cost": 0.0053623,
+"ms": 4979
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 23598,
+"tout": 887,
+"cost": 0.0051629,
+"ms": 3847
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Luca",
+"answer": "Asha",
+"ok": false,
+"tin": 23605,
+"tout": 3238,
+"cost": 0.0063398,
+"ms": 13235
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 23598,
+"tout": 1695,
+"cost": 0.0055669,
+"ms": 7192
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 23605,
+"tout": 12505,
+"cost": 0.0109733,
+"ms": 44674
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 32892,
+"tout": 697,
+"cost": 0.006926700000000001,
+"ms": 3049
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 32899,
+"tout": 738,
+"cost": 0.006948600000000001,
+"ms": 3188
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 32892,
+"tout": 1437,
+"cost": 0.007296700000000001,
+"ms": 5899
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 32899,
+"tout": 4984,
+"cost": 0.0090716,
+"ms": 19665
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 32892,
+"tout": 5761,
+"cost": 0.0094587,
+"ms": 18925
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 32899,
+"tout": 2065,
+"cost": 0.007612100000000001,
+"ms": 8491
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 32892,
+"tout": 12275,
+"cost": 0.0127157,
+"ms": 44659
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 32899,
+"tout": 1960,
+"cost": 0.0075596000000000005,
+"ms": 7894
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Priya",
+"ok": false,
+"tin": 91400,
+"tout": 2911,
+"cost": 0.0197353,
+"ms": 12184
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 91407,
+"tout": 726,
+"cost": 0.018644200000000003,
+"ms": 3313
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Priya",
+"answer": "Mina",
+"ok": false,
+"tin": 91400,
+"tout": 3213,
+"cost": 0.0198863,
+"ms": 13121
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Hana",
+"answer": "Luca",
+"ok": false,
+"tin": 91407,
+"tout": 9429,
+"cost": 0.0229957,
+"ms": 35462
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Hana",
+"answer": "Asha",
+"ok": false,
+"tin": 91400,
+"tout": 2118,
+"cost": 0.0193388,
+"ms": 8992
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 91407,
+"tout": 2214,
+"cost": 0.0193882,
+"ms": 8809
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Priya",
+"answer": "Goran",
+"ok": false,
+"tin": 91400,
+"tout": 3008,
+"cost": 0.0197838,
+"ms": 12527
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 91407,
+"tout": 1129,
+"cost": 0.018845700000000003,
+"ms": 4526
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 129265,
+"tout": 2494,
+"cost": 0.13549899999999998,
+"ms": 10166
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Kavya",
+"answer": "Hana",
+"ok": false,
+"tin": 129272,
+"tout": 3308,
+"cost": 0.137541,
+"ms": 12832
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Priya",
+"answer": "Mina",
+"ok": false,
+"tin": 129265,
+"tout": 2128,
+"cost": 0.13458399999999998,
+"ms": 8669
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Hana",
+"answer": "Mina",
+"ok": false,
+"tin": 129272,
+"tout": 3346,
+"cost": 0.137636,
+"ms": 13183
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"tin": 129265,
+"tout": 3546,
+"cost": 0.138129,
+"ms": 14105
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Luca",
+"answer": "Luca",
+"ok": true,
+"tin": 129272,
+"tout": 2646,
+"cost": 0.135886,
+"ms": 10890
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 129265,
+"tout": 4174,
+"cost": 0.139699,
+"ms": 16026
+},
+{
+"model": "haiku",
+"seed": 3,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"tin": 129272,
+"tout": 4208,
+"cost": 0.139791,
+"ms": 16734
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 3757,
+"tout": 257,
+"cost": 0.0008797000000000001,
+"ms": 1538
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 3764,
+"tout": 401,
+"cost": 0.0009531000000000001,
+"ms": 1780
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 3757,
+"tout": 343,
+"cost": 0.0009227,
+"ms": 1654
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 3764,
+"tout": 439,
+"cost": 0.0009721,
+"ms": 2095
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 3757,
+"tout": 507,
+"cost": 0.0010047,
+"ms": 2361
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 3764,
+"tout": 281,
+"cost": 0.0008931000000000001,
+"ms": 1455
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 3757,
+"tout": 348,
+"cost": 0.0009252,
+"ms": 1667
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 3764,
+"tout": 489,
+"cost": 0.0009971000000000001,
+"ms": 2143
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 4782,
+"tout": 754,
+"cost": 0.0013332,
+"ms": 2952
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 4789,
+"tout": 1594,
+"cost": 0.0017545999999999998,
+"ms": 5979
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 4782,
+"tout": 1019,
+"cost": 0.0014657000000000001,
+"ms": 4092
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 4789,
+"tout": 583,
+"cost": 0.0012491,
+"ms": 2840
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 4782,
+"tout": 767,
+"cost": 0.0013397,
+"ms": 3183
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 4789,
+"tout": 556,
+"cost": 0.0012356,
+"ms": 2688
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 4782,
+"tout": 1546,
+"cost": 0.0017292000000000002,
+"ms": 5685
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 2000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 4789,
+"tout": 1467,
+"cost": 0.0016911,
+"ms": 5570
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Farah",
+"ok": false,
+"tin": 23582,
+"tout": 865,
+"cost": 0.005148700000000001,
+"ms": 3662
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 23589,
+"tout": 394,
+"cost": 0.0049146,
+"ms": 1946
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 23582,
+"tout": 5861,
+"cost": 0.007646700000000001,
+"ms": 22277
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 23589,
+"tout": 437,
+"cost": 0.0049361,
+"ms": 2026
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Imran",
+"answer": "Kavya",
+"ok": false,
+"tin": 23582,
+"tout": 2243,
+"cost": 0.0058377,
+"ms": 8741
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 23589,
+"tout": 1499,
+"cost": 0.0054671,
+"ms": 6294
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Oskar",
+"ok": false,
+"tin": 23582,
+"tout": 1246,
+"cost": 0.0053392000000000005,
+"ms": 5070
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "plain",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 23589,
+"tout": 588,
+"cost": 0.0050116,
+"ms": 2647
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 32892,
+"tout": 1582,
+"cost": 0.0073692,
+"ms": 6438
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 32899,
+"tout": 3101,
+"cost": 0.008130100000000001,
+"ms": 12201
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 32892,
+"tout": 4762,
+"cost": 0.0089592,
+"ms": 18280
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 32899,
+"tout": 5839,
+"cost": 0.0094991,
+"ms": 21885
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Imran",
+"answer": "Kavya",
+"ok": false,
+"tin": 32892,
+"tout": 4181,
+"cost": 0.008668700000000001,
+"ms": 16333
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 32899,
+"tout": 3430,
+"cost": 0.008294600000000001,
+"ms": 13320
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Oskar",
+"ok": false,
+"tin": 32892,
+"tout": 11204,
+"cost": 0.0121802,
+"ms": 41117
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 16000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Farah",
+"answer": "Farah",
+"ok": true,
+"tin": 32899,
+"tout": 1132,
+"cost": 0.007145600000000001,
+"ms": 4690
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 91582,
+"tout": 1309,
+"cost": 0.0189707,
+"ms": 5778
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 91589,
+"tout": 3974,
+"cost": 0.020304600000000003,
+"ms": 15277
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 91582,
+"tout": 3407,
+"cost": 0.020019699999999998,
+"ms": 14291
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 91589,
+"tout": 597,
+"cost": 0.0186161,
+"ms": 2800
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Imran",
+"answer": "Kavya",
+"ok": false,
+"tin": 91582,
+"tout": 3421,
+"cost": 0.020026699999999998,
+"ms": 14002
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 91589,
+"tout": 2975,
+"cost": 0.019805100000000003,
+"ms": 12009
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 91582,
+"tout": 5130,
+"cost": 0.0208812,
+"ms": 20457
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "plain",
+"kind": "order",
+"gold": "Farah",
+"answer": "Oskar",
+"ok": false,
+"tin": 91589,
+"tout": 6672,
+"cost": 0.021653600000000002,
+"ms": 25404
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Mina",
+"answer": "Farah",
+"ok": false,
+"tin": 129306,
+"tout": 3180,
+"cost": 0.13725500000000002,
+"ms": 12769
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"tin": 129313,
+"tout": 2570,
+"cost": 0.135737,
+"ms": 10455
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"tin": 129306,
+"tout": 3408,
+"cost": 0.137825,
+"ms": 13273
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"tin": 129313,
+"tout": 5572,
+"cost": 0.143242,
+"ms": 20806
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"tin": 129306,
+"tout": 2961,
+"cost": 0.1367075,
+"ms": 11499
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"tin": 129313,
+"tout": 4410,
+"cost": 0.14033700000000002,
+"ms": 17292
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Oskar",
+"ok": false,
+"tin": 129306,
+"tout": 2002,
+"cost": 0.13431,
+"ms": 8438
+},
+{
+"model": "haiku",
+"seed": 4,
+"size": 64000,
+"noise": "lookalike",
+"kind": "order",
+"gold": "Farah",
+"answer": "Oskar",
+"ok": false,
+"tin": 129313,
+"tout": 3438,
+"cost": 0.137907,
+"ms": 13629
 }
 ]
 }

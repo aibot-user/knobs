@@ -31,7 +31,7 @@ jobs:
     environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir site && cp -r index.html style.css icon.svg preview.png src site/
+      - run: mkdir -p site/paper && cp -r index.html style.css icon.svg preview.png src site/ && cp research/paper/index.html research/paper/paper.pdf site/paper/
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
       - id: deploy

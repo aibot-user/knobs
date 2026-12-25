@@ -15,6 +15,10 @@
 
 Every lab has explanations at three depths (intuition, mechanics, maths), equivalent PyTorch-style code, and experiments that tick themselves off when you succeed. Settings live in the URL, so you can share exactly what you are looking at.
 
+## The paper
+
+[Keep the record, date the facts](https://aibot-user.github.io/knobs/paper/): a survey of 2026 research on context and memory for LLM agents, with four small tests. Source, data and harnesses are in [`research/`](research/).
+
 ## Run it
 There is nothing to install or build.
 ```sh
