@@ -86,9 +86,9 @@ export default {
     intuition: `<p>Computers store text as bytes, which are numbers from 0 to 255. We could feed those straight to a model, but then even “the” would take three steps to read.</p>
       <p>Byte-pair encoding finds a shortcut. It looks through the corpus for the two neighbours that appear together most often and glues them into one new token. Then it looks again. Press <b>Next merge</b> and watch letters become fragments, and fragments become whole words.</p>
       <p>Common text gets short codes, and unfamiliar text falls back to small pieces. That is why the same idea can cost several times more in a language the tokeniser rarely saw.</p>`,
-    mechanics: `<ol><li>Split the corpus into words, keeping the space in front of each word attached. Merges never cross these splits.</li><li>Write each word as its UTF-8 bytes. These are tokens 0 to 255.</li><li>Count every neighbouring pair, join the most frequent one, and give it the next free id.</li><li>Repeat until the vocabulary is as big as you want.</li></ol>
+    mechanics: `<ol><li>Split the corpus into words, numbers and punctuation, keeping one space in front attached. Merges never cross these splits.</li><li>Write each word as its UTF-8 bytes. These are tokens 0 to 255.</li><li>Count every neighbouring pair, join the most frequent one, and give it the next free id.</li><li>Repeat until the vocabulary is as big as you want.</li></ol>
       <p>To tokenise new text, start from its bytes and replay the merges in the order they were learned. Nothing is ever “unknown”: at worst a character stays as raw bytes. Chips with a dashed edge are bytes that make up only <em>part</em> of a character.</p>
-      <p>An accented letter such as é usually takes 2 bytes, most Hindi and Chinese characters 3, and one emoji 4 or many more: 👩‍🚀 is a woman, an invisible joiner and a rocket, 11 bytes in all.</p>
+      <p>An accented letter such as é usually takes 2 bytes. Most Chinese characters take 3, and so does each Hindi letter or vowel sign, so one visible Hindi character can take 6 or more. One emoji takes 4 or many more: 👩‍🚀 is a woman, an invisible joiner and a rocket, 11 bytes in all.</p>
       <p>Real tokenisers do the same with far more text and many thousands of merges, so your counts here will be higher than theirs. This is also part of why models find spelling and arithmetic awkward: they see chunks, not letters or digits.</p>`,
     maths: `<p>If the current corpus is a sequence t over vocabulary V, each round picks</p><p class="eq">(a, b)* = argmax<sub>(a,b)</sub> count(a, b)</p><p>and adds the token ab, so after m merges |V| = 256 + m. A merge with count c removes c tokens (slightly fewer when pairs overlap, as in “aaa”).</p>
       <p>Word frequency is roughly Zipfian, so early merges save a great deal and later ones little. That is the flattening curve in the chart.</p>
@@ -106,6 +106,7 @@ def train(words, num_merges):            # words: {tuple_of_byte_ids: count}
                 pairs[pair] += n
         if not pairs: break
         best = max(pairs, key=pairs.get)
+        if pairs[best] < 2: break            # nothing repeats any more
         merges[best] = new_id
         words = {merge(ids, best, new_id): n for ids, n in words.items()}
     return merges
@@ -122,7 +123,7 @@ def merge(ids, pair, new_id):
     { id: 'word', text: 'Add merges until a whole word of seven or more letters is a single token.' },
     { id: 'ratio', text: 'Type 20 or more characters that reach 4 characters per token.' },
     { id: 'break', text: 'Break it: write one single visible character that costs 10 or more tokens.' },
-    { id: 'teach', text: 'Edit the corpus so that it learns another script: get a non-Latin character of 3 or more bytes into a single token.' },
+    { id: 'teach', text: 'Edit the corpus so that it learns another script: get one non-Latin letter of 3 or more bytes, such as अ or 学, into a single token.' },
   ],
   mount({ stage, ui, achieve }) {
     const el = ui.el;
@@ -190,7 +191,7 @@ def merge(ids, pair, new_id):
         if (used.some((m) => { const t = show(vocab[m.id]); return t.whole && /^␣?\p{L}{7,}$/u.test(t.text) && words.has(t.text.replace('␣', '')); })) achieve('word');
         if (n >= 20 && ids.length && n / ids.length >= 4) achieve('ratio');
         if (n === 1 && ids.length >= 10) achieve('break');
-        if (used.some((m) => { const t = show(vocab[m.id]); return t.whole && vocab[m.id].length >= 3 && [...t.text.replace('␣', '')].length === 1; })) achieve('teach');
+        if (used.some((m) => { const t = show(vocab[m.id]); return t.whole && vocab[m.id].length >= 3 && /^␣?(?!\p{Script=Latin})\p{L}$/u.test(t.text); })) achieve('teach');
       }
       touched = true;
     }
