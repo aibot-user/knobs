@@ -126,8 +126,8 @@ class GPT(nn.Module):
 
 loss = F.cross_entropy(model(ids).flatten(0, 1), targets.flatten())`,
   experiments: [
-    { id: 'context', text: 'Beat the letter-frequency line on the story by 1 or more. It is now using context.' },
-    { id: 'words', text: 'Get the story loss below 0.8 and read what it writes.' },
+    { id: 'context', text: 'Let it see only 8 characters at a time, and still beat the letter-frequency line on the story by 1 or more.' },
+    { id: 'words', text: 'Shrink it to one layer with one head, and still get the story loss below 1. Read what it writes.' },
     { id: 'reverse', text: 'Teach it to reverse letters with 98% accuracy.' },
     { id: 'blind', text: 'Break it: once it can reverse, switch off <b>Position</b> and watch accuracy drop below 50%.' },
     { id: 'alone', text: 'Train the story for 300 steps from a restart with <b>Attention</b> off. See where the loss gets stuck.' },
@@ -373,8 +373,8 @@ loss = F.cross_entropy(model(ids).flatten(0, 1), targets.flatten())`,
         stats.set({ loss, 'choosing between': `${fmt(Math.exp(loss), 2)}`, accuracy: `${Math.round(acc * 100)}%`, 'ms a step': fmt(ms, 2) }); refresh();
         const n = history.length;
         if (n < 20) return;
-        if (task.kind === 'story' && loss < task.frequency - 1) achieve('context');
-        if (task.kind === 'story' && loss < 0.8) achieve('words');
+        if (task.kind === 'story' && ctx.value === '8' && loss < task.frequency - 1) achieve('context');
+        if (task.kind === 'story' && layers.value === 1 && heads.value === '1' && loss < 1) achieve('words');
         if (task.kind === 'reverse' && parts.position.value && acc >= 0.98) { couldReverse = true; achieve('reverse'); }
         if (couldReverse && !parts.position.value && acc < 0.5) achieve('blind');
         if (task.kind === 'story' && untouched && n >= 300) achieve('alone');
