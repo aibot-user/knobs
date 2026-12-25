@@ -54,7 +54,7 @@ export default {
   depths: {
     intuition: `<p>The network must colour the square so that circles sit on orange and squares sit on blue. It starts with random weights, so its first guess is nonsense.</p>
       <p>Look at the small pictures inside the network. In the first layer every neuron can only split the square with one straight edge. The next layer adds those splits together, so its neurons show corners and curves. The output adds those up once more.</p>
-      <p>Nobody tells a neuron which edge to draw. Each training step nudges every weight a little in whichever direction makes the total error smaller.</p>`,
+      <p>Nobody tells a neuron which edge to draw. Each training step nudges every weight a little in the direction that should make the total error smaller.</p>`,
     mechanics: `<p>A layer multiplies its inputs by a weight matrix, adds a bias, then applies an <b>activation</b>. Without the activation, any number of layers would collapse into a single straight line.</p>
       <p>One step here is: run every point forward, measure the error with <b>binary cross-entropy</b>, run backwards to get each weight’s gradient, and let Adam update the weights.</p>
       <p>More neurons give more edges to work with. More layers let edges be reused. The spiral is hard because its shape needs many edges in the right order.</p>`,
@@ -66,25 +66,26 @@ export default {
   code: `
 import torch, torch.nn as nn
 
-net = nn.Sequential(nn.Linear(2, 6), nn.Tanh(),
-                    nn.Linear(6, 4), nn.Tanh(),
-                    nn.Linear(4, 1))
+net = nn.Sequential(nn.Linear(2, 5), nn.Tanh(),
+                    nn.Linear(5, 5), nn.Tanh(),
+                    nn.Linear(5, 1))
 opt = torch.optim.Adam(net.parameters(), lr=0.03)
 
 for step in range(2000):
+    # x: [200, 2], y: [200] of 0. or 1.
     loss = nn.functional.binary_cross_entropy_with_logits(net(x).squeeze(), y)
     opt.zero_grad()
     loss.backward()
     opt.step()`,
   experiments: [
     { id: 'circle', text: 'Reach 98% accuracy on the circle with a single hidden layer.' },
-    { id: 'minimal', text: 'Solve XOR (98%) with only 2 or 3 neurons in one hidden layer.' },
+    { id: 'minimal', text: 'Solve XOR (98%) with only 3 neurons in one hidden layer. If it gets stuck, press Restart.' },
     { id: 'spiral', text: 'Reach 95% on the spiral.' },
     { id: 'diverge', text: 'Break it: push the learning rate until the loss climbs above 2.' },
   ],
   mount({ stage, ui, achieve }) {
     const field = ui.panel(stage, 'What the network believes', { note: 'Orange: circles. Blue: squares. Pale: unsure.' });
-    const wires = ui.panel(stage, 'Inside the network', { note: 'Each tile is the same square, as one neuron sees it. Line thickness is weight.' });
+    const wires = ui.panel(stage, 'Inside the network', { note: 'Each tile is the square as one neuron sees it. Thick line: large weight. Orange: positive.' });
     const perf = ui.panel(stage, 'Performance', { wide: true });
 
     let g = ui.group('Data');
@@ -100,14 +101,14 @@ for step in range(2000):
     let data, x, y, net, opt, loss, acc, seed = 2;
     const fieldCv = ui.canvas(field, { label: 'Decision regions with training points', height: (w) => Math.min(w, 420), draw: (c, w, h) => drawField(c, w, h, net, data) });
     const netCv = ui.canvas(wires, { label: 'Network diagram with each neuron’s response', height: (w) => Math.min(w, 420), draw: drawNet });
-    const stats = ui.stats(perf, ['loss', 'accuracy', 'weights']);
+    const stats = ui.stats(perf, ['loss', 'accuracy', 'weights and biases']);
     const chart = ui.chart(perf, { label: 'Loss and accuracy over training', series: [{ name: 'loss', color: 'ink' }, { name: 'accuracy', color: 'good' }], min: 0 });
 
     function reset(newData) {
       if (newData || !data) { data = makeData(kind.value, 200, noise.value); x = tensor(data.flatMap((p) => [p.x, p.y]), [data.length, 2]); y = data.map((p) => p.c); }
       net = new MLP([2, ...Array(depth.value).fill(width.value), 1], act.value, seed);
       opt = new Optimizer(net.params, { lr: lr.value });
-      stats.set({ weights: String(net.params.reduce((n, p) => n + p.size, 0)) }); chart.clear(); fieldCv.redraw(); netCv.redraw();
+      stats.set({ 'weights and biases': String(net.params.reduce((n, p) => n + p.size, 0)) }); chart.clear(); fieldCv.redraw(); netCv.redraw();
     }
     function step() {
       const z = net.f(x), L = bceLogits(z, y); loss = L.item();
@@ -133,9 +134,9 @@ for step in range(2000):
 
     reset();
     ui.trainer({ step, parent: g, stepsPerFrame: 2, restart: () => { seed++; reset(); }, onFrame() {
-      fieldCv.redraw(); netCv.redraw(); stats.set({ loss, accuracy: `${Math.round(acc * 100)}%` });
+      fieldCv.redraw(); netCv.redraw(); stats.set({ loss, accuracy: `${+(acc * 100).toFixed(1)}%` });
       if (kind.value === 'circle' && depth.value === 1 && acc >= 0.98) achieve('circle');
-      if (kind.value === 'xor' && depth.value === 1 && width.value <= 3 && width.value >= 2 && acc >= 0.98) achieve('minimal');
+      if (kind.value === 'xor' && depth.value === 1 && width.value <= 3 && acc >= 0.98) achieve('minimal');
       if (kind.value === 'spiral' && acc >= 0.95) achieve('spiral');
       if (loss > 2) achieve('diverge');
     } });
