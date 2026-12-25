@@ -41,12 +41,12 @@ const N = 161, axis = Array.from({ length: N }, (_, i) => -1 + 2 * i / (N - 1)),
 
 export default {
   id: 'overfit',
-  tagline: 'A big network can hit every training point and still be wrong everywhere in between.',
+  tagline: 'A big network can hit every training point and still be wrong in between.',
   depths: {
     intuition: `<p>The dashed line is the truth. The network never sees it. It sees only the solid circles, and each of those is knocked off the line by random noise.</p>
       <p>At first the curve finds the broad shape, and it gets better on both sets of points. Then it runs out of real pattern to learn, so it starts bending to touch each circle. It is now memorising noise. The training loss keeps falling, but the loss on the hollow squares, which it never trained on, climbs.</p>
       <p>That split is <b>overfitting</b>. The remedies all make memorising harder: more data, a smaller network, weight decay, dropout, or simply stopping in time.</p>`,
-    mechanics: `<p>The points are divided into a <b>training set</b>, which sets the weights, and a <b>held-out set</b>, which only measures. The gap between the two losses is what to watch.</p>
+    mechanics: `<p>The points are divided into a <b>training set</b>, which sets the weights, and a <b>held-out set</b>, which only measures. The gap between the two losses is what to watch. The chart is cut off at 0.001, though training loss can go far lower.</p>
       <ul><li><b>Model size</b> sets how wiggly the curve can be. The first layer here uses sine waves rather than tanh, so that this small network can bend as sharply as a big one.</li>
       <li><b>Weight decay</b> shrinks every weight a little at each step. Large weights make sharp bends, so the curve stays smoother.</li>
       <li><b>Dropout</b> switches off random neurons in the second hidden layer during training, so no single neuron can own one data point. It is off when we measure and draw.</li>
@@ -68,6 +68,8 @@ class Sine(nn.Module):
 net = nn.Sequential(nn.Linear(1, 40), Sine(),
                     nn.Linear(40, 40), nn.Tanh(), nn.Dropout(0.2),
                     nn.Linear(40, 1))
+nn.init.normal_(net[0].weight, std=5)           # many waves, from slow to fast
+nn.init.normal_(net[0].bias, std=3)
 opt = torch.optim.AdamW(net.parameters(), lr=0.003, weight_decay=1.0)
 best, best_weights = float("inf"), None
 
@@ -83,11 +85,11 @@ for step in range(4000):
         best, best_weights = held_out, copy.deepcopy(net.state_dict())`,
   experiments: [
     { id: 'overfit', text: 'More data does not make it immune: with 60 or more training points, let held-out loss reach twice its best value.' },
-    { id: 'rewind', text: 'Rescue an overfitted network by rewinding to its best step.' },
-    { id: 'tame', text: 'Keep 40 neurons and 20 or fewer training points, but use weight decay or dropout to hold held-out loss within 1.3 times its best for 1,500 steps in a row.' },
+    { id: 'rewind', text: 'Let held-out loss climb to 1.25 times its best, then rescue the network by rewinding.' },
+    { id: 'tame', text: 'Keep 40 or more neurons, 20 or fewer training points and noise of at least 0.1, but use weight decay or dropout to hold held-out loss within 1.3 times its best for 1,500 steps in a row.' },
     { id: 'break', text: 'Underfit: make even the <em>training</em> loss stay above 0.15 after 500 steps.' },
   ],
-  mount({ stage, ui, achieve }) {
+  mount({ stage, ui, achieve, say }) {
     const fit = ui.panel(stage, 'The fit', { wide: true, note: 'Dashed: the truth. Orange line: the network. Solid circles: training points. Hollow squares: held out, never trained on.' });
     const perf = ui.panel(stage, 'Loss on both sets', { wide: true, note: 'Log scale. When the lines separate, the network is memorising.' });
 
@@ -104,7 +106,7 @@ for step in range(4000):
 
     let train, held, net, opt, last, best, log, stride, n = 0, seed = 3, dataSeed = 4, tame = 0;
     const fitCv = ui.canvas(fit, { label: 'Training points, held-out points, the true curve and the network’s curve', height: (w) => Math.min(380, w * 0.62), draw: drawFit });
-    const stats = ui.stats(perf, ['training', 'held-out', 'gap', 'best held-out', 'weights']);
+    const stats = ui.stats(perf, ['training', 'held-out', 'held-out ÷ training', 'best held-out', 'weights and biases']);
     const lossCv = ui.canvas(perf, { label: 'Training and held-out loss, with the best step marked', height: 210, draw: drawLoss });
 
     function reset(newData) {
@@ -112,7 +114,7 @@ for step in range(4000):
       net = new Curve(width.value, seed); net.p = drop.value;
       opt = new Optimizer(net.params, { lr: 0.003, decay: decay.value });
       n = 0; tame = 0; log = []; stride = 1; last = null; best = { loss: Infinity, step: 0, w: null, curve: null };
-      stats.set({ weights: String(net.size), training: '–', 'held-out': '–', gap: '–', 'best held-out': '–' });
+      stats.set({ 'weights and biases': String(net.size), training: '–', 'held-out': '–', 'held-out ÷ training': '–', 'best held-out': '–' });
       fitCv.redraw(); lossCv.redraw();
     }
     const ratio = () => { const r = last.held / Math.max(last.train, 1e-12); return r > 1000 ? 'over 1000×' : `${r.toFixed(r < 10 ? 1 : 0)}×`; };
@@ -167,14 +169,14 @@ for step in range(4000):
     reset();
     const loop = ui.trainer({ step, parent: g, stepsPerFrame: 3, restart: () => { seed++; dataSeed++; reset(true); }, onFrame() {
       fitCv.redraw(); lossCv.redraw();
-      if (last) stats.set({ training: last.train, 'held-out': last.held, gap: ratio(), 'best held-out': best.loss });
+      if (last) stats.set({ training: last.train, 'held-out': last.held, 'held-out ÷ training': ratio(), 'best held-out': best.loss });
     } });
     ui.buttons([{ label: 'Rewind to best step', onClick: () => {
       if (!best.w) return;
-      const bad = last.held > best.loss * 1.5;
+      const bad = n > 100 && last.held > best.loss * 1.25; // early wobbles do not count
       net.load(best.w); loop.pause(); last = noGrad(() => ({ train: mse(net.f(train.X), train.Y).item(), held: mse(net.f(held.X), held.Y).item() }));
-      stats.set({ training: last.train, 'held-out': last.held, gap: ratio() }); fitCv.redraw();
-      if (bad) achieve('rewind');
+      stats.set({ training: last.train, 'held-out': last.held, 'held-out ÷ training': ratio() }); fitCv.redraw();
+      if (bad) achieve('rewind'); else say('Rewound, but there was little to rescue yet. Train for longer first.');
     } }], g);
   },
 };
