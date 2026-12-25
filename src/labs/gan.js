@@ -78,8 +78,8 @@ export default {
   code: `
 G = nn.Sequential(nn.Linear(4, 32), nn.ReLU(), nn.Linear(32, 32), nn.ReLU(), nn.Linear(32, 2))
 D = nn.Sequential(nn.Linear(2, 32), nn.LeakyReLU(0.1), nn.Linear(32, 32), nn.LeakyReLU(0.1), nn.Linear(32, 1))
-opt_g = torch.optim.RMSprop(G.parameters(), lr=2e-3)
-opt_d = torch.optim.RMSprop(D.parameters(), lr=2e-3)
+opt_g = torch.optim.RMSprop(G.parameters(), lr=3e-3)
+opt_d = torch.optim.RMSprop(D.parameters(), lr=3e-3)
 bce = nn.functional.binary_cross_entropy_with_logits
 
 for real in batches:
@@ -90,9 +90,9 @@ for real in batches:
     loss_g = bce(D(G(torch.randn(64, 4))), torch.ones(64, 1))
     opt_g.zero_grad(); loss_g.backward(); opt_g.step()`,
   experiments: [
-    { id: 'all', text: 'Reach every clump of the ring with at least 70% of forgeries on target.' },
-    { id: 'collapse', text: 'Break it: after round 300, make the generator reach half of the ring’s clumps or fewer.' },
-    { id: 'recover', text: 'Rescue a collapsed ring back to all 8 clumps without pressing Restart.' },
+    { id: 'all', text: 'Feed the generator only 1 or 2 noise inputs, and still reach every clump of the ring with 70% of forgeries on target.' },
+    { id: 'collapse', text: 'Break it: give the generator more turns than the discriminator, and after round 300 have it reach half of the ring’s clumps or fewer.' },
+    { id: 'recover', text: 'Then rescue that collapsed ring back to all 8 clumps without pressing Restart.' },
     { id: 'grid', text: 'Cover all 9 clumps of the grid. Less blur helps.' },
   ],
   mount({ stage, ui, achieve }) {
@@ -159,8 +159,8 @@ for real in batches:
     ui.trainer({ step, parent: g, stepsPerFrame: 2, restart: () => { seed++; reset(); }, onFrame() {
       look();
       const ring = kind.value === 'ring', full = cov.covered === cov.total && cov.quality >= .7;
-      if (ring && full) { achieve('all'); if (wasCollapsed) achieve('recover'); }
-      if (ring && age > 300 && cov.covered <= 4) { wasCollapsed = true; achieve('collapse'); }
+      if (ring && full) { if (noise.value <= 2) achieve('all'); if (wasCollapsed) achieve('recover'); }
+      if (ring && gn.value > dn.value && age > 300 && cov.covered <= 4) { wasCollapsed = true; achieve('collapse'); }
       if (kind.value === 'grid' && cov.covered === 9) achieve('grid');
     } });
   },
