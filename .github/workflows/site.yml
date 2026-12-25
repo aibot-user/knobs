@@ -4,20 +4,28 @@ on:
   pull_request:
   workflow_dispatch:
 permissions: { contents: read }
-concurrency: { group: "site-${{ github.ref }}", cancel-in-progress: true }
+concurrency: { group: "site-${{ github.ref }}", cancel-in-progress: false }
 jobs:
-  test:
+  unit:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm test
-      - run: npm run test:browser
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy: { matrix: { shard: [1, 2, 3, 4] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node test/browser.mjs --shard ${{ matrix.shard }}/4
   publish:
     if: github.ref == 'refs/heads/main'
-    needs: test
+    needs: [unit, browser]
     runs-on: ubuntu-latest
     permissions: { pages: write, id-token: write }
     environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }

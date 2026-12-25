@@ -11,6 +11,7 @@ import { labs } from '../src/labs/index.js';
 
 const root = new URL('..', import.meta.url).pathname, args = process.argv.slice(2);
 const c = args.indexOf('--complete'), complete = c >= 0 && !!args.splice(c, 1);
+const h = args.indexOf('--shard'), [part, parts] = h >= 0 ? args.splice(h, 2)[1].split('/').map(Number) : [1, 1];
 const s = args.indexOf('--shots'), shots = s >= 0 ? args.splice(s, 2)[1] : null;
 if (shots) mkdirSync(shots, { recursive: true });
 const all = !args.length, ids = all ? labs.map((l) => l.id).filter((id) => existsSync(join(root, `src/labs/${id}.js`))) : args;
@@ -78,7 +79,7 @@ async function check(id) {
   return problems;
 }
 
-let bad = 0; const queue = all ? ['', ...ids] : [...ids];
+let bad = 0; const queue = (all ? ['', ...ids] : ids).filter((_, i) => i % parts === part - 1);
 await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const id = queue.shift(), p = await check(id); if (p.length) bad++; console.log(`${p.length ? 'FAIL' : 'ok  '} ${id || 'home'}${p.map((x) => `\n       ${x}`).join('')}`); } }));
 if (all && missing.length) { if (complete) bad++; console.log(`${complete ? 'FAIL' : 'note'} labs not built yet: ${missing}`); }
 ws.close(); server.close(); chrome.kill(); await new Promise((r) => chrome.once('exit', r)); try { rmSync(profile, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ }
