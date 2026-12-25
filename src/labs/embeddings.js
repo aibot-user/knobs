@@ -129,11 +129,11 @@ export default {
       <p>Directions can carry meaning too. If going from <i>man</i> to <i>king</i> is roughly the same step as from <i>woman</i> to <i>queen</i>, you can do sums with words.</p>
       <p><b>Keep in mind:</b> the text here is generated from a small set of sentence patterns, which makes the structure unusually clean. Vectors trained on real text are messier, and analogies fail more often than famous examples suggest.</p>`,
     mechanics: `<p>This is <b>skip-gram with negative sampling</b>, the best-known form of word2vec.</p>
-      <ol><li>Pick a word and a neighbour from within the window. Very common words such as “the” are removed first.</li>
+      <ol><li>Pick a word and a neighbour from within the window. Very common words such as “the” are removed first, so they do not count towards the distance.</li>
       <li>Pick a few random words as wrong answers, the <b>negatives</b>.</li>
       <li>Raise the match between the word and its real neighbour. Lower it for the negatives.</li></ol>
       <p>Each word has two vectors: one for when it is the centre word and one for when it is the neighbour. The map uses the centre vectors.</p>
-      <p>The vectors have more than two dimensions, so the map is a shadow: PCA finds the two directions in which the words differ most. Two words can look close on the map yet be far apart in full. The neighbour list uses every dimension, so trust it over the map.</p>
+      <p>The vectors have more than two dimensions, so the map is a shadow. Every vector is scaled to length 1, PCA finds the two directions in which the words differ most, and each axis is stretched to fill the panel. Two words can look close on the map yet be far apart in full. The neighbour list uses every dimension, so trust it over the map.</p>
       <p>In a language model the embedding table is the first layer, and it is trained along with everything else.</p>`,
     maths: `<p>For centre word <i>w</i>, true neighbour <i>c</i> and random words <i>n</i><sub>1…k</sub>, minimise</p>
       <p class="eq">L = −log σ(u<sub>w</sub> · v<sub>c</sub>) − Σ log σ(−u<sub>w</sub> · v<sub>n</sub>)</p>
@@ -161,8 +161,8 @@ print((E @ x).topk(5))`,
   experiments: [
     { id: 'capital', text: 'Make a city and country analogy work, such as <i>paris</i> − <i>france</i> + <i>japan</i>.' },
     { id: 'squeeze', text: 'Use only 2 dimensions and still get 70% of neighbours in the right group.' },
-    { id: 'wrong', text: 'Catch it out: after 500 steps, find an analogy with a clear answer that the model gets wrong. Fewer dimensions help.' },
-    { id: 'break', text: 'Break it: find a learning rate that keeps the neighbour score under 60% after 500 steps.' },
+    { id: 'wrong', text: 'Catch it out: after 500 steps, pick an analogy with a clear answer that the model gets wrong. Fewer dimensions help.' },
+    { id: 'break', text: 'Break it: raise the learning rate until it keeps the neighbour score under 60% after 500 steps.' },
   ],
   mount({ stage, ui, achieve }) {
     const { color, el } = ui, corpus = makeCorpus();
@@ -252,7 +252,8 @@ print((E @ x).topk(5))`,
       const got = result.top[0].w; equation.textContent = `${a} − ${b} + ${c} ≈ ${got}`;
       verdict.textContent = want ? (got === want ? `✓ Correct: “${want}” comes first.` : `✗ Wrong for now: we hoped for “${want}”, and it put “${got}” first.`) : 'There is no agreed right answer to this one. Is the result sensible?';
       if (steps && want === got && GROUPS.cities.concat(GROUPS.countries).includes(want)) achieve('capital');
-      if (steps >= 500 && want && want !== got) achieve('wrong');
+      const untouched = a === 'king' && b === 'man' && c === 'woman' && dim.value === 16; // the opening sum can slip for a moment by itself
+      if (steps >= 500 && want && want !== got && !untouched) achieve('wrong');
       mapCv.redraw(); nearCv.redraw(); sumCv.redraw();
     }
     function reset() {
