@@ -150,7 +150,7 @@ context = system_prompt + render(notes) + question`,
     const hist = ui.panel(stage, 'Everything the agent has been told', { note: 'One tick per message, oldest first. Tall ticks are in the window; short ones are not.' });
     const inside = ui.panel(stage, 'What the model reads');
     const perf = ui.panel(stage, 'Accuracy so far', { wide: true });
-    const table = ui.panel(stage, 'Averages over 8 different worlds', { wide: true, note: `${SESSIONS} questions in each. Tokens are per question: read by the model, and spent maintaining memory.` });
+    const table = ui.panel(stage, 'Averages over 8 different worlds', { wide: true, note: `${SESSIONS} questions in each. Tokens are per question: read by the model (the window plus the question), and spent maintaining memory.` });
 
     let g = ui.group('Playback');
     let day = 40, playing = !ui.reducedMotion(), clock = 0, seed = 1;
