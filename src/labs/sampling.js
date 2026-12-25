@@ -113,7 +113,7 @@ def next_token(logits, temperature=1.0, top_k=0, top_p=1.0, min_p=0.0):
     const P = ui.slider({ key: 'p', label: 'Top-p', min: 0.05, max: 1, step: 0.05, value: 0.85, format: (v) => (v < 1 ? v.toFixed(2) : 'off'), parent: g }, changed);
     const M = ui.slider({ key: 'm', label: 'Min-p', min: 0, max: 0.5, step: 0.01, value: 0, format: (v) => (v ? v.toFixed(2) : 'off'), parent: g }, changed);
     g = ui.group('Roll the dice');
-    ui.buttons([{ label: 'Draw 1', onClick: () => { rolling = 0; roll(1); } }, { label: 'Draw 1,000', onClick: () => { rolling = 1000; } }, { label: 'Clear', onClick: () => { rolling = 0; clear(); refresh(); } }], g);
+    ui.buttons([{ label: 'Draw 1', onClick: () => { hold(); rolling = 0; roll(1); } }, { label: 'Draw 1,000', onClick: () => { hold(); rolling = 1000; } }, { label: 'Clear', onClick: () => { rolling = 0; clear(); refresh(); } }], g);
     g = ui.group('Write');
     const [write] = ui.buttons([{ label: 'Pause writing', primary: true, onClick: () => { writing = !writing; if (writing) { at = null; if (out.length >= MAX) out = [...PROMPT]; } paintButton(); refresh(); } },
       { label: 'Next word', onClick: () => { writing = false; at = null; paintButton(); add(); refresh(); } }, { label: 'Start over', onClick: () => { out = [...PROMPT]; at = null; refresh(); } }], g);
@@ -121,6 +121,7 @@ def next_token(logits, temperature=1.0, top_k=0, top_p=1.0, min_p=0.0):
 
     const MAX = 90, PROMPT = words('In the').map((w) => lm.id.get(w));
     let out = [...PROMPT], at = null, writing = !ui.reducedMotion(), rolling = 0, since = 0, hits, total, cur, seenOne = '', seenMany = '';
+    const hold = () => { writing = false; paintButton(); refresh(); }; // draws only add up while the odds stand still
     const opts = () => ({ temperature: T.value, topK: K.value, topP: P.value, minP: M.value });
     const clear = () => { hits = new Array(lm.vocab.length).fill(0); total = 0; };
     const pos = () => at ?? out.length;
@@ -130,7 +131,8 @@ def next_token(logits, temperature=1.0, top_k=0, top_p=1.0, min_p=0.0):
     function add() { if (out.length >= MAX) return; const s = shape(lm.logits(out), opts()); out.push(draw(s.q, r));
       if (T.value === 0 && repeats(out)) achieve('loop'); }
     function roll(n) { for (let i = 0; i < n; i++) hits[draw(cur.q, r)]++; total += n; paint(); if (total >= 1000 && hits.every((h, i) => Math.abs(h / total - cur.q[i]) < 0.03)) achieve('match'); }
-    function changed() { rolling = 0; refresh(); if (T.value > 1 && !K.value && P.value >= 1 && !M.value && 2 ** entropy(cur.q) > 30) achieve('break'); }
+    function changed() { rolling = 0; since = -1500; refresh(); } // stop writing for a moment, so the bars show what the control did
+    function flat() { if (T.value > 1 && !K.value && P.value >= 1 && !M.value && 2 ** entropy(cur.q) > 30) achieve('break'); }
 
     const cv = ui.canvas(bars, { label: 'Probability of each candidate next word, showing which were cut', height: SHOWN * 25 + 26, draw(c, w) {
       const narrow = w < 430, L = narrow ? 62 : 78, R = w - (narrow ? 62 : 128), rows = cur.order.slice(0, SHOWN), mx = Math.max(...rows.map((i) => Math.max(cur.p[i], cur.q[i], total ? hits[i] / total : 0)), 0.01);
@@ -172,7 +174,7 @@ def next_token(logits, temperature=1.0, top_k=0, top_p=1.0, min_p=0.0):
         b.addEventListener('focus', () => { if (b.matches(':focus-visible')) b.style.outline = '3px solid var(--neg)'; }); b.addEventListener('blur', () => { b.style.outline = ''; });
         return [/^[.,?!]$/.test(word) || !k ? '' : ' ', b];
       }));
-      paint();
+      paint(); flat();
       if (P.value <= 0.8 && !K.value && T.value > 0) { const n = cur.cut.filter((x) => !x).length, s = P.value + '/' + T.value + '/' + M.value; if (at != null || !writing) { if (n === 1) seenOne = s; if (n >= 6) seenMany = s; if (seenOne && seenOne === seenMany) achieve('adapt'); } }
     }
     refresh();
