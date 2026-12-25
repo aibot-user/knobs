@@ -94,6 +94,6 @@ def history(seed, sessions=40, updates=24, incidents=12, fill=14):
     for s, _ in regs[:2]:
         hop = [a for (t, a) in known if t == s and a != "owner"]
         same = [t for (t, a) in regs if state[t, a] == state[s, "owner"]]
-        if hop and len(same) == 1: q.append(("two-hop", PLAIN[hop[0]].format(f"the service that {state[s, 'owner']} is responsible for now", " now"), state[s, hop[0]]))
+        if hop and len(same) == 1: q.append(("two-hop", PLAIN[hop[0]].format(f"the service that {state[s, 'owner']} is currently responsible for", ""), state[s, hop[0]]))
     for s, a in r.sample(hidden, 3): q.append(("absent", PLAIN[a].format(s, ""), "UNKNOWN"))
     return out, q

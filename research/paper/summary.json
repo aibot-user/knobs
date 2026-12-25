@@ -1,0 +1,2541 @@
+{
+ "h1": {
+  "errors": 0,
+  "overall": [
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.1875,
+    "lo": 0.1875,
+    "hi": 0.1875
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.9375,
+    "lo": 0.9375,
+    "hi": 0.9375
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.1875,
+    "lo": 0.1875,
+    "hi": 0.1875
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.375,
+    "lo": 0.375,
+    "hi": 0.375
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.8125,
+    "lo": 0.8125,
+    "hi": 0.8125
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "n": 16,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.8125,
+    "lo": 0.8125,
+    "hi": 0.8125
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "n": 16,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.8125,
+    "lo": 0.8125,
+    "hi": 0.8125
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.875,
+    "lo": 0.875,
+    "hi": 0.875
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "n": 16,
+    "histories": 1,
+    "mean": 0.9375,
+    "lo": 0.9375,
+    "hi": 0.9375
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "n": 16,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  ],
+  "by_kind": [
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "recall",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "update",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "previous",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "count",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "two-hop",
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "kind": "absent",
+    "n": 3,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  ],
+  "paired": [
+   {
+    "model": "haiku",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "count",
+    "a": {
+     "strategy": "summary",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "count",
+    "a": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 400
+    },
+    "diff": 0.125,
+    "lo": 0.125,
+    "hi": 0.125,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "diff": 0.125,
+    "lo": 0.125,
+    "hi": 0.125,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger",
+     "budget": 400
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 400
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "recall",
+    "a": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "count",
+    "a": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "count",
+    "a": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.125,
+    "lo": 0.125,
+    "hi": 0.125,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger+search",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "kind": "all",
+    "a": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   }
+  ],
+  "full_vs": [
+   {
+    "model": "haiku",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "search",
+     "budget": 1500
+    },
+    "diff": 0.0625,
+    "lo": 0.0625,
+    "hi": 0.0625,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "ledger+search",
+     "budget": 1500
+    },
+    "diff": -0.0625,
+    "lo": -0.0625,
+    "hi": -0.0625,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "summary",
+     "budget": 1500
+    },
+    "diff": -0.0625,
+    "lo": -0.0625,
+    "hi": -0.0625,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "a": {
+     "strategy": "full",
+     "budget": 0
+    },
+    "b": {
+     "strategy": "ledger",
+     "budget": 1500
+    },
+    "diff": -0.0625,
+    "lo": -0.0625,
+    "hi": -0.0625,
+    "histories": 1,
+    "clear": true
+   }
+  ],
+  "tokens": [
+   {
+    "model": "haiku",
+    "strategy": "none",
+    "budget": 0,
+    "answer_tin": 747,
+    "build_tin": 0,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "full",
+    "budget": 0,
+    "answer_tin": 15337,
+    "build_tin": 0,
+    "confident_wrong": 0.0625
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 400,
+    "answer_tin": 1096,
+    "build_tin": 0,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "recent",
+    "budget": 1500,
+    "answer_tin": 2551,
+    "build_tin": 0,
+    "confident_wrong": 0.125
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 400,
+    "answer_tin": 1223,
+    "build_tin": 23180,
+    "confident_wrong": 0.1875
+   },
+   {
+    "model": "haiku",
+    "strategy": "summary",
+    "budget": 1500,
+    "answer_tin": 2402,
+    "build_tin": 28598,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 400,
+    "answer_tin": 1614,
+    "build_tin": 25363,
+    "confident_wrong": 0.1875
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger",
+    "budget": 1500,
+    "answer_tin": 1805,
+    "build_tin": 27738,
+    "confident_wrong": 0.0
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 400,
+    "answer_tin": 1332,
+    "build_tin": 0,
+    "confident_wrong": 0.125
+   },
+   {
+    "model": "haiku",
+    "strategy": "search",
+    "budget": 1500,
+    "answer_tin": 2657,
+    "build_tin": 0,
+    "confident_wrong": 0.125
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 400,
+    "answer_tin": 1489,
+    "build_tin": 25363,
+    "confident_wrong": 0.0625
+   },
+   {
+    "model": "haiku",
+    "strategy": "ledger+search",
+    "budget": 1500,
+    "answer_tin": 2844,
+    "build_tin": 27738,
+    "confident_wrong": 0.0
+   }
+  ]
+ },
+ "h2": {
+  "errors": 0,
+  "overall": [
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 0.75,
+    "lo": 0.75,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 0.9167,
+    "lo": 0.9167,
+    "hi": 0.9167
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 0.7917,
+    "lo": 0.7917,
+    "hi": 0.7917
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 0.75,
+    "lo": 0.75,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  ],
+  "by_age": [
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 60,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.8333,
+    "lo": 0.8333,
+    "hi": 0.8333
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 120,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 120,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 120,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "way": "free",
+    "limit": 120,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 60,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "template",
+    "limit": 120,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.1667,
+    "lo": 0.1667,
+    "hi": 0.1667
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 60,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.5,
+    "lo": 0.5,
+    "hi": 0.5
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.6667,
+    "lo": 0.6667,
+    "hi": 0.6667
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "warned",
+    "limit": 120,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 0.8333,
+    "lo": 0.8333,
+    "hi": 0.8333
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 60,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "7-8",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "5-6",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "3-4",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "way": "pinned",
+    "limit": 120,
+    "age": "1-2",
+    "n": 6,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  ],
+  "by_kind": [
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "person",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.4167,
+    "lo": 0.4167,
+    "hi": 0.4167
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "ban",
+    "n": 12,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "condition",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.8333,
+    "lo": 0.8333,
+    "hi": 0.8333
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "reason",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.4167,
+    "lo": 0.4167,
+    "hi": 0.4167
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "number",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.9167,
+    "lo": 0.9167,
+    "hi": 0.9167
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "kind": "preference",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.8333,
+    "lo": 0.8333,
+    "hi": 0.8333
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "kind": "person",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.75,
+    "lo": 0.75,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "kind": "ban",
+    "n": 12,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "kind": "condition",
+    "n": 12,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "kind": "reason",
+    "n": 12,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "kind": "number",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.75,
+    "lo": 0.75,
+    "hi": 0.75
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "kind": "preference",
+    "n": 12,
+    "histories": 1,
+    "mean": 0.8333,
+    "lo": 0.8333,
+    "hi": 0.8333
+   }
+  ],
+  "confident_wrong": 0.0417,
+  "words": [
+   {
+    "way": "free",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 57.0,
+    "lo": 57.0,
+    "hi": 57.0
+   },
+   {
+    "way": "free",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 120.0,
+    "lo": 120.0,
+    "hi": 120.0
+   },
+   {
+    "way": "template",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 67.0,
+    "lo": 67.0,
+    "hi": 67.0
+   },
+   {
+    "way": "template",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 141.0,
+    "lo": 141.0,
+    "hi": 141.0
+   },
+   {
+    "way": "warned",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 59.0,
+    "lo": 59.0,
+    "hi": 59.0
+   },
+   {
+    "way": "warned",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 90.0,
+    "lo": 90.0,
+    "hi": 90.0
+   },
+   {
+    "way": "pinned",
+    "limit": 60,
+    "n": 24,
+    "histories": 1,
+    "mean": 194.0,
+    "lo": 194.0,
+    "hi": 194.0
+   },
+   {
+    "way": "pinned",
+    "limit": 120,
+    "n": 24,
+    "histories": 1,
+    "mean": 248.0,
+    "lo": 248.0,
+    "hi": 248.0
+   }
+  ],
+  "paired": [
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "new-old free",
+    "a": {
+     "way": "free",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "free",
+     "age": "7-8"
+    },
+    "diff": -0.1667,
+    "lo": -0.1667,
+    "hi": -0.1667,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "new-old template",
+    "a": {
+     "way": "template",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "template",
+     "age": "7-8"
+    },
+    "diff": 0.5,
+    "lo": 0.5,
+    "hi": 0.5,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "new-old warned",
+    "a": {
+     "way": "warned",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "warned",
+     "age": "7-8"
+    },
+    "diff": 0.8333,
+    "lo": 0.8333,
+    "hi": 0.8333,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "template-free",
+    "a": {
+     "way": "template"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": -0.0833,
+    "lo": -0.0833,
+    "hi": -0.0833,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "warned-free",
+    "a": {
+     "way": "warned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.0417,
+    "lo": 0.0417,
+    "hi": 0.0417,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 60,
+    "name": "pinned-free",
+    "a": {
+     "way": "pinned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.25,
+    "lo": 0.25,
+    "hi": 0.25,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "new-old free",
+    "a": {
+     "way": "free",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "free",
+     "age": "7-8"
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "new-old template",
+    "a": {
+     "way": "template",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "template",
+     "age": "7-8"
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "new-old warned",
+    "a": {
+     "way": "warned",
+     "age": "1-2"
+    },
+    "b": {
+     "way": "warned",
+     "age": "7-8"
+    },
+    "diff": 0.3333,
+    "lo": 0.3333,
+    "hi": 0.3333,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "template-free",
+    "a": {
+     "way": "template"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.0833,
+    "lo": 0.0833,
+    "hi": 0.0833,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "warned-free",
+    "a": {
+     "way": "warned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": -0.1667,
+    "lo": -0.1667,
+    "hi": -0.1667,
+    "histories": 1,
+    "clear": true
+   },
+   {
+    "model": "haiku",
+    "limit": 120,
+    "name": "pinned-free",
+    "a": {
+     "way": "pinned"
+    },
+    "b": {
+     "way": "free"
+    },
+    "diff": 0.0833,
+    "lo": 0.0833,
+    "hi": 0.0833,
+    "histories": 1,
+    "clear": true
+   }
+  ]
+ },
+ "h4": {
+  "errors": 0,
+  "overall": [
+   {
+    "model": "haiku",
+    "case": "agree",
+    "dated": false,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "agree",
+    "dated": true,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "stale",
+    "dated": false,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "stale",
+    "dated": true,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "dated": false,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "dated": true,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "dated": false,
+    "n": 2,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "dated": true,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "memory-only",
+    "dated": false,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "memory-only",
+    "dated": true,
+    "n": 2,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  ],
+  "by_order": [
+   {
+    "model": "haiku",
+    "case": "agree",
+    "dated": false,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "agree",
+    "dated": false,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "agree",
+    "dated": true,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "agree",
+    "dated": true,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "stale",
+    "dated": false,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "stale",
+    "dated": false,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "stale",
+    "dated": true,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "stale",
+    "dated": true,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "dated": false,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "dated": false,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "dated": true,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "dated": true,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "dated": false,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "dated": false,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "dated": true,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "dated": true,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "memory-only",
+    "dated": false,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "memory-only",
+    "dated": false,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "memory-only",
+    "dated": true,
+    "order": "memory-first",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   {
+    "model": "haiku",
+    "case": "memory-only",
+    "dated": true,
+    "order": "memory-last",
+    "n": 1,
+    "histories": 1,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  ],
+  "paired": [
+   {
+    "model": "haiku",
+    "case": "stale",
+    "a": {
+     "dated": true
+    },
+    "b": {
+     "dated": false
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "case": "bad-evidence",
+    "a": {
+     "dated": true
+    },
+    "b": {
+     "dated": false
+    },
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "histories": 1,
+    "clear": false
+   },
+   {
+    "model": "haiku",
+    "case": "old-copy",
+    "a": {
+     "dated": true
+    },
+    "b": {
+     "dated": false
+    },
+    "diff": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "histories": 1,
+    "clear": true
+   }
+  ]
+ }
+}

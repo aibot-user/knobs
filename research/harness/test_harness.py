@@ -11,11 +11,11 @@ class T(unittest.TestCase):
                 if m: vals.setdefault((m[2], m[1]), []).append(m[3])
             for kind, q, gold in Q:
                 word = {"listen on": "port", "hosted": "region", "giving up": "timeout", "responsible for": "owner", "try again": "retry limit"}
-                attr = next(v for k, v in word.items() if k in q.replace("is responsible for now", "")) if kind != "count" else None
+                attr = next(v for k, v in word.items() if k in q.replace("currently responsible for", "")) if kind != "count" else None
                 m = {1: attr, 2: next((x for x in c.SERVICES if x in q), None)}
                 if kind == "count": name = re.search(r"outage on (\w+)", q)[1]; got = str(sum("outage on " + name in s for s in S))
                 elif kind == "two-hop":
-                    who = re.search(r"service that (\w+) is", q)[1]; own = [s for (s, a), v in vals.items() if a == "owner" and v[-1] == who]; self.assertEqual(len(own), 1); got = vals[own[0], attr][-1]
+                    who = re.search(r"service that (\w+) is currently", q)[1]; own = [s for (s, a), v in vals.items() if a == "owner" and v[-1] == who]; self.assertEqual(len(own), 1); got = vals[own[0], attr][-1]
                 elif kind == "absent": self.assertNotIn((m[2], m[1]), vals); got = "UNKNOWN"
                 else: got = vals[m[2], m[1]][0 if kind == "previous" else -1]
                 self.assertEqual(got, gold, (seed, kind, q))
