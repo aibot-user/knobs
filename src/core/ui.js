@@ -65,7 +65,7 @@ export function createUI({ controls, state, say = () => {} }) {
     const toPos = (v) => (log ? Math.log(v / o.min) / Math.log(o.max / o.min) * 1000 : v);
     const fromPos = (p) => (log ? o.min * (o.max / o.min) ** (p / 1000) : +p);
     const show = o.format ?? ((v) => fmt(v));
-    const api = { value: +saved(o.key, o.value, (v) => +v >= o.min * (log ? 0.999 : 1) - 1e-9 && +v <= o.max * (log ? 1.001 : 1) + 1e-9) };
+    const api = { value: Math.max(o.min, Math.min(o.max, +saved(o.key, o.value, (v) => v !== '' && Number.isFinite(+v)))) }; // a link may hold a trained value beyond the slider's ends
     const input = el('input', { type: 'range', id, min: log ? 0 : o.min, max: log ? 1000 : o.max, step: log ? 1 : step });
     const out = el('output', { for: id });
     const paint = () => { input.value = toPos(api.value); out.textContent = show(api.value); input.setAttribute('aria-valuetext', show(api.value)); };
@@ -193,7 +193,7 @@ export function createUI({ controls, state, say = () => {} }) {
     return cv;
   }
 
-  /** Live line chart. opts: { label, series: ['loss'] or [{name,color}], height, min, max, log } → { push({loss: 1}), clear() } */
+  /** Live line chart. opts: { label, series: ['loss'] or [{name,color}], height, min, max, log, unit: 'steps' } → { push({loss: 1}), clear() } */
   function chart(parent, o) {
     const series = o.series.map((s, i) => ({ name: s.name ?? s, color: s.color, i, ys: [], xs: [] }));
     let n = 0, skip = 1;
@@ -212,7 +212,7 @@ export function createUI({ controls, state, say = () => {} }) {
       const Y = (v) => { const t = o.log ? Math.log(Math.max(v, 1e-6) / lo) / Math.log(hi / lo) : (v - lo) / (hi - lo); return B - Math.max(0, Math.min(1, t)) * (B - T); };
       g.strokeStyle = color.get('line'); g.fillStyle = color.get('muted'); g.textBaseline = 'middle'; g.textAlign = 'right'; g.lineWidth = 1;
       for (const t of [0, .5, 1]) { const v = o.log ? lo * (hi / lo) ** t : lo + (hi - lo) * t, y = Y(v); g.beginPath(); g.moveTo(L, y); g.lineTo(R, y); g.stroke(); g.fillText(fmt(v, 2), L - 6, y); }
-      g.fillText(`${n} steps`, R, h - 6);
+      g.fillText(`${n} ${o.unit ?? 'steps'}`, R, h - 6);
       g.textAlign = 'left'; g.lineWidth = 2; g.lineJoin = 'round';
       for (const { s, t, x, y } of legend(w).items) {
         g.fillStyle = col(s); g.fillRect(x, y - 5, 9, 9); g.fillStyle = color.get('ink'); g.fillText(t, x + 14, y);

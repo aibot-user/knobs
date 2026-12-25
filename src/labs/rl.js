@@ -112,7 +112,7 @@ for episode in range(500):
   ],
   mount({ stage, ui, achieve }) {
     const world = ui.panel(stage, 'The world', { wide: true, note: 'Orange: expects gain. Blue: expects loss. Arrow: best move so far. Thick line: planned route. Click or drag to paint walls, or pick another tile.' });
-    const perf = ui.panel(stage, 'Reward per episode', { wide: true, note: 'An episode is one attempt, from the start until it ends. The chart adds one step per episode.' });
+    const perf = ui.panel(stage, 'Reward per episode', { wide: true, note: 'An episode is one attempt, from the start until it ends.' });
 
     let g = ui.group('World');
     const map = ui.select({ key: 'map', label: 'Map', options: [['maze', 'Maze'], ['cliff', 'Cliff walk'], ['hack', 'Reward hack'], ['open', 'Empty field']], value: 'maze', parent: g }, () => { cells.set('', true); load(); });
@@ -143,7 +143,7 @@ for episode in range(500):
       cells.set(grid.encode()); cv.redraw();
     } });
     const stats = ui.stats(perf, ['episodes', 'average reward', 'planned route']);
-    const chart = ui.chart(perf, { label: 'Reward per episode over time', series: [{ name: 'reward', color: 'muted' }, { name: 'average', color: 'ink' }], max: 10 });
+    const chart = ui.chart(perf, { label: 'Reward per episode over time', unit: 'episodes', series: [{ name: 'reward', color: 'muted' }, { name: 'average', color: 'ink' }], max: 10 });
     const trainer = ui.trainer({ step, onFrame, parent: g, stepsPerFrame: 12, autoplay: false, restart: () => { seed++; restart(); } });
 
     function restart() { agent = new Agent(grid, { seed }); average = null; stable = 0; plan = agent.plan(); chart.clear(); stats.set({ episodes: '0', 'average reward': '–', 'planned route': '–' }); cv.redraw(); }
