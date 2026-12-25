@@ -35,12 +35,12 @@ export default {
   id: 'convolution',
   tagline: 'Slide nine numbers over a picture. Which nine you choose decides what the picture turns into.',
   depths: {
-    intuition: `<p>The small outlined window looks at nine pixels at a time. It multiplies each pixel by the number in the same place in the <b>kernel</b>, adds the nine results, and writes one number to the output. Then it moves along and does it again.</p>
-      <p>With −1s on the left and 1s on the right, a flat area cancels to zero. Only a change from left to right leaves something behind, so the output lights up at vertical edges.</p>
-      <p>The same nine numbers are used everywhere. A pattern learned in one corner is therefore recognised in every corner. In the next lab, nobody chooses the numbers: the network finds its own.</p>`,
-    mechanics: `<ul><li><b>Stride</b> is how far the window jumps. Stride 2 halves the output’s width and height.</li><li><b>Padding</b> adds a border of zeros, so that the window can be centred on edge pixels. Padding 1 with a 3×3 kernel keeps the size.</li><li><b>ReLU</b> replaces negative responses with 0. For an edge kernel, it keeps dark-to-light changes and drops light-to-dark ones.</li><li><b>Max pooling</b> keeps the largest value in each 2×2 block. It shrinks the map and makes it care less about exact position.</li></ul>
+    intuition: `<p>The picture is a grid of numbers: 0 is empty and 1 is full ink. The small outlined window looks at nine pixels at a time. It multiplies each pixel by the number in the same place in the <b>kernel</b>, adds the nine results, and writes one number to the output. Then it moves along and does it again.</p>
+      <p>With negative numbers on the left and matching positive ones on the right, a flat area cancels to zero. Only a change from left to right leaves something behind, so the output lights up at vertical edges.</p>
+      <p>The same nine numbers are used everywhere. A pattern learned in one corner is therefore recognised in every corner. Here you choose the numbers. In the next lab the network finds its own.</p>`,
+    mechanics: `<ul><li><b>Stride</b> is how far the window jumps. Stride 2 roughly halves the output’s width and height.</li><li><b>Padding</b> adds a border of zeros, so that the window can be centred on edge pixels. Padding 1 with a 3×3 kernel keeps the size.</li><li><b>ReLU</b> replaces negative responses with 0. For an edge kernel, it keeps changes in one direction, such as empty to ink from left to right, and drops the opposite ones.</li><li><b>Max pooling</b> keeps the largest value in each 2×2 block. It shrinks the map and makes it care less about exact position.</li></ul>
       <p>A 3×3 kernel has 9 weights, or 10 with a bias. A fully connected layer from this 20×20 picture to an 18×18 output would need 129,600.</p>`,
-    maths: `<p>For input X, kernel K, stride s and padding p (X is 0 outside the picture):</p><p class="eq">Y[r, c] = Σ<sub>i=0..2</sub> Σ<sub>j=0..2</sub> K[i, j] · X[s·r + i − p, s·c + j − p]</p>
+    maths: `<p>For input X, kernel K, stride s and padding p (X is 0 outside the picture, and k = 3 is the kernel’s width):</p><p class="eq">Y[r, c] = Σ<sub>i=0..2</sub> Σ<sub>j=0..2</sub> K[i, j] · X[s·r + i − p, s·c + j − p]</p>
       <p>The output has this many rows and columns:</p><p class="eq">out = ⌊(n + 2p − k) / s⌋ + 1</p>
       <p>Strictly, this is <i>cross-correlation</i>. Textbook convolution flips the kernel first. Deep learning libraries skip the flip, because learned weights would simply come out flipped.</p>`,
   },
@@ -53,8 +53,8 @@ kernel = torch.tensor([[-1., 0., 1.],
                        [-1., 0., 1.]]).view(1, 1, 3, 3)
 
 out = F.conv2d(image, kernel, stride=1, padding=0)   # 1, 1, 18, 18
-out = F.relu(out)
-out = F.max_pool2d(out, 2)                           # 1, 1, 9, 9`,
+out = F.relu(out)                                    # optional, as in the switches
+out = F.max_pool2d(out, 2)                           # optional: 1, 1, 9, 9`,
   experiments: [
     { id: 'own', text: 'Type your own edge finder: a kernel that is not a preset, with weights that add up to 0.' },
     { id: 'same', text: 'Make the output exactly 20×20, the size of the input.' },
@@ -63,7 +63,7 @@ out = F.max_pool2d(out, 2)                           # 1, 1, 9, 9`,
   ],
   mount({ stage, ui, achieve }) {
     const pIn = ui.panel(stage, 'Input picture', { note: 'Press and drag to move the window, or switch Dragging to Draws and make your own picture.' });
-    const pOut = ui.panel(stage, 'Output', { note: 'Orange is positive, blue is negative. Point at a cell to see where it came from.' });
+    const pOut = ui.panel(stage, 'Output', { note: 'Orange is positive, blue is negative; the strongest value gets full colour. Point at a cell to see where it came from.' });
     const pSum = ui.panel(stage, 'This position', { wide: true });
 
     let img, kernel, at = { r: 7, c: 7 }, out, shown, g = ui.group('Picture');
@@ -102,7 +102,8 @@ out = F.max_pool2d(out, 2)                           # 1, 1, 9, 9`,
       const s = Math.min(w, h) / shown.n, mx = shown.data.reduce((m, v) => Math.max(m, Math.abs(v)), 1e-6), k = pool.value ? 2 : 1;
       paintImage(c, (i) => shown.data[i] / mx, shown.n, shown.n, 0, 0, shown.n * s, shown.n * s, 'diverge');
       c.strokeStyle = color.get('line'); c.lineWidth = 1; c.strokeRect(.5, .5, shown.n * s - 1, shown.n * s - 1);
-      c.strokeStyle = color.get('ink'); c.lineWidth = 2; c.strokeRect(Math.min(shown.n - 1, Math.floor(at.c / k)) * s + 1, Math.min(shown.n - 1, Math.floor(at.r / k)) * s + 1, s - 2, s - 2);
+      const pr = Math.floor(at.r / k), pc = Math.floor(at.c / k); if (pr >= shown.n || pc >= shown.n) return; // pooling dropped this one
+      c.strokeStyle = color.get('ink'); c.lineWidth = 2; c.strokeRect(pc * s + 1, pr * s + 1, s - 2, s - 2);
     }, onPointer(e) {
       if (e.type === 'leave') return;
       const s = Math.min(outCv.w, outCv.h) / shown.n, k = pool.value ? 2 : 1, f = (v) => Math.max(0, Math.min(out.n - 1, Math.floor(v / s) * k));
@@ -121,7 +122,7 @@ out = F.max_pool2d(out, 2)                           # 1, 1, 9, 9`,
     function paint() {
       const p = patch(img, N, at.r * stride.value - pad.value, at.c * stride.value - pad.value), q = p.map((v, i) => v * kernel[i]), mk = Math.max(...kernel.map(Math.abs), 1e-6), s = q.reduce((a, b) => a + b, 0);
       p.forEach((v, i) => { tint(seen[i], color.seqRGB(v), fmt(v, 2)); tint(prod[i], color.divergeRGB(q[i] / mk * .8), fmt(q[i], 2)); tint(inputs[i], color.divergeRGB(kernel[i] / mk * .8)); if (document.activeElement !== inputs[i]) inputs[i].value = kernel[i]; });
-      total.textContent = `sum = ${fmt(Math.abs(s) < 1e-6 ? 0 : s)}${relu.value ? `, after ReLU = ${fmt(Math.max(0, s))}` : ''}  →  output row ${at.r + 1}, column ${at.c + 1}${pool.value ? ', then the largest of its 2×2 block is kept' : ''}`;
+      total.textContent = `sum = ${fmt(Math.abs(s) < 1e-6 ? 0 : s)}${relu.value ? `, after ReLU = ${fmt(Math.max(0, s))}` : ''}  →  output row ${at.r + 1}, column ${at.c + 1}${!pool.value ? '' : Math.max(at.r, at.c) >= 2 * shown.n ? ', dropped by pooling: no full 2×2 block here' : ', then the largest of its 2×2 block is kept'}`;
       where.set((at.r * out.n + at.c) / Math.max(1, out.n ** 2 - 1), true); inCv.redraw(); outCv.redraw();
     }
     let touched = false;
