@@ -37,16 +37,16 @@ export default {
   tagline: 'It starts out knowing nothing about digits. Watch it learn to read, then try to fool it.',
   depths: {
     intuition: `<p>Each small coloured square is a kernel, the same kind of nine numbers you slid over a picture in the last lab. They start random. Training turns them into whatever helps tell digits apart: often edges at different angles.</p>
-      <p>The first layer’s pictures show where each kernel found its pattern. The second layer looks at those pictures, not at your drawing, so it can respond to combinations such as corners and curve ends. The last step weighs all of that up and votes for a digit.</p>
+      <p>The first layer’s pictures show where each kernel found its pattern. The second layer looks at all of those pictures together, not at your drawing, so it can respond to combinations such as corners and curve ends. The last step weighs all of that up and votes for a digit.</p>
       <p>The digits here are <b>synthetic</b>: pen strokes bent and slanted at random by the page. The network has never seen real handwriting, including yours, so if you write a digit in a style it was not shown, it can be confidently wrong.</p>`,
     mechanics: `<p>The path is: 16×16 image → 3×3 convolution → ReLU → max pool (8×8) → 3×3 convolution → ReLU → max pool (4×4) → one fully connected layer → 10 scores. The second layer has twice as many filters as the first.</p>
       <p>Every step uses 16 freshly generated digits, so no training image is seen twice. <b>Held-out accuracy</b> is measured on 200 fixed digits that are never trained on. A few are re-checked after each step, so the figure lags slightly.</p>
       <p>Your drawing is centred and scaled first, just like the training digits. <b>What mattered</b> covers part of the drawing, asks again, and records how far the winning probability fell. Orange parts supported the answer. Blue parts argued against it.</p>
       <p>There is no “none of these” option. Whatever you draw, the ten probabilities add up to 100%.</p>`,
     maths: `<p>A filter <i>o</i> in a convolution layer adds up over input channels <i>c</i>:</p><p class="eq">Y<sub>o</sub> = ReLU( b<sub>o</sub> + Σ<sub>c</sub> K<sub>o,c</sub> ⋆ X<sub>c</sub> )</p>
-      <p>With F filters in the first layer the weights number</p><p class="eq">(9 + 1)·F + (9F + 1)·2F + (32F + 1)·10</p>
+      <p>With F filters in the first layer the weights and biases number</p><p class="eq">(9 + 1)·F + (9F + 1)·2F + (32F + 1)·10</p>
       <p>Scores z become probabilities by softmax, and the loss is the surprise at the right label y:</p><p class="eq">p<sub>j</sub> = e<sup>z<sub>j</sub></sup> / Σ<sub>k</sub> e<sup>z<sub>k</sub></sup>,  L = −log p<sub>y</sub></p>
-      <p>Guessing evenly gives L = log 10 ≈ 2.3, which is where the loss curve starts.</p>`,
+      <p>Guessing evenly gives L = log 10 ≈ 2.3, so an untrained network starts close to that.</p>`,
   },
   code: `
 import torch, torch.nn as nn
@@ -65,7 +65,7 @@ for images, labels in loader:          # images: 16, 1, 16, 16
     opt.step()`,
   experiments: [
     { id: 'read', text: 'Draw a digit, say what you meant, and have it recognised with at least 90% confidence.' },
-    { id: 'fool', text: 'Fool it: draw something, say what you meant, and get a wrong answer with over 80% confidence.' },
+    { id: 'fool', text: 'Fool it: once held-out accuracy passes 80%, draw something, say what you meant, and get a wrong answer with over 80% confidence.' },
     { id: 'one', text: 'Reach 85% held-out accuracy with a single first-layer filter.' },
     { id: 'break', text: 'Break it: raise the learning rate until accuracy is still under 25% after 150 steps.' },
   ],
@@ -74,18 +74,18 @@ for images, labels in loader:          # images: 16, 1, 16, 16
     const pBars = ui.panel(stage, 'What it thinks', { note: 'Probability of each digit.' });
     const pWhy = ui.panel(stage, 'What mattered', { note: 'Your drawing as the network gets it. Orange: hiding this part lowers its confidence. Blue: raises it.' });
     const pConf = ui.panel(stage, 'Where it goes wrong', { note: 'Held-out digits. Rows: the true digit. Columns: its answer. Mistakes are off the diagonal.' });
-    const pIn = ui.panel(stage, 'Inside, looking at your drawing', { wide: true, note: 'One column per first-layer filter. Below each kernel is where it fired, then the second layer’s maps.' });
+    const pIn = ui.panel(stage, 'Inside, looking at your drawing', { wide: true, note: 'One column per first-layer filter. Below each kernel is where it fired. Every second-layer map combines all the layer 1 maps, not only the one above it. Each square is shaded to its own strongest value.' });
     const perf = ui.panel(stage, 'Performance', { wide: true });
 
     let g = ui.group('Your drawing');
-    const meant = ui.select({ key: 'meant', label: 'I meant to draw', options: [['', 'Not said'], ...'0123456789', ['x', 'Not a digit']], parent: g }, () => judge());
+    const meant = ui.select({ label: 'I meant to draw', options: [['', 'Not said'], ...'0123456789', ['x', 'Not a digit']], parent: g }, () => { guessed = false; });
     g = ui.group('Network');
     const filters = ui.slider({ key: 'filters', label: 'First-layer filters', min: 1, max: 8, step: 1, value: 4, parent: g }, () => reset());
     g = ui.group('Training');
     const lr = ui.slider({ key: 'lr', label: 'Learning rate', min: .0003, max: 1, log: true, value: .003, parent: g }, (v) => { opt.lr = v; });
 
     const held = digitBatch(HELD, rng(12345), N), ex = rng(8);
-    let r, net, opt, seed = 1, loss, answers, cursor, seen, strokes, mine, input, probs, why, dirty = true, whyAge = 1e9;
+    let r, net, opt, seed = 1, loss, answers, cursor, seen, strokes, mine, input, probs, why, dirty = true, whyAge = 1e9, guessed = true, drawing = false, still = 0;
     let acc = 0;
 
     const pad = ui.canvas(pDraw, { label: 'Drawing area', height: (w) => Math.min(w, 300), draw(c, w, h) {
@@ -94,12 +94,12 @@ for images, labels in loader:          # images: 16, 1, 16, 16
       for (const st of strokes) { c.beginPath(); st.forEach(([x, y]) => c.lineTo(ox + x * s, y * s)); if (st.length === 1) c.lineTo(ox + st[0][0] * s + .1, st[0][1] * s); c.stroke(); }
     }, onPointer(e) {
       const s = Math.min(pad.w, pad.h), p = [(e.x - (pad.w - s) / 2) / s, e.y / s].map((v) => Math.max(0, Math.min(1, v)));
-      if (e.type === 'down') { if (!mine) { strokes = []; mine = true; } strokes.push([p]); }
-      else if (e.type === 'move' && e.down && strokes.length) { const st = strokes.at(-1), q = st.at(-1); if (Math.hypot(q[0] - p[0], q[1] - p[1]) > .01) st.push(p); } else { if (e.type === 'up') judge(); return; }
+      if (e.type === 'down') { if (!mine) { strokes = []; own(); } drawing = true; strokes.push([p]); }
+      else if (e.type === 'move' && e.down && strokes.length) { const st = strokes.at(-1), q = st.at(-1); if (Math.hypot(q[0] - p[0], q[1] - p[1]) > .01) st.push(p); } else { if (e.type === 'up') drawing = false; return; }
       changed();
     } });
     pad.el.parentElement.append(ui.el('div', { style: 'height:10px' }));
-    ui.buttons([{ label: 'Clear', onClick() { strokes = []; mine = true; changed(); } }, { label: 'Show an example', onClick: example }], pDraw);
+    ui.buttons([{ label: 'Clear', onClick() { strokes = []; guessed = true; own(); changed(); } }, { label: 'Show an example', onClick: example }], pDraw);
     const bars = ui.canvas(pBars, { label: 'Probability for each digit', height: 300, draw(c, w, h) {
       const s = h / 10, top = strokes.length ? best(probs) : -1; c.textBaseline = 'middle';
       for (let i = 0; i < 10; i++) {
@@ -131,8 +131,10 @@ for images, labels in loader:          # images: 16, 1, 16, 16
     const stats = ui.stats(perf, ['loss', 'held-out accuracy', 'weights']);
     const chart = ui.chart(perf, { label: 'Training loss and held-out accuracy', series: [{ name: 'loss', color: 'ink' }, { name: 'accuracy', color: 'good' }], min: 0 });
 
-    function example() { const d = ex.int(10); strokes = fitStrokes(digitStrokes(d, ex, .7), .74); mine = false; meant.set(String(d), true); changed(); }
-    function changed() { input = prepare(strokes); dirty = true; whyAge = 1e9; }
+    function example() { const d = ex.int(10); strokes = fitStrokes(digitStrokes(d, ex, .7), .74); mine = false; guessed = true; meant.set(String(d), true); changed(); }
+    /** The learner starts a drawing: forget what the page said the example was. */
+    function own() { mine = true; if (guessed) meant.set('', true); }
+    function changed() { input = prepare(strokes); dirty = true; whyAge = 1e9; still = 0; }
     function judge() {
       if (!mine || !strokes.length || meant.value === '') return;
       const b = best(probs); if (String(b) === meant.value && probs[b] >= .9) achieve('read'); if (String(b) !== meant.value && probs[b] > .8 && acc >= .8) achieve('fool');
@@ -158,8 +160,8 @@ for images, labels in loader:          # images: 16, 1, 16, 16
     ui.trainer({ step, parent: g, stepsPerFrame: 1, maxSteps: 3000, restart() { seed++; reset(); }, onFrame() {
       tally(); if (loss !== undefined) chart.push({ loss, accuracy: acc }); dirty = true;
       if (seen >= 60 && net.k === 1 && acc >= .85) achieve('one');
-      if (seen >= 150 && acc < .25) achieve('break');
+      if (seen >= 150 && acc < .25 && lr.value > .003) achieve('break');
     } });
-    ui.frames((dt) => { whyAge += dt; if (dirty) look(); });
+    ui.frames((dt) => { whyAge += dt; if (dirty) look(); still = drawing ? 0 : still + dt; if (still > 900) judge(); }); // wait for the last stroke
   },
 };
