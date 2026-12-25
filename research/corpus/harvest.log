@@ -1,0 +1,15 @@
+{'name': 'agent-memory', 'query': 'abs:"agent memory" OR abs:"agentic memory"', 'total': 474, 'fetched': 474, 'new': 474, 'capped': False}
+{'name': 'long-term-memory', 'query': 'abs:"long-term memory" AND (abs:"language model" OR abs:"LLM")', 'total': 274, 'fetched': 274, 'new': 225, 'capped': False}
+{'name': 'memory-agents', 'query': 'abs:"memory" AND abs:"LLM agents"', 'total': 849, 'fetched': 849, 'new': 651, 'capped': False}
+{'name': 'context-engineering', 'query': 'abs:"context engineering"', 'total': 107, 'fetched': 107, 'new': 102, 'capped': False}
+{'name': 'context-compression', 'query': '(abs:"context compression" OR abs:"context compaction" OR abs:"prompt compression") AND (abs:"language model" OR abs:"LLM")', 'total': 160, 'fetched': 160, 'new': 146, 'capped': False}
+{'name': 'context-management', 'query': '(abs:"context management" OR abs:"context window") AND abs:"agent"', 'total': 573, 'fetched': 573, 'new': 457, 'capped': False}
+{'name': 'context-rot', 'query': 'abs:"context rot" OR abs:"lost in the middle" OR abs:"context degradation"', 'total': 104, 'fetched': 104, 'new': 86, 'capped': False}
+{'name': 'long-context', 'query': 'abs:"long-context" AND (abs:"benchmark" OR abs:"evaluation") AND abs:"language model"', 'total': 586, 'fetched': 586, 'new': 518, 'capped': False}
+{'name': 'summarization', 'query': '(abs:"summarization" OR abs:"summarisation") AND (abs:"agent" OR abs:"long context" OR abs:"memory") AND abs:"LLM"', 'total': 367, 'fetched': 367, 'new': 250, 'capped': False}
+{'name': 'conversational-memory', 'query': 'abs:"LoCoMo" OR abs:"LongMemEval" OR abs:"conversational memory"', 'total': 429, 'fetched': 429, 'new': 185, 'capped': False}
+{'name': 'memory-security', 'query': '(abs:"memory poisoning" OR abs:"memory injection") AND abs:"agent"', 'total': 88, 'fetched': 88, 'new': 41, 'capped': False}
+{'name': 'kv-cache', 'query': 'abs:"KV cache" AND (abs:"compression" OR abs:"eviction") AND abs:"context"', 'total': 425, 'fetched': 400, 'new': 287, 'capped': True}
+{'name': 'test-time-memory', 'query': 'abs:"test-time" AND abs:"memory" AND (abs:"language model" OR abs:"transformer")', 'total': 186, 'fetched': 186, 'new': 148, 'capped': False}
+{'name': 'self-improving', 'query': '(abs:"self-evolving" OR abs:"self-improving") AND abs:"agent" AND abs:"memory"', 'total': 366, 'fetched': 366, 'new': 242, 'capped': False}
+DONE 3812
