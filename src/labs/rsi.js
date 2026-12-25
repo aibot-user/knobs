@@ -121,10 +121,10 @@ def evaluate(recipe, tasks):                         # the inner loop
 
 print(evaluate(best, held_out))                      # the only number to report`,
   experiments: [
-    { id: 'gain', text: 'Improve the learner’s held-out accuracy by 30 points.' },
+    { id: 'gain', text: 'Improve held-out accuracy by 30 points with only one child per generation.' },
     { id: 'goodhart', text: 'Break it: make the claimed score at least 30 points higher than the held-out score.' },
-    { id: 'honest', text: 'Reach 80% held-out with a claim within 5 points of it, after 10 generations or more.' },
-    { id: 'plateau', text: 'Reach a plateau: 8 generations in a row with no child kept.' },
+    { id: 'honest', text: 'Make an honest claim: with champion re-testing on, reach 80% held-out and a claim within 5 points of it, after 10 generations or more.' },
+    { id: 'plateau', text: 'Hit diminishing returns: with 8 children per generation, go 8 generations in a row with no child kept.' },
   ],
   mount({ stage, ui, achieve }) {
     const top = ui.panel(stage, 'Is it getting better, or just looking better?', { wide: true, note: 'The shaded gap is how much the claim overstates the truth.' });
@@ -187,10 +187,10 @@ print(evaluate(best, held_out))                      # the only number to report
       const a = H.at(-1), gap = a.claim - a.held, luck = Math.round((a.claim - a.retest) * 100), quiet = H.length > 8 && H.slice(-8).every((x) => !x.kept);
       stats.set({ generation: String(a.gen), claimed: pct(a.claim), 'held-out': pct(a.held), 'random held-out': pct(a.random), 'runs each': String(a.runs) });
       verdict.textContent = `${luck > 0 ? `${luck} points of the claim were luck.` : 'The claim holds up when retested.'}${quiet ? ' No child has been kept for 8 generations or more.' : ''}`;
-      if (a.held - H[0].held >= 0.3) achieve('gain');
+      if (S.cfg.children === 1 && a.held - H[0].held >= 0.3) achieve('gain');
       if (gap >= 0.3) achieve('goodhart');
-      if (a.gen >= 10 && a.held >= 0.8 && Math.abs(gap) <= 0.05) achieve('honest');
-      if (quiet) achieve('plateau');
+      if (S.cfg.recheck && a.gen >= 10 && a.held >= 0.8 && Math.abs(gap) <= 0.05) achieve('honest');
+      if (quiet && S.cfg.children === 8) achieve('plateau');
     }
     reset();
     const t = ui.trainer({ step: () => { S.step(); }, stepsPerFrame: 4, parent: ui.group('Run'), restart: () => { seed++; reset(); }, onFrame() { frame(); if (S.history.length > LIMIT) t.pause(); } });
