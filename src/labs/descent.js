@@ -34,12 +34,13 @@ function marker(c, i, x, y, r = 7) {
 
 export default {
   id: 'descent',
-  tagline: 'Learning is walking downhill in fog. These four walkers feel the same slope and take different steps.',
+  tagline: 'Learning is walking downhill in fog. These four walkers start at the same spot and take different steps.',
   depths: {
     intuition: `<p>Picture the map as hilly ground. A position is one setting of a model’s weights, and the height is how wrong the model is there. Training means finding low ground when all you can feel is the slope under your feet.</p>
       <p><b>SGD</b> steps straight downhill, further when it is steep. <b>Momentum</b> is a heavy ball that keeps some of its speed. <b>RMSProp</b> and <b>Adam</b> adjust their stride in each direction separately, so gentle slopes are not ignored just because another direction is steep.</p>
       <p>Click anywhere on the map to drop all four and race them. The best walker depends on the ground, and that is the point.</p>`,
-    mechanics: `<p>All four get the same learning rate, but it does not mean the same thing to each. For SGD it multiplies the slope. For Adam and RMSProp it is roughly the length of each step, whatever the slope. So a rate that suits one may be hopeless for another, and in practice each is tuned on its own.</p>
+    mechanics: `<p>All four get the same learning rate, but it does not mean the same thing to each. For SGD it multiplies the slope. For Adam and RMSProp it is roughly the length of each step in each direction, whatever the slope. So a rate that suits one may be hopeless for another, and in practice each is tuned on its own.</p>
+      <p>RMSProp often leaps ahead at the start. Its running average of the slope begins at zero, so its first steps are up to ten times longer. Adam corrects for this.</p>
       <ul><li><b>Ravine:</b> steep across, gentle along. SGD must keep its rate small to avoid bouncing off the walls, and then crawls along the floor.</li>
       <li><b>Saddle:</b> flat in the middle, downhill two ways. A small slope gives SGD a small step, so it lingers.</li>
       <li><b>Many valleys:</b> any walker can settle in a dip that is not the lowest. Momentum or noise can carry it out.</li></ul>
@@ -48,7 +49,7 @@ export default {
       <p class="eq">SGD: θ ← θ − η g</p><p class="eq">Momentum: m ← 0.9 m + g;  θ ← θ − η m</p>
       <p class="eq">RMSProp: v ← 0.99 v + 0.01 g²;  θ ← θ − η g / √v</p>
       <p class="eq">Adam: m ← 0.9 m + 0.1 g;  v ← 0.999 v + 0.001 g²;  θ ← θ − η m̂ / √v̂</p>
-      <p>where m̂ and v̂ are corrected for starting at zero.</p>
+      <p>where m̂ = m / (1 − 0.9<sup>t</sup>) and v̂ = v / (1 − 0.999<sup>t</sup>) correct for starting at zero, and t counts steps. RMSProp has no such correction: its first step is η g / √(0.01 g²) = 10 η in each direction. Real code also adds a tiny number to each √v so that it never divides by zero.</p>
       <p><b>When does SGD blow up?</b> Along a direction with curvature λ, each step multiplies the distance to the bottom by (1 − ηλ). It grows if η &gt; 2/λ. The ravine’s walls have λ = 4, so SGD fails there above η = 0.5.</p>`,
   },
   code: `
@@ -59,9 +60,9 @@ def ravine(p):
 
 p = torch.tensor([-1.8, 0.9], requires_grad=True)
 opt = torch.optim.Adam([p], lr=0.03)
-# or: SGD([p], lr), SGD([p], lr, momentum=0.9), RMSprop([p], lr)
+# or: SGD([p], lr=0.03), SGD([p], lr=0.03, momentum=0.9), RMSprop([p], lr=0.03)
 
-for step in range(500):
+for step in range(600):
     loss = ravine(p)
     opt.zero_grad()
     loss.backward()
@@ -69,13 +70,13 @@ for step in range(500):
   experiments: [
     { id: 'ravine', text: 'In the ravine, tune the learning rate until SGD gets below 0.01 within 60 steps.' },
     { id: 'saddle', text: 'On the saddle, have another walker reach the bottom while SGD is still above 0.4.' },
-    { id: 'deepest', text: 'In many valleys, start near a corner and get any walker to the lowest dip, in the centre. Speed or noise can help.' },
+    { id: 'deepest', text: 'In many valleys, start near a corner and get any walker to settle in the lowest dip, in the centre. A higher learning rate or some noise can help.' },
     { id: 'fling', text: 'Break it: make SGD fly off the map.' },
   ],
   mount({ stage, ui, achieve, say }) {
     const map = ui.panel(stage, 'The map', { note: 'Click to drop the four walkers. Each band of shading is one level; the cross marks a lowest point.' });
     const hill = ui.panel(stage, 'The same ground from the side', { note: 'Drag to turn it.' });
-    const perf = ui.panel(stage, 'Height over time', { wide: true, note: 'Log scale: each gridline is ten times lower. Flat means stuck.' });
+    const perf = ui.panel(stage, 'Height over time', { wide: true, note: 'Log scale: each gridline is ten times lower. Flat and high up means stuck. The chart stops at 10⁻⁶.' });
 
     let g = ui.group('Ground');
     const kind = ui.select({ key: 'map', label: 'Surface', options: [['bowl', 'Bowl'], ['ravine', 'Ravine'], ['saddle', 'Saddle'], ['valleys', 'Valleys']], value: 'ravine', parent: g }, () => { const [x, y] = SURFACES[kind.value].start; sx.set(x, true); sy.set(y, true); grid = null; drop(); });
@@ -145,8 +146,8 @@ for step in range(500):
       const sgd = runners[0], L = runners.map((u) => u.loss(S()));
       if (kind.value === 'ravine' && noise.value === 0 && Math.abs(sx.value) >= 1 && sgd.arrived && sgd.arrived <= 60) achieve('ravine');
       if (kind.value === 'saddle' && L[0] > 0.4 && L[0] < 1e3 && runners.slice(1).some((u) => u.arrived)) achieve('saddle');
-      if (kind.value === 'valleys' && Math.abs(sx.value) > 1 && Math.abs(sy.value) > 1 && runners.some((u) => u.arrived)) achieve('deepest');
-      if (sgd.lost) { achieve('fling'); say('SGD left the map: each step overshot the bottom by more than the last. A lower learning rate keeps it on.'); }
+      if (kind.value === 'valleys' && Math.abs(sx.value) > 1 && Math.abs(sy.value) > 1 && runners.some((u, i) => u.arrived && hist.length > 30 && hist.slice(-30).every((row) => row[i] < 0.5))) achieve('deepest'); // below 0.5 only the central dip remains
+      if (sgd.lost) { achieve('fling'); say('SGD left the map: its steps were too long, so it overshot further and further. A lower learning rate keeps it on.'); }
     }
     let trainer = null; drop();
     trainer = ui.trainer({ parent: g, stepsPerFrame: 1, maxSteps: 600, step() { const s = S(); runners.forEach((u) => u.step(s, noise.value, r)); steps++; hist.push(runners.map((u) => u.loss(s))); return 0; }, onFrame: show, restart: () => drop() });
