@@ -57,7 +57,7 @@ export function handCell({ forget, first, later, output }, steps = 30, seed = 4)
   return out;
 }
 
-const KINDS = ['rnn', 'gru', 'lstm'], NAME = { rnn: 'RNN', gru: 'GRU', lstm: 'LSTM' };
+const GAP = 30, KINDS = ['rnn', 'gru', 'lstm'], NAME = { rnn: 'RNN', gru: 'GRU', lstm: 'LSTM' };
 
 export default {
   id: 'lstm',
@@ -65,18 +65,18 @@ export default {
   depths: {
     intuition: `<p>All three networks play the same game. They see one letter, A to D, then a stretch of random distractions. At the end they must say which letter came first. Blind guessing scores 25%.</p>
       <p>A plain RNN rewrites its whole memory at every step, like a message whispered down a line of people. An LSTM writes the message on a card and passes the card along. <b>Gates</b> decide when to write on the card, when to wipe it, and when to read it out.</p>
-      <p>The plain RNN is not hopeless. Some random starts happen to preserve the letter, and then it wins. In our checks at these default settings it reached 95% within 350 steps on 2 of 6 starts, while the GRU and LSTM did so on all 6. Press Restart and keep score yourself.</p>
+      <p>The plain RNN is not hopeless. Some random starts happen to preserve the letter, and then it wins. In our checks at these default settings it reached 95% within 350 steps on 1 of 6 starts, while the GRU and LSTM did so on all 6. Press Restart and keep score yourself.</p>
       <p>Nobody sets those gates. Each is a small layer with its own weights, learned with everything else. Use the hand-set cell to feel what they have to learn.</p>`,
     mechanics: `<p>A gate gives a number from 0 (closed) to 1 (open) for every memory unit.</p>
       <table><tr><th>LSTM gate</th><th>Question it answers</th></tr><tr><td>Forget</td><td>How much of the old memory stays? 1 keeps it all, despite the name.</td></tr><tr><td>Input</td><td>How much of the new content is written?</td></tr><tr><td>Output</td><td>How much of the memory is shown to the rest of the network?</td></tr></table>
       <p>A <b>GRU</b> has two gates and no separate memory cell. One gate handles both sides: whatever is not kept is replaced. (It is labelled “keep” here; papers call it the update gate, and some define it the other way round.) The reset gate decides how much of the past to use when writing new content.</p>
-      <p>The starting bias matters. If the keep gates start nearly closed, the memory is wiped at every step, no gradient reaches the first letter, and the network never finds out that remembering would help.</p>
+      <p>The starting bias matters. If the keep gates start nearly closed, the memory is almost wiped at every step, hardly any gradient reaches the first letter, and the network never finds out that remembering would help.</p>
       <p>All three networks see the same data and have the same number of hidden units. The LSTM therefore has about four times the RNN’s recurrent weights, and the GRU three times.</p>`,
     maths: `<p>With [·] for a separate linear layer of x<sub>t</sub> and h<sub>t−1</sub> in each line, the LSTM is</p>
       <p class="eq">f = σ[·] &nbsp; i = σ[·] &nbsp; o = σ[·]<br>c<sub>t</sub> = f ⊙ c<sub>t−1</sub> + i ⊙ tanh[·]<br>h<sub>t</sub> = o ⊙ tanh(c<sub>t</sub>)</p>
       <p>Along the direct path through the cell,</p><p class="eq">∂c<sub>T</sub>/∂c<sub>0</sub> ≈ ∏ f<sub>t</sub></p>
       <p>With f = 0.99 over 30 steps that is 0.74. With f = 0.7 it is about 0.00002. In a plain RNN the matching factor is diag(1 − h²)Wᵀ, which the network cannot easily hold near 1.</p>
-      <p>The GRU uses h<sub>t</sub> = k ⊙ h<sub>t−1</sub> + (1 − k) ⊙ tanh[x<sub>t</sub>, r ⊙ h<sub>t−1</sub>].</p>`,
+      <p>The GRU uses h<sub>t</sub> = k ⊙ h<sub>t−1</sub> + (1 − k) ⊙ tanh(W x<sub>t</sub> + r ⊙ U h<sub>t−1</sub> + b), where k is the keep gate and r the reset gate. This is the PyTorch form. The original paper applies r to h<sub>t−1</sub> before U.</p>`,
   },
   code: `
 import torch, torch.nn as nn
@@ -91,27 +91,28 @@ class Remember(nn.Module):
         states, _ = self.loop(x)
         return self.answer(states[:, -1])
 
-# Start an LSTM with its forget gates open. PyTorch keeps two biases per gate
+# Start an LSTM with its forget gates 98% open. PyTorch keeps two biases per gate
 # and orders them input, forget, cell, output.
+net = Remember()
 h = net.loop.hidden_size
-net.loop.bias_ih_l0.data[h:2*h] = 1.0
+net.loop.bias_ih_l0.data[h:2*h] = 4.0          # sigmoid(4) = 0.98
 
 loss = nn.functional.cross_entropy(net(x), first_symbol)`,
   experiments: [
-    { id: 'all', text: 'Find a gap that all three networks master (95%).' },
-    { id: 'split', text: 'Find a gap where the LSTM reaches 95% while the RNN is still below 60%.' },
-    { id: 'hold', text: 'In the hand-set cell, finish within 10% of +1 in memory <i>and</i> show at least 0.7 as output.' },
+    { id: 'all', text: 'Shorten the gap until all three networks reach 95%.' },
+    { id: 'fair', text: 'Rule out luck: score at least three random starts of 200 steps or more, and have the LSTM ahead of the RNN in the tally.' },
+    { id: 'hold', text: 'In “Your own cell”, finish within 10% of +1 in memory <i>and</i> show at least 0.7 as output.' },
     { id: 'break', text: 'Break the LSTM: start its keep gates closed and leave it under 45% after 300 steps.' },
   ],
   mount({ stage, ui, achieve }) {
     const race = ui.panel(stage, 'Who remembers?', { wide: true, note: 'Accuracy at naming the first letter, smoothed over recent batches. 0.25 is guessing.' });
     const game = ui.panel(stage, 'One round of the game', { wide: true, note: 'The same sequence for all three, using their current weights.' });
     const inside = ui.panel(stage, 'Gates through time', { note: 'One row per memory unit, one column per step. Solid is open (1), faint is closed (0).' });
-    const mem = ui.panel(stage, 'Memory through time', { note: 'Steady stripes mean the memory is being held.' });
+    const mem = ui.panel(stage, 'Memory through time', { note: 'One row per memory unit, one column per step. A row that keeps its colour is holding on to something.' });
     const hand = ui.panel(stage, 'Your own cell', { wide: true, note: 'One LSTM memory unit with gates set by you, not learned. It should hold on to the +1 at the start and ignore the noise. Bars: input. Solid line: memory. Dashed line: output.' });
 
     let g = ui.group('Game');
-    const gap = ui.slider({ key: 'gap', label: 'Distractions to survive', min: 1, max: 36, step: 1, value: 30, parent: g }, () => fresh());
+    const gap = ui.slider({ key: 'gap', label: 'Distractions to survive', min: 1, max: 36, step: 1, value: GAP, parent: g }, () => fresh());
     const hidden = ui.slider({ key: 'hidden', label: 'Memory units', min: 4, max: 16, step: 1, value: 12, parent: g }, () => fresh());
     const bias = ui.slider({ key: 'bias', label: 'Keep gates start', min: -4, max: 5, step: 0.5, value: 4, format: (v) => `${Math.round(100 / (1 + Math.exp(-v)))}% open`, parent: g }, () => fresh());
     const lr = ui.slider({ key: 'lr', label: 'Learning rate', min: 0.001, max: 0.3, log: true, value: 0.01, parent: g }, (v) => KINDS.forEach((k) => { nets[k].opt.lr = v; }));
@@ -140,9 +141,9 @@ loss = nn.functional.cross_entropy(net(x), first_symbol)`,
     function fresh() { runs = 0; wins = { rnn: 0, gru: 0, lstm: 0 }; reset(); }
     function paintTally() {
       tally.textContent = runs ? `Reached 95% with these settings, over ${runs} ${runs === 1 ? 'start' : 'random starts'}: ${KINDS.map((k) => `${NAME[k]} ${wins[k]}`).join(', ')}.`
-        : 'Press Restart after a run to try another random start. Luck matters here, so one run proves little.';
+        : 'After 200 steps, press Restart to score this run and try another random start. Luck matters here, so one run proves little.';
     }
-    function endRun() { if (steps >= 150) { runs++; KINDS.forEach((k) => { if (nets[k].solved) wins[k]++; }); } }
+    function endRun() { if (steps >= 200) { runs++; KINDS.forEach((k) => { if (nets[k].solved) wins[k]++; }); if (runs >= 3 && wins.lstm > wins.rnn) achieve('fair'); } }
     function reset() {
       nets = Object.fromEntries(KINDS.map((k) => { const cell = new Cell(k, hidden.value, seed, bias.value); return [k, { cell, opt: new Optimizer(cell.params, { lr: lr.value, clip: 1 }), acc: 0.25 }]; }));
       r = rng(seed * 9); steps = 0; chart.clear(); stats.set({ RNN: '–', GRU: '–', LSTM: '–' }); paintTally(); look();
@@ -199,8 +200,7 @@ loss = nn.functional.cross_entropy(net(x), first_symbol)`,
     ui.trainer({ step, parent: trainAt, stepsPerFrame: 1, maxSteps: 3000, restart: () => { endRun(); seed++; reset(); }, onFrame() {
       const a = (k) => `${Math.round(nets[k].acc * 100)}%`; stats.set({ RNN: a('rnn'), GRU: a('gru'), LSTM: a('lstm') });
       if (tick++ % 8 === 0) look();
-      if (KINDS.every((k) => nets[k].acc >= 0.95)) achieve('all');
-      if (nets.lstm.acc >= 0.95 && nets.rnn.acc < 0.6) achieve('split');
+      if (gap.value < GAP && KINDS.every((k) => nets[k].acc >= 0.95)) achieve('all');
       if (bias.value < 0 && steps >= 300 && nets.lstm.acc < 0.45) achieve('break');
     } });
   },
