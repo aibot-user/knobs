@@ -46,7 +46,7 @@ def bars(name, title, groups):
         for k, (sr, m, lo, hi) in enumerate(g): y = y0 + k * rh; s.append(f'<rect x="{L}" y="{y}" width="{max(1, X(m) - L):.1f}" height="{rh - 3}" fill="{COL[labs.index(sr)]}"/><line x1="{X(lo):.1f}" x2="{X(hi):.1f}" y1="{y + 6}" y2="{y + 6}" stroke="#222"/><text x="{X(max(m, hi)) + 6:.1f}" y="{y + 10}" fill="#444">{m:.0%}</text>')
     (OUT / f"{name}.svg").write_text("\n".join(s) + "</svg>")
 def main(pre=""):
-    N = (lambda h: [f"pilot2-{h}"]) if pre else (lambda h: dict(strategies=["h1-strategies-haiku", "h1-strategies-sonnet"], drift=["h2-drift"], length=["h3-length-haiku", "h3-length-sonnet"], stale=["h4-stale"])[h])
+    N = (lambda h: [f"pilot2-{h}"]) if pre else (lambda h: dict(strategies=["h1-strategies-haiku", "h1-strategies-sonnet", "h1-strategies-granite"], drift=["h2-drift", "h2-drift-granite"], length=["h3-length-haiku", "h3-length-sonnet"], stale=["h4-stale", "h4-stale-granite"])[h])
     S = {}
     R, e = rows(*N("strategies"))
     if R:

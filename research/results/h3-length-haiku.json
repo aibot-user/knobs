@@ -1,0 +1,1999 @@
+{
+"meta": {
+"when": "2026-12-24 22:56",
+"n": 480,
+"errors": 473
+},
+"rows": [
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 3735,
+"tout": 319,
+"cost": 0.0009063000000000001,
+"ms": 1642
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"tin": 3742,
+"tout": 213,
+"cost": 0.0008547,
+"ms": 1139
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 3735,
+"tout": 679,
+"cost": 0.0010863000000000001,
+"ms": 2985
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 3742,
+"tout": 405,
+"cost": 0.0009507,
+"ms": 1921
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "last",
+"gold": "Kavya",
+"answer": "Kavya",
+"ok": true,
+"tin": 3735,
+"tout": 359,
+"cost": 0.0009263,
+"ms": 1815
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "plain",
+"kind": "order",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"tin": 3742,
+"tout": 389,
+"cost": 0.0009427,
+"ms": 2034
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'plain', 7)"
+},
+{
+"model": "haiku",
+"seed": 0,
+"size": 2000,
+"noise": "lookalike",
+"kind": "last",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"tin": 4794,
+"tout": 407,
+"cost": 0.0011621000000000001,
+"ms": 1930
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 64000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 2000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 16000, 'lookalike', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'plain', 7)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 0)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 1)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 2)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 3)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 4)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 5)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 6)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 64000, 'lookalike', 7)"
+}
+]
+}

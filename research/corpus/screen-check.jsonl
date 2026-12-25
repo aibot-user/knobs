@@ -1,0 +1,200 @@
+{"id": "2602.02559", "include": true, "theme": "learning", "claim": "GeoEvolver distills successful patterns and failure causes into an evolving memory, improving Earth Observation task success by 12% on average without training.", "open": false}
+{"id": "2606.06787", "include": true, "theme": "architecture", "claim": "Combining semantic, episodic and procedural memory in short-term and long-term stores improves robustness and success on long multi-turn agent tasks.", "open": false}
+{"id": "2612.15367", "include": true, "theme": "benchmark", "claim": "CATCH shows context management can fail at availability, readout or action; memory must keep decision rules, not just isolated facts.", "open": false}
+{"id": "2612.08988", "include": false, "theme": "multi-agent", "claim": "Marginalizing over teammates in preference tuning beat joint DPO in some LLM team settings, but gains did not hold across all tasks.", "open": false}
+{"id": "2608.28978", "include": true, "theme": "architecture", "claim": "Graph memory did not beat a flat vector baseline on LongMemEval, while pruning 9.8% of nodes left token F1 unchanged.", "open": true}
+{"id": "2606.15609", "include": true, "theme": "safety", "claim": "Splitting prohibited content into fragments stored in long-term memory, then fusing them later, bypasses agent access control with 86.3% average success.", "open": false}
+{"id": "2605.17757", "include": true, "theme": "model-level", "claim": "Attention-aware rotations make 2-bit KV-cache quantization accurate, cutting cache memory nearly 8x and raising throughput and decoding speed.", "open": false}
+{"id": "2611.10412", "include": true, "theme": "benchmark", "claim": "Nine LLMs pass only 42.86% to 59.59% of multi-turn scenarios, struggling especially with scope creep and goal shifts.", "open": false}
+{"id": "2604.23711", "include": true, "theme": "safety", "claim": "Spore extracts private information from LLM agent memory with few queries, outperforming prior attacks and bypassing detection and safety alignment.", "open": false}
+{"id": "2608.30811", "include": true, "theme": "compression", "claim": "Graph-based selection of semantic spans compresses long contexts without training, consistently outperforming strong baselines across five tasks.", "open": false}
+{"id": "2607.06523", "include": true, "theme": "model-level", "claim": "DepthWeave-KV compresses KV caches 8.3x with near-full-cache quality, beating prior compressed caches on average score and retrieval accuracy.", "open": false}
+{"id": "2608.00962", "include": true, "theme": "architecture", "claim": "Preparing verified question-specific memory programs during consolidation improves answer quality and visual evidence recall while cutting query-time tokens and latency.", "open": false}
+{"id": "2607.13104", "include": true, "theme": "survey", "claim": "Survey frames self-improving agents as turning experience into capability gains by updating model parameters or scaffold components such as memory.", "open": false}
+{"id": "2608.06370", "include": false, "theme": "context-engineering", "claim": "Programmatic tool calling matches or beats JSON tool calling in 11 of 14 models on BFCL v4.", "open": false}
+{"id": "2610.19386", "include": true, "theme": "learning", "claim": "STRATA's self-maintaining three-layer experience graph gets the best average score across four benchmarks, with the lowest latency among memory-augmented methods.", "open": false}
+{"id": "2609.32999", "include": true, "theme": "model-level", "claim": "Using retrieval to steer KV-cache reuse lowers mean time-to-first-token by up to 3.6x while matching answer quality.", "open": false}
+{"id": "2605.15710", "include": true, "theme": "benchmark", "claim": "SMMBench shows current memory and retrieval systems still struggle to combine multimodal evidence scattered across independent sources.", "open": true}
+{"id": "2608.30701", "include": true, "theme": "context-engineering", "claim": "A four-phase coding-agent workflow centres on context management and front-loads human review, since early errors can compound later.", "open": false}
+{"id": "2610.11287", "include": true, "theme": "compression", "claim": "Adding learned soft memory tokens to summaries nearly matches full-context joint score on SummHay using 5.2% of input positions.", "open": false}
+{"id": "2606.23130", "include": false, "theme": "safety", "claim": "91% of audited vibe-coded applications had at least one vulnerability, and better harnesses and prompting reduce but do not eliminate risks.", "open": false}
+{"id": "2608.28399", "include": false, "theme": "learning", "claim": "LLM trading agents show persistent negative timing, and feeding in self-written memories makes their decisions more persistent.", "open": false}
+{"id": "2605.06527", "include": true, "theme": "benchmark", "claim": "Models often fail to act on updated information when old memories become implicitly invalid; the best evaluated model reaches only 55.2% accuracy.", "open": false}
+{"id": "2610.02181", "include": false, "theme": "context-engineering", "claim": "An agent that chooses which audio or video segments to retrieve over multiple turns consistently improves audio-visual reasoning.", "open": false}
+{"id": "2609.37012", "include": true, "theme": "compression", "claim": "Batching history compaction around cache rebuild costs cuts input cost about 40% on average while keeping performance near full context.", "open": false}
+{"id": "2607.26760", "include": true, "theme": "model-level", "claim": "A foundation model with a built-in, gradient-free updated memory state shows native memory capabilities.", "open": true}
+{"id": "2604.19351", "include": true, "theme": "model-level", "claim": "Hashing-based attention over the KV cache matches full attention performance on LongBench while reducing inference complexity to linear.", "open": false}
+{"id": "2608.30181", "include": false, "theme": "model-level", "claim": "A 688B mixture-of-experts model for agents uses sparse gated attention to keep long-context quality while reading only 2,048 positions per query.", "open": false}
+{"id": "2611.08914", "include": false, "theme": "benchmark", "claim": "In a home robot benchmark, the best model scores 61.9%, and models tend to intervene before investigating the cause of alarms.", "open": false}
+{"id": "2610.01195", "include": false, "theme": "survey", "claim": "Proposes a framework for distributed agents to improve together while keeping raw data, trajectories and private knowledge local.", "open": false}
+{"id": "2602.22719", "include": false, "theme": "model-level", "claim": "Scaling activations at identified bottlenecks in Mamba models improves benchmark performance by 8.27% on average without task-specific tuning.", "open": false}
+{"id": "2603.06199", "include": true, "theme": "model-level", "claim": "Fast sparse-attention pattern discovery and dynamic thresholding speeds prefilling up to 27.78x on 256K sequences, and 1.71x at 4K.", "open": false}
+{"id": "2607.17621", "include": true, "theme": "learning", "claim": "Attention-based traces of memory use guide targeted memory edits, improving agent task performance across three benchmarks while generally shortening memory.", "open": false}
+{"id": "2611.34954", "include": true, "theme": "context-engineering", "claim": "Keeping only predicted-relevant tool schemas in the KV cache cuts it substantially, with calibrated limits on task-success loss.", "open": false}
+{"id": "2606.29961", "include": true, "theme": "learning", "claim": "Teacher-generated memories plus LoRA fine-tuning raise a 4B agent's ALFWorld success from 4.3% to 77.9%, near the 72B teacher's 87.1%.", "open": false}
+{"id": "2612.11154", "include": true, "theme": "context-engineering", "claim": "Delegating subtasks and reusable skills to subagents with isolated contexts achieves leading or competitive performance on visual reasoning benchmarks.", "open": false}
+{"id": "2608.22767", "include": true, "theme": "retrieval", "claim": "Reusing past LLM relevance scores through matrix completion improves memory answer accuracy over semantic retrieval while reducing reranking cost.", "open": false}
+{"id": "2610.05241", "include": true, "theme": "safety", "claim": "Diagnosing and repairing invalid persistent records before acting raises correctness under corrupted state from 38.7% to 93.3%, with no unsafe actions.", "open": false}
+{"id": "2612.15556", "include": true, "theme": "survey", "claim": "Source review finds six agent-memory systems publish no error rates for merge decisions; fifteen of sixteen accountability criteria are unmet, one partial.", "open": false}
+{"id": "2609.30884", "include": true, "theme": "model-level", "claim": "Version-aware partial recomputation of stale KV caches cuts KL divergence 92.4% versus stale reuse, recomputing only 5.44% of layers.", "open": false}
+{"id": "2606.06938", "include": false, "theme": "model-level", "claim": "Adaptively weighted counterattacks across multiple image views substantially improve CLIP's adversarial robustness at test time without tuning.", "open": true}
+{"id": "2609.34633", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.24117", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.10590", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.00033", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.35542", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.26010", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.13426", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.03610", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.17888", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.05698", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.03416", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.12648", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.10062", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.10400", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.09119", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.02453", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.33005", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.14875", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.08756", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.13735", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.30181", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.11377", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.00791", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.26637", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.01194", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.33128", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2601.19578", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.08596", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.30130", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.27286", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.32545", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.08793", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.12260", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.26122", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.22953", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.21893", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.26805", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.09885", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.31224", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.15274", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.16215", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.12062", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.17911", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.27825", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.05386", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.24026", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.26162", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2601.23211", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.21970", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.15943", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.29805", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.04758", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.28201", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.00224", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.14470", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.24836", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.10233", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.15654", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.00450", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.26721", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.29960", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.00822", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.02163", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.30813", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.16859", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.04555", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.19547", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.27373", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.05326", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.09827", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.20339", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.07577", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.17831", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.10441", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.10674", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.27626", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.10716", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2601.19138", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.12550", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.31678", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.09730", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.25115", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.36219", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.26622", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.24437", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.18071", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.12518", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.04098", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.04391", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.11224", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.10263", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.01564", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.29231", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2601.19916", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.19947", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.05336", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.16579", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.15257", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.01498", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.30230", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.07778", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.36826", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.14270", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.01920", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.27377", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.25901", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.08622", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.01146", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.20487", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.30095", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.03128", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.27056", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.11188", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.27765", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.28773", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.12124", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.00394", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.12123", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.06285", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.35428", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.25389", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2601.09093", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.30711", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.11243", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.04096", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.26358", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.10156", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.09461", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.19933", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.00523", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.24786", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.11231", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.01348", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.05940", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.08531", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.01766", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.20902", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.06500", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.28876", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.11558", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.06627", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.27725", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.01248", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2605.25002", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.27611", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.19359", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.21378", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2610.15095", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.16098", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.24422", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2603.20270", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2604.00235", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.21842", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.06943", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.11611", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2606.04202", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2612.18217", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2608.14621", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2611.13293", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2607.15516", "error": "RuntimeError('stopped: usage limit')"}

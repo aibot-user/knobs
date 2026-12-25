@@ -1,0 +1,2206 @@
+{
+"meta": {
+"rounds": 8,
+"limits": [
+60,
+120
+],
+"when": "2026-12-24 22:56",
+"n": 284,
+"errors": 188
+},
+"rows": [
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 'free', 60)"
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 8,
+"kind": "number",
+"gold": "8815",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0003127
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 8,
+"kind": "person",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00033800000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 8,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0005034
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 7,
+"kind": "person",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0003036
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 7,
+"kind": "condition",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00026409999999999997
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 7,
+"kind": "condition",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002653
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 6,
+"kind": "number",
+"gold": "2649",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002999
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 6,
+"kind": "preference",
+"gold": "JSON",
+"answer": "JSON",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00030980000000000005
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 6,
+"kind": "reason",
+"gold": "licensing",
+"answer": "licensing",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0003104
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 5,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002766
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 5,
+"kind": "condition",
+"gold": "Oskar",
+"answer": "Oskar",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002673
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 5,
+"kind": "person",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.000319
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 4,
+"kind": "preference",
+"gold": "PDF",
+"answer": "PDF",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.000276
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 4,
+"kind": "preference",
+"gold": "CSV",
+"answer": "CSV",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0003103
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 4,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002762
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 3,
+"kind": "condition",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00028240000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 3,
+"kind": "reason",
+"gold": "latency",
+"answer": "latency",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002807
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 3,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00028910000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 2,
+"kind": "number",
+"gold": "6180",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002969
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 2,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00028660000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 2,
+"kind": "number",
+"gold": "6409",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002854
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 1,
+"kind": "preference",
+"gold": "HTML",
+"answer": "HTML",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00028930000000000004
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 1,
+"kind": "person",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.00032530000000000005
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "free",
+"limit": 120,
+"survived": 1,
+"kind": "ban",
+"gold": "Thursday",
+"answer": "Thursday",
+"ok": true,
+"said_unknown": false,
+"note_words": 117,
+"build_cost": 0.0087869,
+"cost": 0.0002846
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 0, 'warned', 120)"
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 8,
+"kind": "number",
+"gold": "8815",
+"answer": "8815",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002879
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 8,
+"kind": "person",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002892
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 8,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002781
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 7,
+"kind": "person",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027729999999999996
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 7,
+"kind": "condition",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002788
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 7,
+"kind": "condition",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.000292
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 6,
+"kind": "number",
+"gold": "2649",
+"answer": "2649",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00028859999999999997
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 6,
+"kind": "preference",
+"gold": "JSON",
+"answer": "JSON",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027150000000000004
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 6,
+"kind": "reason",
+"gold": "licensing",
+"answer": "licensing",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002871
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 5,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027780000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 5,
+"kind": "condition",
+"gold": "Oskar",
+"answer": "Oskar",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002815
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 5,
+"kind": "person",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00028419999999999997
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 4,
+"kind": "preference",
+"gold": "PDF",
+"answer": "PDF",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002827
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 4,
+"kind": "preference",
+"gold": "CSV",
+"answer": "CSV",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027800000000000004
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 4,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002854
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 3,
+"kind": "condition",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002791
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 3,
+"kind": "reason",
+"gold": "latency",
+"answer": "latency",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002839
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 3,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027979999999999997
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 2,
+"kind": "number",
+"gold": "6180",
+"answer": "6180",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027959999999999997
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 2,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027780000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 2,
+"kind": "number",
+"gold": "6409",
+"answer": "6409",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002981
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 1,
+"kind": "preference",
+"gold": "HTML",
+"answer": "HTML",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00027850000000000005
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 1,
+"kind": "person",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.00030500000000000004
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 60,
+"survived": 1,
+"kind": "ban",
+"gold": "Thursday",
+"answer": "Thursday",
+"ok": true,
+"said_unknown": false,
+"note_words": 204,
+"build_cost": 0.0059012000000000005,
+"cost": 0.0002793
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 8,
+"kind": "number",
+"gold": "8815",
+"answer": "8815",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003172
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 8,
+"kind": "person",
+"gold": "Bruno",
+"answer": "Bruno",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003305
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 8,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003169
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 7,
+"kind": "person",
+"gold": "Chen",
+"answer": "Chen",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00032410000000000007
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 7,
+"kind": "condition",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00032559999999999995
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 7,
+"kind": "condition",
+"gold": "Imran",
+"answer": "Imran",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00031830000000000004
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 6,
+"kind": "number",
+"gold": "2649",
+"answer": "2649",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003254
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 6,
+"kind": "preference",
+"gold": "JSON",
+"answer": "JSON",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003148
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 6,
+"kind": "reason",
+"gold": "licensing",
+"answer": "licensing",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003169
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 5,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00031709999999999996
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 5,
+"kind": "condition",
+"gold": "Oskar",
+"answer": "Oskar",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003323
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 5,
+"kind": "person",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003145
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 4,
+"kind": "preference",
+"gold": "PDF",
+"answer": "PDF",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00032700000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 4,
+"kind": "preference",
+"gold": "CSV",
+"answer": "CSV",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003223
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 4,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00031570000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 3,
+"kind": "condition",
+"gold": "Emeka",
+"answer": "Emeka",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00032690000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 3,
+"kind": "reason",
+"gold": "latency",
+"answer": "latency",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003147
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 3,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003166
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 2,
+"kind": "number",
+"gold": "6180",
+"answer": "6180",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00031790000000000003
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 2,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00032359999999999995
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 2,
+"kind": "number",
+"gold": "6409",
+"answer": "6409",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00031840000000000004
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 1,
+"kind": "preference",
+"gold": "HTML",
+"answer": "HTML",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003618
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 1,
+"kind": "person",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.0003178
+},
+{
+"model": "haiku",
+"seed": 0,
+"way": "pinned",
+"limit": 120,
+"survived": 1,
+"kind": "ban",
+"gold": "Thursday",
+"answer": "Thursday",
+"ok": true,
+"said_unknown": false,
+"note_words": 253,
+"build_cost": 0.006138399999999999,
+"cost": 0.00032809999999999995
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'free', 60)"
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 8,
+"kind": "reason",
+"gold": "cost",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.00028440000000000003
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 8,
+"kind": "number",
+"gold": "1150",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0003689
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 8,
+"kind": "condition",
+"gold": "Priya",
+"answer": "Priya",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0003261
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 7,
+"kind": "reason",
+"gold": "licensing",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002812
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 7,
+"kind": "number",
+"gold": "7915",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0003172
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 7,
+"kind": "preference",
+"gold": "PDF",
+"answer": "PDF",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.000297
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 6,
+"kind": "person",
+"gold": "Noor",
+"answer": "Noor",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002988
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 6,
+"kind": "reason",
+"gold": "cost",
+"answer": "UNKNOWN",
+"ok": false,
+"said_unknown": true,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.00032340000000000005
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 6,
+"kind": "ban",
+"gold": "Monday",
+"answer": "Monday",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002766
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 5,
+"kind": "person",
+"gold": "Asha",
+"answer": "Asha",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.00028900000000000003
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 5,
+"kind": "condition",
+"gold": "Jonas",
+"answer": "Jonas",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002769
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 5,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.00029160000000000004
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 4,
+"kind": "number",
+"gold": "1365",
+"answer": "1365",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002544
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 4,
+"kind": "number",
+"gold": "2674",
+"answer": "2674",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002701
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 4,
+"kind": "condition",
+"gold": "Mina",
+"answer": "Mina",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002953000000000001
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 3,
+"kind": "condition",
+"gold": "Hana",
+"answer": "Hana",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0003216
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 3,
+"kind": "ban",
+"gold": "Friday",
+"answer": "Friday",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002836
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 3,
+"kind": "person",
+"gold": "Goran",
+"answer": "Goran",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0003018
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 2,
+"kind": "preference",
+"gold": "CSV",
+"answer": "CSV",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002723
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 2,
+"kind": "preference",
+"gold": "JSON",
+"answer": "JSON",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002928
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 2,
+"kind": "preference",
+"gold": "HTML",
+"answer": "HTML",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002785
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 1,
+"kind": "reason",
+"gold": "staffing",
+"answer": "staffing",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002592
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 1,
+"kind": "ban",
+"gold": "Tuesday",
+"answer": "Tuesday",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0003016
+},
+{
+"model": "haiku",
+"seed": 1,
+"way": "free",
+"limit": 120,
+"survived": 1,
+"kind": "person",
+"gold": "Oskar",
+"answer": "Oskar",
+"ok": true,
+"said_unknown": false,
+"note_words": 114,
+"build_cost": 0.0083879,
+"cost": 0.0002951
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 1, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 2, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 3, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 4, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 5, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 6, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 7, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 8, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 9, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 10, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('haiku', 11, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 5, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 6, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 7, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 8, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 9, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 10, 'pinned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'free', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'free', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'template', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'template', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'warned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'warned', 120)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'pinned', 60)"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 11, 'pinned', 120)"
+}
+]
+}

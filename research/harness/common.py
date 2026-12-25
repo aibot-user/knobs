@@ -1,19 +1,26 @@
 """Shared pieces: a cached model caller, a synthetic history generator, exact scoring. Standard library only."""
-import hashlib, json, math, os, random, re, subprocess, tempfile, threading, time, pathlib
+import urllib.request, hashlib, json, math, os, random, re, subprocess, tempfile, threading, time, pathlib
 from concurrent.futures import ThreadPoolExecutor
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = pathlib.Path(os.environ.get("CM_CACHE", ROOT / ".cache")); CACHE.mkdir(exist_ok=True)
 CWD = tempfile.mkdtemp(prefix="cm-")   # an empty folder, so no project files reach the model
-MODELS = dict(haiku="claude-haiku-5-5", sonnet="claude-sonnet-5-6", opus="claude-opus-5-6")
+MODELS = dict(haiku="claude-haiku-5-5", sonnet="claude-sonnet-5-6", opus="claude-opus-5-6", granite="local:granite4.1:8b", gemma="local:gemma4:e4b")
 
 def tokens(s): return math.ceil(len(s) / 4)          # one ruler for every strategy's budget
 
 LIMIT_HIT = threading.Event()
+def local(name, prompt, system, ctx=16384):
+    """An open model through Ollama on this machine: temperature 0, no hidden reasoning. Refuses to answer from a cut-off prompt."""
+    body = dict(model=name, stream=False, think=False, messages=[dict(role="system", content=system), dict(role="user", content=prompt)], options=dict(temperature=0, seed=0, num_ctx=ctx, num_predict=900))
+    d = json.load(urllib.request.urlopen(urllib.request.Request("http://localhost:11434/api/chat", data=json.dumps(body).encode()), timeout=600))
+    if d.get("prompt_eval_count", 0) + d["eval_count"] >= ctx - 8: raise RuntimeError("prompt did not fit")
+    return dict(text=d["message"]["content"], tin=d.get("prompt_eval_count", 0), tout=d["eval_count"], cost=0, ms=d["total_duration"] // 10**6)
 def ask(model, prompt, system="Answer from the supplied material only.", tries=5):
     """One model call through the Claude Code CLI with no tools. Cached by exact input. Raises if it never succeeds."""
     mid = MODELS.get(model, model); key = hashlib.sha256(json.dumps([mid, system, prompt]).encode()).hexdigest()
     f = CACHE / f"{key}.json"
     if f.exists(): return json.loads(f.read_text())
+    if mid.startswith("local:"): out = local(mid[6:], prompt, system); f.write_text(json.dumps(out)); return out
     cmd = ["claude", "-p", "--model", mid, "--system-prompt", system, "--tools", "", "--strict-mcp-config", "--setting-sources", "", "--no-session-persistence", "--output-format", "json"]
     why = ""
     for i in range(tries):
@@ -31,7 +38,7 @@ def ask(model, prompt, system="Answer from the supplied material only.", tries=5
         time.sleep(3 * 2 ** i + random.random())
     raise RuntimeError(f"{mid}: {why}")
 
-def pmap(fn, items, workers=10):
+def pmap(fn, items, workers=int(os.environ.get("CM_WORKERS", 10))):
     """Run in parallel. A failed item is returned as an error row, never dropped silently."""
     def one(x):
         try: return fn(x)
