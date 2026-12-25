@@ -20,11 +20,12 @@ There is nothing to install or build.
 ```sh
 npm start          # then open http://localhost:8080
 npm test           # engine gradient checks and model tests
-npm run test:browser   # opens every lab in headless Chrome and moves every control
+npm run test:browser       # opens every lab in headless Chrome and moves every control
+npm run test:experiments   # completes every experiment in headless Chrome
 ```
 
 ## Host your own copy, free
-Fork it, then choose **Settings → Pages → Source: GitHub Actions**. Any static host works too: upload `index.html`, `style.css`, `icon.svg` and `src/`. There is no server, API key, account or tracking.
+Fork it, then choose **Settings → Pages → Source: GitHub Actions**. Any static host works too: upload `index.html`, `style.css`, `icon.svg`, `preview.png` and `src/`. There is no server, API key, account or tracking.
 
 ## How it is made
 The project is spec-driven: [requirements](specs/requirements.md) → [design](specs/design.md) → [tasks](specs/tasks.md).

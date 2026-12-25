@@ -4,8 +4,8 @@
 - [x] 2. UI kit, shell, routing, shareable state (R1, R4, R5)
 - [x] 3. Reference lab: `network` (all)
 - [x] 4. Browser test: mount, move every control, phone width, dark theme, unmount (R6.2)
-- [ ] 5. Labs, in parallel. Each owns `src/labs/<id>.js` and `test/<id>.test.js` only.
-- [ ] 6. Independent review: correctness of teaching, then visual
+- [x] 5. Labs, in parallel. Each owns `src/labs/<id>.js` and `test/<id>.test.js` only.
+- [x] 6. Independent review: correctness of teaching, then visual
 - [ ] 7. CI, publish, check the live site
 
 ## Definition of done for a lab

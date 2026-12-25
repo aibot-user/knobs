@@ -26,5 +26,5 @@ ws.onmessage = ({ data }) => { const m = JSON.parse(data); if (m.id) { const w =
 const send = (method, params = {}, sessionId) => new Promise((ok, no) => { const id = ++seq; wait.set(id, { ok, no }); ws.send(JSON.stringify({ id, method, params, sessionId })); });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const close = async () => { ws.close(); server.close(); chrome.kill(); await new Promise((r) => chrome.once('exit', r)); try { rmSync(profile, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ } };
-return { base, send, handlers, sleep, close };
+return { base: process.env.KNOBS_URL ?? base, send, handlers, sleep, close };
 }

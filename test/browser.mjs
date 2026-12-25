@@ -1,5 +1,6 @@
 // Opens labs in headless Chrome, moves every control, checks for errors, overflow and leaks. No dependencies.
 // Usage: node test/browser.mjs [labId ...] [--shots dir]     (no ids = every lab whose file exists)
+// KNOBS_URL=https://… tests a published copy instead of these files.
 // --complete also fails if a lab in the catalogue has not been built.
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
