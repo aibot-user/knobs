@@ -144,7 +144,7 @@ for t, s in zip(times[:-1], times[1:]):            # from 1 down to 0
     x0 = (x - (1 - a(t)).sqrt() * e) / a(t).sqrt()
     x = a(s).sqrt() * x0 + (1 - a(s)).sqrt() * e`,
   experiments: [
-    { id: 'heart', text: 'Generate a heart with an average miss of 0.10 or less.' },
+    { id: 'smiley', text: 'Generate a smiley with an average miss of 0.10 or less.' },
     { id: 'fast', text: 'Get a miss of 0.15 or less using at most 8 sampling steps.' },
     { id: 'mix', text: 'Set guidance to 0 and see every shape at once.' },
     { id: 'one', text: 'Break it: jump from noise to picture in a single step.' },
@@ -222,7 +222,7 @@ for t, s in zip(times[:-1], times[1:]):            # from 1 down to 0
         made.set({ step: `${steps.value - run.k} of ${steps.value}`, 'noise left': `${Math.round(Math.sin(b) * 100)}%` }); planCv.redraw(); return;
       }
       run.done = true; run.wait = 1500; const miss = gap(run.x, base); made.set({ 'average miss': fmt(miss, 2) }); makeCv.redraw(); planCv.redraw();
-      if (shape.value === 'heart' && miss <= 0.1) achieve('heart');
+      if (shape.value === 'smiley' && miss <= 0.1) achieve('smiley');
       if (steps.value <= 8 && miss <= 0.15) achieve('fast');
       if (guide.value === 0 && run.trained >= 300) achieve('mix');
       if (steps.value === 1 && run.trained >= 300) achieve('one');
