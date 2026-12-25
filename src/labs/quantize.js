@@ -67,8 +67,8 @@ export default {
   tagline: 'Store every weight with fewer bits. The network shrinks, holds on, then falls apart.',
   depths: {
     intuition: `<p>A trained network is a list of numbers, usually kept with far more precision than it needs. Quantising rounds each one to the nearest of a few allowed levels, like snapping to marks on a ruler.</p>
-      <p>At 8 bits the marks are so close together that you cannot see a change. At 3 bits only seven marks are left, and errors begin to show in the picture on the right. At 1 bit only the sign survives.</p>
-      <p>The marks have to stretch to reach the largest weight, so one big weight spoils the ruler for all the small ones. That is why giving <b>each neuron its own ruler</b> helps so much.</p>`,
+      <p>At 8 bits the marks are so close together that you cannot see a change. At 4 bits there are 15 marks, and with one ruler for a whole layer a few points already go wrong in the picture on the right. At 3 bits only seven marks are left and about a third of the points are wrong. At 1 bit only the sign survives.</p>
+      <p>The marks have to stretch to reach the largest weight, so one big weight spoils the ruler for all the small ones. That is why giving <b>each neuron its own ruler</b> helps so much: at 3 bits it gets every point right again.</p>`,
     mechanics: `<p>The left picture always uses the original weights. The right one runs the same network with weights that have really been rounded.</p>
       <ul><li><b>One step for the layer</b>: cheapest to store, but the largest weight in the layer sets the spacing.</li>
       <li><b>One step per neuron</b>: one extra number per neuron, and each spacing fits its own weights. Often called per-channel.</li>
@@ -84,7 +84,7 @@ export default {
   code: `
 import torch
 
-def quantize(w, bits=4, clip=1.0):               # w: [neurons, inputs]
+def quantize(w, bits=4, clip=1.0):               # w: [neurons, inputs], 2 bits or more
     q = 2 ** (bits - 1) - 1
     s = clip * w.abs().amax(dim=1, keepdim=True) / q      # one step per neuron
     return s * torch.clamp(torch.round(w / s), -q, q)
@@ -132,8 +132,8 @@ out = torch.nn.functional.linear(x, fake_quant(layer.weight, bits=2), layer.bias
 
     g = ui.group('Size calculator');
     const size = ui.slider({ key: 'params', label: 'Parameters', min: 1e8, max: 2e12, log: true, value: 7e10, format: paramText, parent: g }, () => cvC.redraw());
-    cap(calc).textContent = 'Arithmetic only: parameters × bits ÷ 8. Running a model also needs memory for its activations, attention cache and step sizes.';
-    const cvC = ui.canvas(calc, { label: 'Storage for the chosen number of parameters at each bit width', height: 196, draw: drawCalc });
+    cap(calc).textContent = 'Arithmetic only: parameters × bits ÷ 8. Large models are usually released at 16 bits. Running a model also needs memory for its activations, attention cache and step sizes.';
+    const cvC = ui.canvas(calc, { label: 'Storage for the chosen number of parameters at each bit width', height: 224, draw: drawCalc });
 
     let sweep = [];
     /** Accuracy of the untouched weights at every bit width, for both scalings. */
@@ -170,8 +170,8 @@ out = torch.nn.functional.linear(x, fake_quant(layer.weight, bits=2), layer.bias
       capH.textContent = `Top: how many weights have each value. Below: one row per neuron, dots are weights, upright marks are the levels they snap to.${!Q ? ' At 32 bits there are no visible levels.' : Q.q > 31 ? ' At 8 bits the marks would touch, so they are not drawn.' : ''}`;
     }
     function drawCalc(c, w, h) {
-      const rh = h / BITS.length, big = modelBytes(size.value, 32), L = 58, R = 84; c.textBaseline = 'middle';
-      BITS.forEach((b, i) => { const v = modelBytes(size.value, b), y = i * rh, len = v / big * (w - L - R), here = b === +bits.value;
+      const rows = [32, 16, ...BITS.slice(1)], rh = h / rows.length, big = modelBytes(size.value, 32), L = 58, R = 84; c.textBaseline = 'middle';
+      rows.forEach((b, i) => { const v = modelBytes(size.value, b), y = i * rh, len = v / big * (w - L - R), here = b === +bits.value;
         c.fillStyle = color.get(here ? 'ink' : 'muted'); c.textAlign = 'left'; c.fillText(`${b} bit${b > 1 ? 's' : ''}`, 0, y + rh / 2);
         c.fillStyle = color.get(here ? 'pos' : 'muted'); c.fillRect(L, y + 4, Math.max(1, len), rh - 8); c.fillStyle = color.get('ink'); c.fillText(bytesText(v), L + len + 7, y + rh / 2); });
     }
@@ -181,7 +181,7 @@ out = torch.nn.functional.linear(x, fake_quant(layer.weight, bits=2), layer.bias
       base = accuracy(orig, x, data); acc = accuracy(net, x, data, o);
       capA.textContent = pre ? `${pct(base)} of points right` : `Learning the spiral first: ${pct(base)}`; capB.textContent = `${pct(acc)} of points right`;
       stats.set({ accuracy: pct(acc), size: `${mine} B`, 'of original': pct(mine / full), levels: o.bits === 32 ? 'float' : o.bits === 1 ? '2' : String(2 ** o.bits - 1), 'fine-tune steps': String(tuned) });
-      note.textContent = 'Bars: the original weights rounded at every bit width, without fine-tuning.';
+      note.textContent = pre ? 'Bars: the original weights rounded at every bit width, without fine-tuning.' : 'The bars appear when the network has learned the spiral. This takes a few seconds.';
       cvB.redraw(); cvH.redraw(); if (!pre) { cvA.redraw(); return; }
       if (!tuned && o.bits < 32) {
         other = accuracy(orig, x, data, { ...o, perNeuron: !o.perNeuron });
