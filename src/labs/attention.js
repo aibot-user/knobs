@@ -70,7 +70,7 @@ export default {
       <p>Every word gets three short lists of numbers:</p>
       <ul><li>a <b>query</b>: what am I looking for?</li><li>a <b>key</b>: what do I offer?</li><li>a <b>value</b>: what do I pass on if you pick me?</li></ul>
       <p>In <b>Set by hand</b>, we chose the numbers so that you can follow them. The query of “it” wants a <i>thing</i> that is a <i>doer</i>. The key of “cat” offers both, and “mouse” only one, so “it” looks mostly at “cat”.</p>
-      <p>In <b>Trained</b>, nobody chooses. The layer sees six cards and a letter, and must say the number on that letter’s card. It starts by looking everywhere at once. Within seconds it learns to look at the right card, because that is the only way to be right.</p>`,
+      <p>In <b>Trained</b>, nobody chooses. The layer sees six cards and a letter, and must say the number on that letter’s card. It starts by looking everywhere at once. Within seconds it learns to look at the right card, because that is the only way to be right every time.</p>`,
     mechanics: `<p>The five steps, which you can walk through with <b>Step shown</b>:</p>
       <ol><li><b>Score</b>: multiply each query by each key and add up. Bigger means a better match.</li>
       <li><b>Scale</b>: divide by √d, where d is the length of a key. Long vectors give large scores, and large scores make the next step all-or-nothing, which stalls learning.</li>
@@ -78,12 +78,13 @@ export default {
       <li><b>Softmax</b>: turn each row into shares that add up to 100%.</li>
       <li><b>Blend</b>: mix the values using those shares.</li></ol>
       <p><b>Multi-head</b> attention does this several times side by side with different queries, keys and values, then joins the results. One head can track what “it” refers to while another tracks who did what.</p>
-      <p>Two simplifications: these examples ignore word order, which real transformers add to the vectors, and the trained layer has no feed-forward part. The next lab has both.</p>`,
+      <p>In <b>Trained</b>, the query comes from the letter while the keys and values come from the cards. That is called cross-attention. If the layer looked at all six cards equally, its best plan would be to name the commonest number, which is right only about 36% of the time.</p>
+      <p>Some simplifications: our two hand-set heads share their keys and values, while real heads each have their own. Both views ignore word order, which real transformers must be told about, and neither has a feed-forward part. The next lab has both.</p>`,
     maths: `<p>With queries, keys and values as the rows of Q, K and V:</p><p class="eq">Attention(Q, K, V) = softmax( Q K<sup>T</sup> / √d ) V</p>
-      <p>The three matrices come from the same input X through learned weights:</p><p class="eq">Q = X W<sub>Q</sub> &nbsp; K = X W<sub>K</sub> &nbsp; V = X W<sub>V</sub></p>
+      <p>In a real sentence model, the three matrices come from the same input X through learned weights:</p><p class="eq">Q = X W<sub>Q</sub> &nbsp; K = X W<sub>K</sub> &nbsp; V = X W<sub>V</sub></p>
       <p>Why √d? If the entries of q and k are independent with mean 0 and variance 1, then q · k has variance d. Dividing by √d brings the variance back to 1.</p>
       <p>With h heads:</p><p class="eq">MultiHead(X) = concat(head<sub>1</sub>, …, head<sub>h</sub>) W<sub>O</sub></p>
-      <p>Every word is compared with every other, so n words need n² scores. That is why long contexts are expensive.</p>
+      <p>Every word is compared with every other, so n words need n² scores. That is one reason long contexts are expensive.</p>
       <p>Temperature here divides the scaled scores once more. It is a teaching knob, and ordinary attention layers keep it at 1.</p>`,
   },
   code: `
@@ -105,9 +106,9 @@ def split(x):                       # [batch, words, heads * d]
 out, share = attention(split(W_q(x)), split(W_k(x)), split(W_v(x)))
 out = W_o(out.transpose(1, 2).flatten(2))`,
   experiments: [
-    { id: 'mouse', text: 'By hand: change the numbers for <i>it</i> so that head 1 looks mostly at <i>mouse</i> instead of <i>cat</i>.' },
-    { id: 'sharp', text: 'By hand: make <i>it</i> give a single word more than 95% of its attention, using only the temperature or scaling.' },
-    { id: 'learn', text: 'Trained: let the layer reach 95% accuracy and watch the diagonal appear.' },
+    { id: 'mouse', text: 'By hand: change the numbers for <i>it</i> so that head 1 gives <i>mouse</i> more than half of its attention.' },
+    { id: 'sharp', text: 'By hand: make <i>it</i> give a single word more than 95% of its attention in head 1. Leave its numbers alone and change the rules.' },
+    { id: 'learn', text: 'Trained: switch the vectors to Trained, let the layer reach 95% accuracy and watch the diagonal appear.' },
     { id: 'small', text: 'Trained: reach 95% with a key size of only 2 or 3.' },
     { id: 'break', text: 'Break it: with one head, find a key size that is still under 50% accurate after 500 steps.' },
   ],
@@ -155,7 +156,7 @@ out = W_o(out.transpose(1, 2).flatten(2))`,
         out[k].weights[s].forEach((a, j) => {
           if (a < 0.02) return; const x0 = spots[s].x, x1 = spots[j].x, H = Math.min(h / 2 - 34, 26 + Math.abs(x1 - x0) * 0.42); c.globalAlpha = 0.25 + 0.75 * a; c.lineWidth = 1 + a * 13;
           const loop = j === s ? 14 : 0, peak = (y + up * 17) + up * H; c.beginPath(); c.moveTo(x0 - loop, y + up * 17); c.bezierCurveTo(x0 - loop, peak + up * H * .2, x1 + loop, peak + up * H * .2, x1 + loop, y + up * 17); c.stroke();
-          c.globalAlpha = 1; if (a >= 0.15) { const f = c.font; c.font = '12px ui-monospace, Menlo, Consolas, monospace'; const ty = y + up * (17 + H * 0.9 + 14 + a * 6), t = `${Math.round(a * 100)}%`; c.fillStyle = color.get('ink'); c.fillText(t, (x0 + x1) / 2, Math.max(8, Math.min(h - 8, ty))); c.fillStyle = col; c.font = f; }
+          c.globalAlpha = 1; if (a >= 0.15) { const f = c.font; c.font = '12px ui-monospace, Menlo, Consolas, monospace'; const ty = y + up * (17 + H * 0.9 + 14 + a * 6), t = `${Math.round(a * 100)}%`; const lx = (x0 + x1) / 2, ly = Math.max(8, Math.min(h - 8, ty)), lw = c.lineWidth; c.lineWidth = 5; c.strokeStyle = color.get('panel'); c.strokeText(t, lx, ly); c.strokeStyle = col; c.lineWidth = lw; c.fillStyle = color.get('ink'); c.fillText(t, lx, ly); c.fillStyle = col; c.font = f; }
         });
       });
       WORDS.forEach((t, j) => { if (j === s) { c.fillStyle = color.get('ink'); c.fillRect(spots[j].x - spots[j].w / 2, y - 14, spots[j].w, 28); } c.fillStyle = color.get(j === s ? 'paper' : 'ink'); c.fillText(t, spots[j].x, y + 1); });
@@ -172,7 +173,7 @@ out = W_o(out.transpose(1, 2).flatten(2))`,
 
     const table = () => ['scores', 'scaled', 'masked', 'weights'][+stage4.value];
     const rowText = (r) => { const w = out[head.value].weights[r], j = w.indexOf(Math.max(...w)); return `most attention on “${WORDS[j]}” (${Math.round(w[j] * 100)}%).`; };
-    function describe() { matNote.textContent = ['Raw match between each query (row) and key (column).', 'The same scores after scaling and temperature.', 'Later words are now −∞, if the mask is on.', 'Each row adds up to 1. This is the attention pattern.'][+stage4.value]; }
+    function describe() { matNote.textContent = ['Raw match between each query (row) and key (column).', 'The same scores after scaling and temperature.', 'Later words are now −∞, if the mask is on.', 'Share of attention, in %. Each row adds up to 100.'][+stage4.value] + ' Columns are the same words, in the same order.'; }
     function paint() {
       for (const k in HEADS) out[k] = attend(hand.Q[k], hand.K, hand.V, { scale: scale.value, causal: causal.value, temperature: temp.value });
       const o = out[head.value], s = W(), q = qRow();
@@ -186,13 +187,13 @@ out = W_o(out.transpose(1, 2).flatten(2))`,
             row('Key', hand.K.map((k) => k.map((x) => fmt(x)).join(' '))), row('1. Score: query · key', o.scores[s].map(num), 0),
             row(`2. Scale: ÷ ${scale.value ? '√4' : '1'}${Math.abs(temp.value - 1) > 0.005 ? ` ÷ ${fmt(temp.value, 2)}` : ''}`, o.scaled[s].map(num), 1), row('3. Mask', o.masked[s].map(num), 2), row('4. Softmax', o.weights[s].map((x) => `${Math.round(x * 100)}%`), 3))));
       const data = o[table()].flat(); // −∞ is drawn as the strongest blue
-      matScale = table() === 'weights' ? 1 : Math.max(1e-6, ...data.filter(Number.isFinite).map(Math.abs)); mat.set(data.map((x) => round(x, 2))); describe();
+      const share = table() === 'weights'; matScale = share ? 100 : Math.max(1e-6, ...data.filter(Number.isFinite).map(Math.abs)); mat.set(data.map((x) => (share ? Math.round(x * 100) : round(x, 1)))); describe();
       const v = hand.V[s], h1 = out.noun.output[s], h2 = out.action.output[s]; blendMap.set([...v, ...h1, ...h2]);
       const best = (a) => { const m = Math.max(...a); return m < 0.25 ? 'nothing in particular' : a.map((x, i) => [x, DIMS[i]]).filter((x) => x[0] > m * 0.6).map((x) => x[1]).join(' and '); };
       sentence.textContent = `After attention, “${WORDS[s]}” carries: ${best(h1)} from head 1, and ${best(h2)} from head 2. The two rows are joined and passed on.`;
       arcs.redraw();
       const it = out.noun.weights[6], original = handSet(), untouched = hand.Q.noun[6].every((x, i) => x === original.Q.noun[6][i]) && hand.K.every((r, i) => r.every((x, c) => x === original.K[i][c]));
-      if (it.indexOf(Math.max(...it)) === 4 && it[4] > 0.4) achieve('mouse');
+      if (it.indexOf(Math.max(...it)) === 4 && it[4] > 0.5) achieve('mouse');
       if (untouched && Math.max(...it) > 0.95) achieve('sharp');
     }
 
@@ -227,13 +228,14 @@ out = W_o(out.transpose(1, 2).flatten(2))`,
     const holder = el('div', { style: 'margin-top:10px' }); cards.append(holder);
     ui.buttons([{ label: 'New cards', onClick() { game = makeGame(deal); refresh(); } }, { label: 'Ask the next card', onClick() { game.ask = (game.ask + 1) % CARDS; refresh(); } }], holder);
     const matchMap = ui.heatmap(matchP, { label: 'Learned match between asked letters and card letters', rows: N, cols: N, rowLabels: [...LETTERS].map((l) => `${l}?`), colLabels: [...LETTERS], values: true, height: (w) => Math.min(w, 330) });
-    const stats = ui.stats(perf, ['loss', 'accuracy', 'guessing']); stats.set({ guessing: '13%' });
+    const stats = ui.stats(perf, ['loss', 'accuracy', 'blind guess']); stats.set({ 'blind guess': '13%' });
     const chart = ui.chart(perf, { label: 'Loss and accuracy over training', series: [{ name: 'loss', color: 'ink' }, { name: 'accuracy', color: 'good' }], min: 0, height: 200 });
     function refresh() {
       probs = noGrad(() => [...softmax(model.f([game])).data]); cardCv.redraw(); matchMap.set(model.match(Math.min(headNo.value, model.heads) - 1).map((x) => round(x, 1)));
       stats.set(steps ? { loss, accuracy: `${Math.round(acc * 100)}%` } : { loss: '–', accuracy: '–' });
     }
-    function reset() { model = new Recall({ dk: dk.value, heads: +heads.value, lr: lr.value, seed }); acc = 1 / N; steps = 0; chart.clear(); refresh(); }
+    function reset() { const H = +heads.value, pick = headNo.el.querySelector('input'); headNo.el.hidden = H === 1; pick.max = H; if (headNo.value > H) headNo.set(H, true);
+      model = new Recall({ dk: dk.value, heads: +heads.value, lr: lr.value, seed }); acc = 1 / N; steps = 0; chart.clear(); refresh(); }
     reset();
     const run = ui.trainer({ parent: g, stepsPerFrame: 1, autoplay: false, restart() { seed++; reset(); }, step() {
       const r = model.step(); steps++; loss = r.loss; acc += 0.05 * (r.accuracy - acc); chart.push({ loss, accuracy: acc }); return loss;

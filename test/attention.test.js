@@ -17,7 +17,7 @@ test('head 1 resolves "it" to "cat"; head 2 links the cat to the chase', () => {
   assert.equal(WORDS[top(attend(h.Q.action, h.K, h.V).weights[1])], 'chased');
 });
 test('experiments by hand are achievable', () => {
-  const e = handSet(); e.Q.noun[it7][1] = -2; const w = attend(e.Q.noun, e.K, e.V).weights[it7]; assert.equal(WORDS[top(w)], 'mouse'); assert.ok(w[4] > 0.4, `mouse ${w[4]}`);
+  const e = handSet(); e.Q.noun[it7][0] = 3; e.Q.noun[it7][1] = -3; const w = attend(e.Q.noun, e.K, e.V).weights[it7]; assert.equal(WORDS[top(w)], 'mouse'); assert.ok(w[4] > 0.5, `mouse ${w[4]}`);
   assert.ok(Math.max(...attend(h.Q.noun, h.K, h.V, { temperature: 0.2 }).weights[it7]) > 0.95);
 });
 const train = (o, steps) => { const m = new Recall({ lr: 0.002, ...o }); let a = 0; for (let i = 0; i < steps; i++) a += 0.05 * (m.step().accuracy - a); return [m, a]; };
