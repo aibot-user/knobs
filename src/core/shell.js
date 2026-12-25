@@ -4,10 +4,11 @@ import { createUI, el, forgetColors } from './ui.js';
 const KEY = 'knobs.done';
 const readDone = () => { try { return JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch { return {}; } };
 export const doneCount = (id) => (readDone()[id] ?? []).length;
-let live = null;
+let live = null, writeTimer = 0;
 export const redrawLive = () => { forgetColors(); live?.ui.redrawAll(); };
 
 export function unmount() {
+  clearTimeout(writeTimer);
   if (!live) return;
   try { live.cleanup?.(); } finally { live.ui.dispose(); live = null; }
 }
@@ -18,7 +19,8 @@ export function renderLab(main, entry, lab, params, writeParams, { prev, next })
   const stage = el('div', { class: 'stage' }), controls = el('div', { class: 'controls-body' });
   const message = el('p', { class: 'message', role: 'status' });
   const say = (t) => { message.textContent = t; message.hidden = !t; }; say('');
-  const state = { get: (k) => params.get(k), set: (k, v) => { params.set(k, v); writeParams(params); } };
+  const flush = () => { clearTimeout(writeTimer); writeParams(params); }; // browsers limit how often the address may change
+  const state = { get: (k) => params.get(k), set: (k, v) => { params.set(k, v); clearTimeout(writeTimer); writeTimer = setTimeout(flush, 250); } };
 
   const items = lab.experiments.map((x) => ({ ...x, li: el('li', {}, el('span', { class: 'tick', 'aria-hidden': 'true' }), el('span', { html: x.text }), el('span', { class: 'sr' })) }));
   const paintDone = () => { const d = readDone()[entry.id] ?? []; for (const x of items) { const ok = d.includes(x.id); x.li.classList.toggle('done', ok); x.li.lastChild.textContent = ok ? ' (done)' : ''; } };
@@ -36,7 +38,7 @@ export function renderLab(main, entry, lab, params, writeParams, { prev, next })
   const pick = (i) => tabs.forEach((b, j) => { b.setAttribute('aria-selected', i === j); b.tabIndex = i === j ? 0 : -1; bodies[j].hidden = i !== j; });
   pick(0);
 
-  const copy = el('button', { type: 'button', onclick: async () => { try { await navigator.clipboard.writeText(location.href); copy.textContent = 'Link copied'; } catch { copy.textContent = 'Copy the address bar'; } setTimeout(() => { copy.textContent = 'Copy link'; }, 1600); } }, 'Copy link');
+  const copy = el('button', { type: 'button', onclick: async () => { flush(); try { await navigator.clipboard.writeText(location.href); copy.textContent = 'Link copied'; } catch { copy.textContent = 'Copy the address bar'; } setTimeout(() => { copy.textContent = 'Copy link'; }, 1600); } }, 'Copy link');
   const reset = el('button', { type: 'button', onclick: () => { const p = new URLSearchParams(); writeParams(p); renderLab(main, entry, lab, p, writeParams, { prev, next }); } }, 'Reset');
   const link = (e, rel) => (e ? el('a', { href: `#/${e.id}`, class: rel }, el('small', {}, rel === 'prev' ? 'Previous' : 'Next'), e.title) : el('span'));
 

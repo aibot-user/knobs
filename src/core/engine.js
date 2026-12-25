@@ -82,7 +82,7 @@ export function op(data, shape, parents, back) {
   if (gradEnabled && parents.some((p) => p.requiresGrad)) {
     out.requiresGrad = true;
     out.parents = parents;
-    out.back = () => back(out);
+    out.back = () => { if (out.grad) back(out); }; // no gradient arrived: nothing to pass on
   }
   return out;
 }

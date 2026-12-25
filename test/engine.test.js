@@ -53,3 +53,7 @@ for (const [kind, lr] of [['sgd', 0.5], ['momentum', 0.1], ['rmsprop', 0.01], ['
   for (let i = 0; i < 1500; i++) { l = E.bceLogits(b.f(E.tanh(a.f(x))), [0, 1, 1, 0]); l.backward(); o.step(); }
   assert.ok(l.item() < 0.1, `loss ${l.item()}`);
 });
+test('an op that passes no gradient back does not crash its parents', () => {
+  const w = R(2, 2), stop = E.op(new Float32Array(2), [1, 2], [E.matmul(E.tensor([[1, 2]]), w)], () => {});
+  E.sum(stop).backward(); assert.equal(w.grad, null);
+});
