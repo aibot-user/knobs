@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { Agent, Grid, MAPS } from '../src/labs/rl.js';
+import { Agent, Grid, MAPS, shortest } from '../src/labs/rl.js';
 
 const opts = { eps: 0.1, alpha: 0.3, gamma: 0.95, slip: 0 };
 function learn(map, rule, episodes = 600, seed = 1) {
@@ -13,6 +13,13 @@ test('one Q-learning update matches the formula', () => {
   assert.equal(a.step({ ...opts, rule: 'q', eps: 0 }), 10); assert.ok(Math.abs(a.q[1] - 3) < 1e-6);
 });
 test('the maze is solved', () => assert.ok(learn(MAPS.maze, 'q').p.goal));
+test('a wall across the maze route forces a longer one, and the agent relearns', () => {
+  const { a, p } = learn(MAPS.maze, 'q', 100); assert.equal(p.path.length - 1, 13); assert.equal(shortest(a.grid), 13);
+  a.grid.cells[36] = '#'; a.q.fill(0, 144, 148); a.begin(); assert.equal(shortest(a.grid), 17);
+  for (let n = 0; n < 20000; n++) a.step({ rule: 'q', ...opts });
+  assert.equal(a.plan().path.length - 1, 17);
+});
+test('the hacked goal is 15 moves from the coin', () => assert.equal(shortest(new Grid(MAPS.hack.map((r) => r.replace('S', '.').replace('o', 'S')))), 15));
 for (const seed of [1, 2, 3]) test(`cliff: Q-learning hugs the edge, SARSA keeps away (seed ${seed})`, () => {
   const q = learn(MAPS.cliff, 'q', 600, seed), s = learn(MAPS.cliff, 'sarsa', 600, seed);
   assert.equal(q.p.path.length, 12); assert.ok(s.p.goal); assert.ok(s.rows.filter((r) => r === 2).length <= 4);

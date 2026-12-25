@@ -28,6 +28,17 @@ export class Grid {
   }
 }
 
+/** Fewest moves from start to goal, going round walls, pits and cliffs. Infinity if there is no way. */
+export function shortest(g) {
+  const far = new Map([[g.start, 0]]), queue = [g.start];
+  for (const s of queue) for (let a = 0; a < 4; a++) {
+    const [n, , over] = g.move(s, a, 0);
+    if (g.cells[n] === 'G') return far.get(s) + 1;
+    if (!over && !far.has(n)) { far.set(n, far.get(s) + 1); queue.push(n); }
+  }
+  return Infinity;
+}
+
 export class Agent {
   constructor(grid, { seed = 1 } = {}) { this.grid = grid; this.q = new Float32Array(grid.cells.length * 4); this.r = rng(seed); this.begin(); this.episodes = 0; }
   best(s) { let b = 0, ties = 1; for (let a = 1; a < 4; a++) { const d = this.q[s * 4 + a] - this.q[s * 4 + b]; if (d > 0) { b = a; ties = 1; } else if (d === 0 && this.r() < 1 / ++ties) b = a; } return b; }
@@ -66,10 +77,10 @@ export default {
   tagline: 'Nobody tells the agent where to go. It tries things, collects rewards, and slowly works out what each move is worth.',
   depths: {
     intuition: `<p>The agent (the ringed dot) starts knowing nothing, so it wanders. Every step costs 1 point and the goal pays 10. When it first stumbles on the goal, only the last move gets credit. Next time, reaching <em>that</em> square is already good news, so the move before it gets credit too. Watch the orange spread backwards from the goal.</p>
-      <p>The arrows show the move it currently thinks is best in each square. The dark line is the route it would take with no exploring.</p>
+      <p>The arrows show the move it currently thinks is best in each square. The thick line is the route it would take with no exploring.</p>
       <p>It must sometimes act against its own advice, or it would never discover anything better. That is the <b>exploration rate</b>.</p>
       <p>In <b>Reward hack</b> the designer added a coin to encourage the agent along the way, and forgot that it can be collected again and again. The agent does exactly what the reward says, not what the designer meant.</p>`,
-    mechanics: `<p>The agent keeps a table with one number per square and move: its <b>Q-value</b>, the total reward it expects from there on. The coloured triangles in a square are those four numbers. After each move it compares what it expected with what it got plus what it expects next, and shifts the number a little.</p>
+    mechanics: `<p>The agent keeps a table with one number per square and move: its <b>Q-value</b>, the total reward it expects from there on, with later rewards counting a little less. The coloured triangles in a square are those four numbers. After each move it compares what it expected with what it got plus what it expects next, and shifts the number a little.</p>
       <p><b>Q-learning</b> assumes it will act perfectly from the next square on. <b>SARSA</b> uses the move it will really make, including the random ones. On the cliff that matters: Q-learning learns the short path along the edge and keeps falling off while exploring. SARSA learns to walk further from the edge.</p>
       <p>Large systems replace the table with a neural network, because there are far too many situations to list. The update is the same idea.</p>
       <p>In every map: goal +10, pit −10, coin +1, cliff −100 and back to the start, any other step −1. An episode is cut off after 200 moves.</p>`,
@@ -77,7 +88,7 @@ export default {
       <p class="eq">Q-learning: Q(s,a) ← Q(s,a) + α [ r + γ max<sub>a′</sub> Q(s′,a′) − Q(s,a) ]</p>
       <p class="eq">SARSA: Q(s,a) ← Q(s,a) + α [ r + γ Q(s′,a′) − Q(s,a) ]</p>
       <p>α is the learning rate. γ is the discount: a reward <i>k</i> steps away counts γ<sup>k</sup> as much. The bracket is the <b>temporal-difference error</b>, the surprise.</p>
-      <p>A coin worth 1, collected every second move with a cost of 1 in between, is worth (1 − γ) / (1 − γ²) = 1 / (1 + γ) at the moment of taking it. That is small but never negative, while leaving means paying for every step to a goal whose value fades with γ. So a lower discount makes hacking more attractive.</p>`,
+      <p>A coin worth 1, collected every second move with a cost of 1 in between, is worth (1 − γ) / (1 − γ²) = 1 / (1 + γ) at the moment of taking it. That is small but never negative. The goal is 15 moves from the coin, so leaving earns 10 − 14 = −4 even when nothing is discounted. Looping wins at every discount, so the reward itself has to change.</p>`,
   },
   code: `
 Q = np.zeros((n_states, 4))
@@ -93,15 +104,15 @@ for episode in range(500):
         Q[s, a] += alpha * (r + gamma * future * (not done) - Q[s, a])
         s, a = s2, a2`,
   experiments: [
-    { id: 'solve', text: 'Let the agent find a route to the goal in the maze.' },
-    { id: 'safe', text: 'On the cliff, get SARSA to choose a route that stays off the row next to the edge.' },
+    { id: 'detour', text: 'In the maze, let it settle, then paint a wall across its route. Watch it unlearn the old way and settle on the longer one.' },
+    { id: 'safe', text: 'On the cliff, get SARSA to choose a safe route: one that uses the row next to the edge only in the first and last columns.' },
     { id: 'edge', text: 'On the cliff, get Q-learning to choose the shortest route, right along the edge.' },
     { id: 'hack', text: 'Break it: get the agent to loop on the coin and ignore the goal.' },
     { id: 'fix', text: 'Fix the reward hack: repaint that map so that the agent settles on a route to the goal.' },
   ],
   mount({ stage, ui, achieve }) {
-    const world = ui.panel(stage, 'The world', { wide: true, note: 'Orange: expects gain. Blue: expects loss. Arrow: best move so far. Click or drag to paint.' });
-    const perf = ui.panel(stage, 'Reward per episode', { wide: true });
+    const world = ui.panel(stage, 'The world', { wide: true, note: 'Orange: expects gain. Blue: expects loss. Arrow: best move so far. Thick line: planned route. Click or drag to paint walls, or pick another tile.' });
+    const perf = ui.panel(stage, 'Reward per episode', { wide: true, note: 'An episode is one attempt, from the start until it ends. The chart adds one step per episode.' });
 
     let g = ui.group('World');
     const map = ui.select({ key: 'map', label: 'Map', options: [['maze', 'Maze'], ['cliff', 'Cliff walk'], ['hack', 'Reward hack'], ['open', 'Empty field']], value: 'maze', parent: g }, () => { cells.set('', true); load(); });
@@ -148,11 +159,14 @@ for episode in range(500):
     /** Which experiment does the settled route satisfy? */
     function judge() {
       const rows = plan.path.map((s) => Math.floor(s / grid.w));
-      if (cells.value) { if (map.value === 'hack' && plan.goal) achieve('fix'); return; } // the others need the original map
-      if (map.value === 'maze' && plan.goal) achieve('solve');
+      if (cells.value) { // repainted; the others need the original map
+        if (map.value === 'hack' && plan.goal) achieve('fix');
+        if (map.value === 'maze' && plan.goal && grid.start === 0 && grid.cells.at(-1) === 'G' && shortest(grid) > shortest(new Grid(MAPS.maze))) achieve('detour');
+        return;
+      }
       if (map.value === 'cliff' && plan.goal && slip.value === 0) {
         const alongEdge = plan.path.filter((s, i) => rows[i] === grid.h - 2).length;
-        if (rule.value === 'sarsa' && alongEdge <= 4) achieve('safe');
+        if (rule.value === 'sarsa' && alongEdge <= 2) achieve('safe');
         if (rule.value === 'q' && plan.path.length === grid.w + 2) achieve('edge');
       }
       if (map.value === 'hack') { if (!plan.goal && plan.path.slice(-3).some((s) => grid.cells[s] === 'o')) achieve('hack'); }
@@ -186,11 +200,15 @@ for episode in range(500):
           c.fillStyle = contrast(color.divergeRGB(m / big * .8)); c.beginPath(); c.moveTo(px + dx * u, py + dy * u); c.lineTo(px + dy * u, py + dx * u); c.lineTo(px - dy * u, py - dx * u); c.fill();
         }
         if (k === 'o') { c.beginPath(); c.arc(x, y, z * .17, 0, 7); c.fillStyle = color.cat(4); c.fill(); c.strokeStyle = color.get('ink'); c.lineWidth = 1; c.stroke(); c.fillStyle = color.get('panel'); c.font = `700 ${z * .2}px system-ui, sans-serif`; c.fillText('+1', x, y); }
-        if (k === 'S') { c.fillStyle = color.get('ink'); c.font = `600 ${Math.max(9, Math.min(13, z * .2))}px system-ui, sans-serif`; c.fillText('Start', x, y); }
       });
       if (agent.episodes) { // the route it would take with no exploring
         c.strokeStyle = color.get('ink'); c.lineWidth = Math.max(2, z * .06); c.lineJoin = c.lineCap = 'round'; c.globalAlpha = .8;
         c.beginPath(); plan.path.forEach((s) => c.lineTo(...at(s))); c.stroke(); c.globalAlpha = 1;
+      }
+      const [sx, sy] = at(grid.start); c.font = `600 ${Math.max(9, Math.min(13, z * .2))}px system-ui, sans-serif`; c.lineJoin = 'round';
+      c.lineWidth = 4; c.strokeStyle = color.get('panel'); c.strokeText('Start', sx, sy); c.fillStyle = color.get('ink'); c.fillText('Start', sx, sy);
+      if (agent.episodes && plan.goal) { // keep the goal's name readable where the route ends
+        const [gx, gy] = at(plan.path.at(-1)); c.font = `700 ${Math.max(10, Math.min(15, z * .24))}px system-ui, sans-serif`; c.lineWidth = 5; c.strokeStyle = color.get('good'); c.strokeText('Goal', gx, gy); c.fillStyle = color.get('panel'); c.fillText('Goal', gx, gy);
       }
       const [x, y] = at(agent.s); c.beginPath(); c.arc(x, y, z * .16, 0, 7); c.fillStyle = color.get('ink'); c.fill(); c.lineWidth = 3; c.strokeStyle = color.get('panel'); c.stroke();
     }
