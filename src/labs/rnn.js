@@ -67,6 +67,7 @@ export function sample(net, data, n, temperature, r) {
 const glyph = (c) => (c === ' ' ? '␣' : c);
 const MARKS = [0, 30, 100, 300, 1000, 3000];
 const SHOWN = 24;
+const OWN = 'she sells sea shells on the sea shore. ', LR = 0.001, WINDOW = 20;
 
 export default {
   id: 'rnn',
@@ -77,12 +78,12 @@ export default {
       <p>It is only ever trained to guess the next letter. Spelling and spacing appear because they make that guess better. To write, it guesses a letter, reads its own guess, and carries on.</p>`,
     mechanics: `<p>Each training step takes eight random windows of the text. The network starts each window with an empty memory, predicts every next letter, and is corrected through the whole window. This is <b>backpropagation through time</b>.</p>
       <p>The gradient chart shows the weakness of the design. To correct an early step, blame has to pass back through every step in between, and each one multiplies it by the same loop weights and the slope of tanh. The bars usually shrink: a <b>vanishing gradient</b>. Early letters then teach the network very little. If the multiplications grow instead, the gradient <b>explodes</b>.</p>
-      <p><b>Clipping</b> limits the size of one update, so a sudden large gradient cannot wreck the weights. It does nothing for vanishing. The next lab, LSTM and GRU, deals with that.</p>
+      <p><b>Clipping</b> shrinks a sudden large gradient before it is used, so one bad window does less harm. It cannot rescue a learning rate that is far too high, and it does nothing for vanishing. The next lab, LSTM and GRU, deals with that.</p>
       <p>The three supplied texts are tiny, so a good score here means the network has nearly memorised the text. It has not learned English.</p>`,
     maths: `<p>With letter <i>x<sub>t</sub></i>, one update and one prediction are</p><p class="eq">h<sub>t</sub> = tanh(E[x<sub>t</sub>] + h<sub>t−1</sub> W + b)<br>p<sub>t</sub> = softmax(h<sub>t</sub> V + c)</p>
       <p>The loss is the average of −log p<sub>t</sub>[next letter]. Pure guessing over <i>K</i> different letters scores log K, which is the “guessing” figure above the chart.</p>
       <p>The gradient reaching step <i>k</i> from a loss at step <i>T</i> is a product of T − k factors:</p>
-      <p class="eq">∂L/∂h<sub>k</sub> = ∂L/∂h<sub>T</sub> · ∏<sub>t=k+1..T</sub> diag(1 − h<sub>t</sub>²) Wᵀ</p>
+      <p class="eq">∂L/∂h<sub>k</sub> = ∂L/∂h<sub>T</sub> · ∏<sub>t=T..k+1</sub> diag(1 − h<sub>t</sub>²) Wᵀ</p><p>Here h is a row of numbers, L is the last loss alone, and the product runs from the latest step back.</p>
       <p>If those factors shrink vectors on average, the product decays exponentially with distance. The bars show ‖∂L/∂h<sub>k</sub>‖ divided by ‖∂L/∂h<sub>T</sub>‖ on a log scale, taken from a real backward pass.</p>`,
   },
   code: `
@@ -103,15 +104,17 @@ class CharRNN(nn.Module):
             scores.append(self.out(h))
         return torch.stack(scores, 1)
 
+net = CharRNN(vocab)
+opt = torch.optim.Adam(net.parameters(), lr=0.001)
 for x, y in windows:                             # y is x shifted by one letter
     loss = nn.functional.cross_entropy(net(x).flatten(0, 1), y.flatten())
     opt.zero_grad(); loss.backward()
     nn.utils.clip_grad_norm_(net.parameters(), 1.0)
     opt.step()`,
   experiments: [
-    { id: 'learn', text: 'Get the smoothed loss on the rhyme below 0.5.' },
-    { id: 'small', text: 'Do nearly as well (below 0.8) on the rhyme with 12 hidden units or fewer.' },
-    { id: 'vanish', text: 'Make the gradient vanish: less than 0.1% of it reaches the first letter of the window.' },
+    { id: 'learn', text: 'Choose “Yours”, type at least 40 characters of your own, and get the smoothed loss below 0.5.' },
+    { id: 'small', text: 'Get the smoothed loss on the rhyme below 0.8 with 12 hidden units or fewer.' },
+    { id: 'vanish', text: 'Make the gradient vanish: lengthen the window until less than 0.1% of it reaches the first letter.' },
     { id: 'break', text: 'Break it: turn clipping off and raise the learning rate until the loss is worse than guessing.' },
   ],
   mount({ stage, ui, achieve, say }) {
@@ -122,13 +125,14 @@ for x, y in windows:                             # y is x shifted by one letter
     const perf = ui.panel(stage, 'Performance');
 
     let g = ui.group('Text');
-    const kind = ui.select({ key: 'text', label: 'Learn from', options: [['rhyme', 'Rhyme'], ['numbers', 'Numbers'], ['hamlet', 'Hamlet'], ['own', 'Yours']], value: 'rhyme', parent: g }, () => reset());
-    const own = ui.text({ key: 'own', label: 'Your text', rows: 3, maxLength: 400, value: 'she sells sea shells on the sea shore. ', hint: 'Used when “Yours” is selected.', parent: g }, () => { if (kind.value === 'own') reset(); });
+    const kind = ui.select({ key: 'text', label: 'Learn from', options: [['rhyme', 'Rhyme'], ['numbers', 'Numbers'], ['hamlet', 'Hamlet'], ['own', 'Yours']], value: 'rhyme', parent: g }, () => { showOwn(); reset(); });
+    const own = ui.text({ key: 'own', label: 'Your text', rows: 3, maxLength: 400, value: OWN, hint: 'It starts again as you type.', parent: g }, () => { if (kind.value === 'own') reset(); });
+    const showOwn = () => { own.el.style.display = kind.value === 'own' ? '' : 'none'; }; showOwn();
     g = ui.group('Network');
     const hidden = ui.slider({ key: 'hidden', label: 'Hidden units', min: 4, max: 64, step: 4, value: 32, parent: g }, () => reset());
-    const length = ui.slider({ key: 'window', label: 'Letters per window', min: 4, max: 40, step: 1, value: 20, parent: g }, () => measure());
+    const length = ui.slider({ key: 'window', label: 'Letters per window', min: 4, max: 40, step: 1, value: WINDOW, parent: g }, () => measure());
     g = ui.group('Training');
-    const lr = ui.slider({ key: 'lr', label: 'Learning rate', min: 0.0003, max: 1, log: true, value: 0.008, parent: g }, (v) => { opt.lr = v; });
+    const lr = ui.slider({ key: 'lr', label: 'Learning rate', min: 0.0003, max: 1, log: true, value: LR, parent: g }, (v) => { opt.lr = v; });
     const clip = ui.toggle({ key: 'clip', label: 'Clip large gradients', value: true, parent: g }, (v) => { opt.clip = v ? 1 : 0; });
     const trainAt = g;
     g = ui.group('Look closer');
@@ -140,7 +144,7 @@ for x, y in windows:                             # y is x shifted by one letter
     const list = ui.el('ol', { style: 'list-style:none;margin:0;padding:0;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace' }); write.append(list);
     const nextCv = ui.canvas(next, { label: 'Probability of each possible next letter at the selected column', height: 230, draw: drawNext });
     const reachCv = ui.canvas(reach, { label: 'Gradient size at each step of the window, relative to the last step', height: 210, draw: drawReach });
-    const stats = ui.stats(perf, ['loss', 'guessing', 'weights']);
+    const stats = ui.stats(perf, ['smoothed loss', 'guessing', 'weights']);
     const chart = ui.chart(perf, { label: 'Training loss', series: [{ name: 'loss', color: 'ink' }], min: 0 });
 
     function reset() {
@@ -150,7 +154,7 @@ for x, y in windows:                             # y is x shifted by one letter
       net = new CharRNN(data.vocab.length, hidden.value, seed); r = rng(seed + 50);
       opt = new Optimizer(net.params, { lr: lr.value, clip: clip.value ? 1 : 0 });
       steps = 0; smooth = null; log = []; chart.clear();
-      stats.set({ loss: '–', guessing: Math.log(data.vocab.length), weights: String(net.params.reduce((n, p) => n + p.size, 0)) });
+      stats.set({ 'smoothed loss': '–', guessing: Math.log(data.vocab.length), weights: String(net.params.reduce((n, p) => n + p.size, 0)) });
       inspect(); measure();
     }
     /** Read a fixed stretch of the text with the current weights. */
@@ -210,13 +214,13 @@ for x, y in windows:                             # y is x shifted by one letter
 
     reset();
     ui.trainer({ step, parent: trainAt, stepsPerFrame: 1, restart: () => { seed++; reset(); }, onFrame() {
-      stats.set({ loss: smooth }); if (tick++ % 12) return;
+      stats.set({ 'smoothed loss': smooth }); if (tick++ % 12) return;
       inspect(); measure();
-      const easy = kind.value === 'rhyme' && steps > 60;
-      if (easy && smooth < 0.5) achieve('learn');
-      if (easy && smooth < 0.8 && hidden.value <= 12) achieve('small');
-      if (norms[0] / norms.at(-1) < 1e-3) achieve('vanish');
-      if (!clip.value && steps > 20 && smooth > Math.log(data.vocab.length) * 1.1) achieve('break');
+      const mine = own.value.trim();
+      if (kind.value === 'own' && mine.length >= 40 && mine !== OWN.trim() && steps > 60 && smooth < 0.5) achieve('learn');
+      if (kind.value === 'rhyme' && steps > 60 && smooth < 0.8 && hidden.value <= 12) achieve('small');
+      if (length.value > WINDOW && norms[0] / norms.at(-1) < 1e-3) achieve('vanish');
+      if (!clip.value && lr.value > LR && steps > 20 && smooth > Math.log(data.vocab.length) * 1.1) achieve('break');
     } });
   },
 };

@@ -4,7 +4,7 @@ import { CharRNN, TEXTS, encode, gradientReach, sample, windowLoss } from '../sr
 import { Optimizer, rng } from '../src/core/engine.js';
 
 /** Train the way the lab does; returns the smoothed loss. */
-function train(text, { hidden = 32, length = 20, lr = 0.008, clip = 1, steps }) {
+function train(text, { hidden = 32, length = 20, lr = 0.001, clip = 1, steps }) {
   const data = encode(text), net = new CharRNN(data.vocab.length, hidden, 1), opt = new Optimizer(net.params, { lr, clip }), r = rng(51);
   let s = null;
   for (let i = 0; i < steps; i++) { const L = windowLoss(net, data.ids, length, 8, r), v = L.item(); L.backward(); opt.step(); s = s == null ? v : 0.95 * s + 0.05 * v; }
