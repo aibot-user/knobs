@@ -1,1 +1,1 @@
-{"name":"knobs","version":"1.0.0","private":true,"type":"module","license":"MIT","scripts":{"test":"node --test 'test/*.test.js'","test:browser":"node test/browser.mjs","start":"python3 -m http.server 8080"}}
+{"name":"knobs","version":"1.0.0","private":true,"type":"module","license":"MIT","scripts":{"test":"node --test 'test/*.test.js'","test:browser":"node test/browser.mjs","test:experiments":"node test/experiments.mjs","start":"python3 -m http.server 8080"}}

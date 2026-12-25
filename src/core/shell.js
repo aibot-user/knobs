@@ -22,7 +22,7 @@ export function renderLab(main, entry, lab, params, writeParams, { prev, next })
   const flush = () => { clearTimeout(writeTimer); writeParams(params); }; // browsers limit how often the address may change
   const state = { get: (k) => params.get(k), set: (k, v) => { params.set(k, v); clearTimeout(writeTimer); writeTimer = setTimeout(flush, 250); } };
 
-  const items = lab.experiments.map((x) => ({ ...x, li: el('li', {}, el('span', { class: 'tick', 'aria-hidden': 'true' }), el('span', { html: x.text }), el('span', { class: 'sr' })) }));
+  const items = lab.experiments.map((x) => ({ ...x, li: el('li', { 'data-id': x.id }, el('span', { class: 'tick', 'aria-hidden': 'true' }), el('span', { html: x.text }), el('span', { class: 'sr' })) }));
   const paintDone = () => { const d = readDone()[entry.id] ?? []; for (const x of items) { const ok = d.includes(x.id); x.li.classList.toggle('done', ok); x.li.lastChild.textContent = ok ? ' (done)' : ''; } };
   const achieve = (id) => {
     const all = readDone(), d = all[entry.id] ?? [];
