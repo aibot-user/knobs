@@ -79,9 +79,9 @@ export default {
       <p>Here LoRA sits on both hidden layers and the last layer stays frozen. This network is tiny, so the saving is modest. For a 4096 × 4096 matrix at rank 8, the pair is 65,536 numbers against 16.8 million: 0.4%.</p>`,
     maths: `<p>With inputs as rows, as in this site’s engine:</p><p class="eq">y = x W + (α / r) · x A B + b</p>
       <p class="eq">W: n × m (frozen)   A: n × r   B: r × m</p>
-      <p>The update ΔW = (α/r) A B has rank at most <i>r</i>. Trainable numbers per matrix fall from <i>nm</i> to</p><p class="eq">r (n + m)</p>
+      <p>The update ΔW = (α/r) A B, with rows and columns laid out like W, has rank at most <i>r</i>. Trainable numbers per matrix fall from <i>nm</i> to</p><p class="eq">r (n + m)</p>
       <p>The original paper (Hu et al., 2021, “LoRA: Low-Rank Adaptation of Large Language Models”) treats inputs as columns and so writes W + BA. It is the same idea with the letters swapped.</p>
-      <p>Dividing by <i>r</i> keeps the update’s size roughly steady when you change rank. α scales it, and so acts much like a learning rate for the add-on.</p>
+      <p>Dividing by <i>r</i> helps keep the update’s size roughly steady when you change rank. α scales it, and with Adam it acts much like a learning rate for the add-on.</p>
       <p>To deploy, either keep A and B separate, so adapters can be swapped, or add ΔW into W once, so running costs nothing extra.</p>`,
   },
   code: `
@@ -111,7 +111,7 @@ opt = torch.optim.Adam([p for p in net.parameters() if p.requires_grad], lr=0.01
   mount({ stage, ui, achieve }) {
     const pa = ui.panel(stage, 'Task A: the old job'), pb = ui.panel(stage, 'Task B: the new job');
     const perf = ui.panel(stage, 'Performance', { wide: true });
-    const mats = ui.panel(stage, 'Inside the second layer', { wide: true, note: 'Orange adds, blue subtracts. All three pictures use one colour scale.' });
+    const mats = ui.panel(stage, 'Inside the second layer', { wide: true, note: 'Orange adds, blue subtracts. The three squares share one colour scale. With LoRA, the thin strips on the update are A (left) and B (top), each on its own scale.' });
     const table = ui.panel(stage, 'Your runs', { wide: true, note: 'The latest result for each method on the current task B.' });
 
     let g = ui.group('New task');
@@ -168,7 +168,7 @@ opt = torch.optim.Adam([p for p in net.parameters() if p.requires_grad], lr=0.01
       const upd = Float32Array.from(old, (v, i) => now[i] - v + (ab ? ab[i] : 0)), sum = Float32Array.from(old, (v, i) => v + upd[i]);
       M = { old, upd, sum, max: Math.max(1e-6, ...old.map(Math.abs), ...upd.map(Math.abs)) * 0.7 };
       titles.old.textContent = net.lora ? 'Original W, frozen' : 'Original W';
-      titles.upd.textContent = !pre ? 'Change: none yet, still learning task A' : !net.lora ? (method.value === 'head' ? 'Change: none, this layer is frozen' : 'Change, any shape allowed') : net.on ? `Update A·B, rank ${net.lora[1].A.shape[1]}` : 'Update, unplugged';
+      titles.upd.textContent = !pre ? 'Change: none yet, still learning task A' : !net.lora ? (method.value === 'head' ? 'Change: none, this layer is frozen' : 'Change, any shape allowed') : net.on ? `Update (α/r) A·B, rank ${net.lora[1].A.shape[1]}` : 'Update, unplugged';
       titles.sum.textContent = 'Weights in use';
     }
     function paintRuns() {
