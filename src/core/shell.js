@@ -42,10 +42,13 @@ export function renderLab(main, entry, lab, params, writeParams, { prev, next })
   const reset = el('button', { type: 'button', onclick: () => { const p = new URLSearchParams(); writeParams(p); renderLab(main, entry, lab, p, writeParams, { prev, next }); } }, 'Reset');
   const link = (e, rel) => (e ? el('a', { href: `#/${e.id}`, class: rel }, el('small', {}, rel === 'prev' ? 'Previous' : 'Next'), e.title) : el('span'));
 
+  // On phones the controls float over the page, so let them be folded away.
+  const fold = el('button', { type: 'button', class: 'fold', 'aria-expanded': 'true', onclick: () => { const shut = panel.classList.toggle('folded'); fold.setAttribute('aria-expanded', !shut); fold.textContent = shut ? 'Show controls' : 'Hide controls'; } }, 'Hide controls');
+  const panel = el('aside', { class: 'controls', 'aria-label': 'Controls' }, fold, controls, el('div', { class: 'buttons foot' }, reset, copy));
+
   main.replaceChildren(el('article', { class: 'lab' },
     el('header', {}, el('h1', { tabindex: -1 }, entry.title), el('p', { class: 'tagline' }, lab.tagline)),
-    el('div', { class: 'bench' }, el('div', { class: 'stage-wrap' }, message, stage),
-      el('aside', { class: 'controls', 'aria-label': 'Controls' }, controls, el('div', { class: 'buttons foot' }, reset, copy))),
+    el('div', { class: 'bench' }, el('div', { class: 'stage-wrap' }, message, stage), panel),
     el('div', { class: 'below' },
       el('section', { class: 'depths' }, el('div', { role: 'tablist', 'aria-label': 'Depth of explanation' }, tabs), bodies),
       el('section', { class: 'experiments' }, el('h2', {}, 'Try to…'), el('ul', {}, items.map((x) => x.li)))),
