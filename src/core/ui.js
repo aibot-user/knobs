@@ -26,7 +26,8 @@ function palette() {
 }
 const mix = (a, b, t) => { const A = parse(a), B = parse(b); return A.map((x, i) => Math.round(x + (B[i] - x) * t)); };
 export const color = {
-  get: (name) => palette()[name],                       // 'ink' 'paper' 'panel' 'line' 'muted' 'pos' 'neg' 'good'
+  get: (name) => palette()[name] ?? (/^c[0-5]$/.test(name) ? palette().cat[name[1]] : undefined), // also 'c0'..'c5'
+                       // 'ink' 'paper' 'panel' 'line' 'muted' 'pos' 'neg' 'good'
   cat: (i) => palette().cat[i % 6],                      // class colours; 0 is blue, 1 is orange
   /** v in -1..1 → [r,g,b]: blue ← panel → orange */
   divergeRGB: (v) => mix(palette().panel, v >= 0 ? palette().pos : palette().neg, Math.min(1, Math.abs(v) || 0)),
@@ -179,7 +180,8 @@ export function createUI({ controls, state, say = () => {} }) {
         for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
           const v = (data[r * cols + c] ?? 0) / mx, rgb = o.mode === 'seq' ? color.seqRGB(v) : color.divergeRGB(v);
           g.fillStyle = `rgb(${rgb})`; g.fillRect(L + c * cw, T + r * ch, Math.ceil(cw) - (cw > 8 ? 1 : 0), Math.ceil(ch) - (ch > 8 ? 1 : 0));
-          if (o.values && cw > 30 && ch > 14) { g.fillStyle = contrast(rgb); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(fmt(data[r * cols + c], 2), L + (c + .5) * cw, T + (r + .5) * ch); }
+          const t = o.values && ch > 14 ? fmt(data[r * cols + c], 2) : '';
+          if (t && g.measureText(t).width < cw - 4) { g.fillStyle = contrast(rgb); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, L + (c + .5) * cw, T + (r + .5) * ch); }
         }
         g.fillStyle = color.get('muted'); g.textBaseline = 'middle'; g.textAlign = 'right';
         labels.r?.forEach((s, r) => ch > 9 && g.fillText(s, L - 6, T + (r + .5) * ch));
@@ -196,8 +198,14 @@ export function createUI({ controls, state, say = () => {} }) {
     const series = o.series.map((s, i) => ({ name: s.name ?? s, color: s.color, i, ys: [], xs: [] }));
     let n = 0, skip = 1;
     const col = (s) => (s.color ? color.get(s.color) ?? s.color : color.cat(s.i));
+    /** Legend entries placed left to right, wrapping on narrow screens. */
+    const legend = (w) => {
+      let x = 44, rows = 1;
+      const items = series.map((s) => { const t = `${s.name} ${fmt(s.ys.at(-1))}`, need = 30 + Math.max(t.length, s.name.length + 7) * 7.3; if (x > 44 && x + need > w) { x = 44; rows++; } const it = { s, t, x, y: 11 + (rows - 1) * 15 }; x += need; return it; });
+      return { items, rows };
+    };
     const cv = canvas(parent, { label: o.label, height: o.height ?? 170, draw(g, w, h) {
-      const all = series.flatMap((s) => s.ys).filter(Number.isFinite), T = 22, B = h - 18, L = 44, R = w - 8;
+      const all = series.flatMap((s) => s.ys).filter(Number.isFinite), T = 8 + 15 * legend(w).rows, B = h - 18, L = 44, R = w - 8;
       let lo = o.min ?? (all.length ? Math.min(...all) : 0), hi = o.max ?? (all.length ? Math.max(...all) : 1);
       if (o.log) { lo = Math.max(lo, 1e-6); hi = Math.max(hi, lo * 1.01); } else if (o.min == null && lo > 0) lo = 0;
       if (hi - lo < 1e-9) hi = lo + 1;
@@ -205,9 +213,9 @@ export function createUI({ controls, state, say = () => {} }) {
       g.strokeStyle = color.get('line'); g.fillStyle = color.get('muted'); g.textBaseline = 'middle'; g.textAlign = 'right'; g.lineWidth = 1;
       for (const t of [0, .5, 1]) { const v = o.log ? lo * (hi / lo) ** t : lo + (hi - lo) * t, y = Y(v); g.beginPath(); g.moveTo(L, y); g.lineTo(R, y); g.stroke(); g.fillText(fmt(v, 2), L - 6, y); }
       g.fillText(`${n} steps`, R, h - 6);
-      let x = L; g.textAlign = 'left'; g.lineWidth = 2; g.lineJoin = 'round';
-      for (const s of series) {
-        const t = `${s.name} ${fmt(s.ys.at(-1))}`; g.fillStyle = col(s); g.fillRect(x, 6, 9, 9); g.fillStyle = color.get('ink'); g.fillText(t, x + 14, 11); x += 30 + t.length * 7.3;
+      g.textAlign = 'left'; g.lineWidth = 2; g.lineJoin = 'round';
+      for (const { s, t, x, y } of legend(w).items) {
+        g.fillStyle = col(s); g.fillRect(x, y - 5, 9, 9); g.fillStyle = color.get('ink'); g.fillText(t, x + 14, y);
         g.strokeStyle = col(s); g.beginPath(); s.ys.forEach((v, i) => g.lineTo(L + (n > 1 ? s.xs[i] / n : 0) * (R - L), Y(v))); g.stroke();
       }
     } });

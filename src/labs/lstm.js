@@ -128,7 +128,7 @@ loss = nn.functional.cross_entropy(net(x), first_symbol)`,
 
     let nets, r, seed = 2, steps = 0, tick = 0, view = null, runs = 0, wins = { rnn: 0, gru: 0, lstm: 0 };
     const stats = ui.stats(race, ['RNN', 'GRU', 'LSTM']);
-    const chart = ui.chart(race, { label: 'Accuracy of each network over training', series: [{ name: 'RNN', color: ui.color.cat(3) }, { name: 'GRU', color: ui.color.cat(4) }, { name: 'LSTM', color: ui.color.cat(2) }], min: 0, max: 1, height: 190 });
+    const chart = ui.chart(race, { label: 'Accuracy of each network over training', series: [{ name: 'RNN', color: 'c3' }, { name: 'GRU', color: 'c4' }, { name: 'LSTM', color: 'c2' }], min: 0, max: 1, height: 190 });
     const tally = ui.el('p', { class: 'note', style: 'margin:8px 0 0' }); race.append(tally);
     const gameCv = ui.canvas(game, { label: 'The input sequence and each network’s answer', height: 138, draw: drawGame });
     const gateMap = ui.heatmap(inside, { label: 'Gate values by unit and step', mode: 'seq', max: 1, height: 190 });

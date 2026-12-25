@@ -46,7 +46,7 @@ async function check(id) {
   const view = (width, height, dark) => Promise.all([S('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false }), S('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: dark ? 'dark' : 'light' }] })]);
   const shot = async (name) => { if (shots) { const { data } = await S('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true }); writeFileSync(join(shots, `${id || 'home'}-${name}.png`), Buffer.from(data, 'base64')); } };
   const overflow = (w) => run('return document.documentElement.scrollWidth - innerWidth').then((o) => o > 0 && problems.push(`page is ${o}px too wide at ${w}px`));
-  const blank = () => run(`return [...document.querySelectorAll('main canvas')].filter(c => { if (!c.width) return true; const d = c.getContext('2d').getImageData(0,0,c.width,c.height).data; return !d.some(v => v) }).map(c => c.getAttribute('aria-label'))`);
+  const blank = () => run(`return [...document.querySelectorAll('main canvas')].filter(c => c.offsetParent).filter(c => { if (!c.width) return true; const d = c.getContext('2d').getImageData(0,0,c.width,c.height).data; return !d.some(v => v) }).map(c => c.getAttribute('aria-label'))`);
   try {
     await S('Page.enable'); await S('Runtime.enable'); await S('Log.enable'); await S('Emulation.setFocusEmulationEnabled', { enabled: true }); await view(1360, 950, false);
     await S('Page.navigate', { url: `${base}#/${id}` }); await sleep(2500);
@@ -68,6 +68,7 @@ async function check(id) {
         for (const b of q('button')) { await time(b.textContent, () => b.click()); }
         await nap(300); return slow;`);
       problems.push(...slow.map((x) => `slow control: ${x}`));
+      for (const b of await blank()) problems.push(`blank canvas after using the controls: ${b}`);
       if (await run(`return /This lab stopped working/.test(document.querySelector('main').textContent)`)) problems.push('error card shown');
       const nan = await run(`return [...document.querySelectorAll('main dd, main output')].filter(n => /NaN|undefined|object/.test(n.textContent)).map(n => n.textContent)`); if (nan.length) problems.push(`bad figures: ${nan}`);
       await S('Page.navigate', { url: `${base}#/` }); await S('Page.reload'); await sleep(300); await S('Page.navigate', { url: `${base}#/${id}` });
@@ -80,7 +81,7 @@ async function check(id) {
 }
 
 let bad = 0; const queue = (all ? ['', ...ids] : ids).filter((_, i) => i % parts === part - 1);
-await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const id = queue.shift(), p = await check(id); if (p.length) bad++; console.log(`${p.length ? 'FAIL' : 'ok  '} ${id || 'home'}${p.map((x) => `\n       ${x}`).join('')}`); } }));
+await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) { const id = queue.shift(), p = await check(id); if (p.length) bad++; console.log(`${p.length ? 'FAIL' : 'ok  '} ${id || 'home'}${p.map((x) => `\n       ${x}`).join('')}`); } }));
 if (all && missing.length) { if (complete) bad++; console.log(`${complete ? 'FAIL' : 'note'} labs not built yet: ${missing}`); }
 ws.close(); server.close(); chrome.kill(); await new Promise((r) => chrome.once('exit', r)); try { rmSync(profile, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ }
 process.exit(bad ? 1 : 0);
