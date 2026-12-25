@@ -1,14 +1,16 @@
 // Proves that experiments can be completed by a learner, in a real browser.
-// Usage: node test/experiments.mjs [labId ...]
+// Usage: node test/experiments.mjs [--idle] [labId ...]
+// --idle does the opposite: it opens each lab, touches nothing for 25 s, and fails if anything is ticked off.
 // Recipes live in test/experiments/<labId>.js:
 //   export default { experimentId: { url: 'key=value&…', js: 'optional page script, may use await, nap(ms), set(label, value), click(label)', seconds: 30 } }
 import { existsSync } from 'node:fs';
 import { labs } from '../src/labs/index.js';
 import { launch } from './chrome.mjs';
 
-const ids = process.argv.slice(2).length ? process.argv.slice(2) : labs.map((l) => l.id);
+const args = process.argv.slice(2), idle = args[0] === '--idle' && !!args.shift(), ids = args.length ? args : labs.map((l) => l.id);
 const jobs = []; let bad = 0;
 for (const id of ids) {
+  if (idle) { jobs.push({ lab: id, id: 'idle', seconds: 25 }); continue; }
   const lab = (await import(`../src/labs/${id}.js`)).default, f = new URL(`./experiments/${id}.js`, import.meta.url);
   const recipes = existsSync(f) ? (await import(f)).default : {};
   for (const x of lab.experiments) recipes[x.id] ? jobs.push({ lab: id, id: x.id, seconds: 30, ...recipes[x.id] }) : (bad++, console.log(`FAIL ${id}/${x.id}: no recipe`));
@@ -38,6 +40,7 @@ async function attempt(job) {
     await S('Page.navigate', { url: `${base}#/${job.lab}${job.url ? `?${job.url}` : ''}` });
     for (let i = 0; i < 100 && !await run(`!!document.querySelector('.experiments li')`); i++) await sleep(100);
     if (job.js) run(`(async () => { ${helpers} ${job.js} })()`).catch((e) => { note = e.message; });
+    if (idle) { await sleep(job.seconds * 1000); const done = await run(`[...document.querySelectorAll('.experiments li.done')].map((n) => n.dataset.id).join()`); ok = !done; note = done && `ticked off by itself: ${done}`; }
     while (!ok && !note && Date.now() - t0 < job.seconds * 1000) { ok = await run(`!!document.querySelector('.experiments li.done[data-id="${job.id}"]')`); if (!ok) await sleep(250); }
   } catch (e) { note = e.message; }
   await send('Target.closeTarget', { targetId }).catch(() => {});
