@@ -49,15 +49,15 @@ export default {
       <p>The second number in each box is that statement: its <b>gradient</b>. Orange means raising this number raises the loss. Blue means raising it lowers the loss.</p>
       <p>The bottom chart shows the catch. Pass a message through many layers and it is multiplied many times, so it can fade to nothing or grow out of control.</p>`,
     mechanics: `<p>Each step backwards is <b>incoming gradient × local slope</b>:</p>
-      <table><tr><th>Box</th><th>Local slope</th></tr><tr><td>multiply w × x</td><td>for w it is x; for x it is w</td></tr><tr><td>add</td><td>1: passes the gradient on unchanged</td></tr><tr><td>tanh</td><td>1 − tanh²: near 0 when the output is near ±1</td></tr><tr><td>square</td><td>2 × error</td></tr></table>
+      <table><tr><th>Box</th><th>Local slope</th></tr><tr><td>multiply w × x</td><td>for w it is x; for x it is w</td></tr><tr><td>add the bias</td><td>1: passes the gradient on unchanged</td></tr><tr><td>tanh</td><td>1 − tanh²: near 0 when the output is near ±1</td></tr><tr><td>subtract the target</td><td>1 for the output, −1 for the target</td></tr><tr><td>square</td><td>2 × error</td></tr></table>
       <p>The <b>nudge check</b> tests the claim. The gradient predicts how the loss changes if we move one input slightly. The prediction is the straight line; the truth is the curve. They agree for small nudges and part for large ones, which is why learning takes small steps. The same comparison, automated, tests the engine behind this site.</p>
-      <p>The <b>deep stack</b> is a real network of 32-neuron layers with random weights. A <b>skip connection</b> adds each layer’s input to its output, giving the gradient a path with a slope of 1. Notice that skips do not cure exploding on their own: small weights still matter.</p>`,
+      <p>The <b>deep stack</b> is a real network of 32-neuron layers with random, untrained weights. At <b>weight scale</b> 1 a typical weight is 1/√32, which keeps signals about the same size when there is no activation. A <b>skip connection</b> adds each layer’s input to its output, giving the gradient a path with a slope of 1. Skips do not cure exploding: try relu with skips at scale 1. Then try smaller weights.</p>`,
     maths: `<p>For L = (a − y)², a = tanh(z), z = wx + b, the chain rule gives</p>
       <p class="eq">∂L/∂w = ∂L/∂a · ∂a/∂z · ∂z/∂w = 2(a − y) · (1 − a²) · x</p>
       <p>The nudge check is the first-order Taylor expansion:</p><p class="eq">L(w + δ) − L(w) = δ · ∂L/∂w + O(δ²)</p>
-      <p>Through N layers h<sub>l</sub> = φ(h<sub>l−1</sub>W<sub>l</sub>), the gradient is multiplied by N Jacobians:</p>
-      <p class="eq">∂L/∂h<sub>0</sub> = ∂L/∂h<sub>N</sub> · Π<sub>l</sub> diag(φ′) W<sub>l</sub><sup>T</sup></p>
-      <p>If each factor scales length by about s, the total is about s<sup>N</sup>: 0.5<sup>30</sup> ≈ 10<sup>−9</sup> and 1.5<sup>30</sup> ≈ 190,000. For sigmoid, φ′ is never above 0.25.</p>`,
+      <p>Through N layers h<sub>l</sub> = φ(h<sub>l−1</sub>W<sub>l</sub>), the gradient is multiplied by N matrices, last layer first:</p>
+      <p class="eq">∂L/∂h<sub>0</sub> = ∂L/∂h<sub>N</sub> · Π<sub>l=N…1</sub> diag(φ′<sub>l</sub>) W<sub>l</sub><sup>T</sup></p>
+      <p>If each factor scales length by about s, the total is about s<sup>N</sup>: 0.5<sup>30</sup> ≈ 10<sup>−9</sup> and 1.5<sup>30</sup> ≈ 190,000. For sigmoid, φ′ is never above 0.25, so at weight scale 1 each layer shrinks the gradient at least fourfold or so.</p>`,
   },
   code: `
 import torch
@@ -70,7 +70,7 @@ a = torch.tanh(w * x + b)      # forward
 loss = (a - y) ** 2
 loss.backward()                # backward
 
-print(w.grad)                  # 2 * (a - y) * (1 - a**2) * x`,
+print(w.grad)                  # 2 * (a - y) * (1 - a**2) * x = 1.78`,
   experiments: [
     { id: 'zero', text: 'Bring the loss to zero (below 0.001). What do the gradients do?' },
     { id: 'stuck', text: 'Get stuck: loss above 1 while the gradient on w is under 0.01.' },
@@ -80,7 +80,7 @@ print(w.grad)                  # 2 * (a - y) * (1 - a**2) * x`,
   ],
   mount({ stage, ui, achieve }) {
     const graph = ui.panel(stage, 'One neuron, box by box', { wide: true, note: 'Upper number: value, computed forwards. Lower number: gradient, computed backwards.' });
-    const check = ui.panel(stage, 'Nudge check', { note: 'Line: what the gradient predicts. Curve: what the loss does.' });
+    const check = ui.panel(stage, 'Nudge check', { note: 'Dashed line: what the gradient predicts. Curve: what the loss does. Green dot: where you are now.' });
     const steps = ui.panel(stage, 'What just happened');
     const deep = ui.panel(stage, 'Gradient reaching each layer of a deep stack', { wide: true, note: 'Relative to the last layer. Log scale: each gridline is 1,000 times.' });
 
@@ -127,7 +127,7 @@ print(w.grad)                  # 2 * (a - y) * (1 - a**2) * x`,
     }
     function stack() {
       sizes = gradientSizes(depth.value, act.value, scale.value, skip.value); const q = sizes[0], ok = q >= 0.1 && q <= 10;
-      dstats.set({ 'first layer ÷ last layer': Number.isFinite(q) ? n2(q) : '–', verdict: !Number.isFinite(q) ? 'signal died' : ok ? 'healthy' : q < 0.1 ? 'vanishing' : 'exploding' });
+      dstats.set({ 'first layer ÷ last layer': Number.isFinite(q) ? n2(q) : '–', verdict: Number.isNaN(q) ? 'signal died' : ok ? 'healthy' : q < 0.1 ? 'vanishing' : 'exploding' });
       if (q > 1000) achieve('explode'); if (ok && depth.value >= 40) achieve('deep');
       deepCv.redraw();
     }
