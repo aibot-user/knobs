@@ -41,16 +41,16 @@ export default {
   id: 'neuron',
   tagline: 'Multiply, add, squash. That is all a neuron does, and it draws one straight line.',
   depths: {
-    intuition: `<p>A neuron is a small vote counter. Each input gets a <b>weight</b>: how much it matters, and in which direction. The <b>bias</b> is a head start, for or against. Add it all up, and a positive total means “orange”.</p>
+    intuition: `<p>A neuron is a small vote counter. Each input gets a <b>weight</b>: how much it matters, and in which direction. The <b>bias</b> is a head start, for or against. Add it all up, and a positive total means “orange”. A white cross marks a point on the wrong side.</p>
       <p>Seen as a picture, that vote is a straight line across the square. The arrow is the pair of weights. It always points towards the orange side, at a right angle to the line. Turning the arrow turns the line; the bias slides the line without turning it.</p>
       <p>Choose a point to see its own sum worked out. Drag points around, and the arithmetic follows.</p>
-      <p>One straight line is also the limit. In XOR, opposite corners belong together, and no single line can do that. This is why we need networks.</p>`,
+      <p>One straight line is also the limit. In XOR, opposite corners belong together, and no single line can do that. The best it can do is three corners out of four. This is why we need networks.</p>`,
     mechanics: `<p>The neuron computes <b>z = w₁x + w₂y + b</b> and passes z through an <b>activation</b>:</p>
       <ul><li><b>step</b> answers yes or no. It cannot be trained by gradients, because a flat curve has no slope to follow.</li>
       <li><b>sigmoid</b> is a softened step from 0 to 1.</li><li><b>tanh</b> is the same shape from −1 to 1.</li><li><b>relu</b> passes positive sums through and blocks the rest.</li></ul>
-      <p>Pressing Train measures the squared gap between the output and the wanted answer over all 16 points, then moves both weights and the bias a little downhill. Bigger weights do not move the line; they make the change from blue to orange sharper, so the neuron sounds more certain.</p>
+      <p>Pressing Train measures the squared gap between the output and the wanted answer over all 16 points, then moves both weights and the bias a little downhill. Doubling both weights and the bias together leaves the line where it is. It only makes the change from blue to orange sharper, so the neuron sounds more certain. (With relu the line does shift a little, because its cut-off is not 0.)</p>
       <p>For relu we call an output above 0.5 “orange”, so its line sits where z = 0.5 rather than 0.</p>`,
-    maths: `<p class="eq">output = φ(w·x + b)</p><p>The boundary is every x where w·x + b = 0 (0.5 for relu here). It is perpendicular to w, at distance |b| / ‖w‖ from the centre.</p>
+    maths: `<p class="eq">output = φ(w·x + b)</p><p>Here x stands for the whole input, (x, y). The boundary is every x where w·x + b = 0 (0.5 for relu here). It is perpendicular to w, at distance |b| / ‖w‖ from the centre (|0.5 − b| / ‖w‖ for relu).</p>
       <p>With wanted answers t over n points:</p><p class="eq">L = (1/n) Σ (φ(z) − t)²</p><p class="eq">∂L/∂w = (2/n) Σ (φ(z) − t) · φ′(z) · x</p>
       <p>For the step, φ′(z) = 0 wherever it is defined, so the whole sum is zero.</p>
       <p><b>Why XOR fails.</b> Put its corners at (±1, ±1). Orange needs z &gt; 0 at (1, −1) and (−1, 1); adding those two gives 2b &gt; 0. Blue needs z &lt; 0 at (1, 1) and (−1, −1); adding those gives 2b &lt; 0. Both cannot be true.</p>`,
@@ -58,40 +58,43 @@ export default {
   code: `
 import torch
 
-w = torch.zeros(2, requires_grad=True)
-b = torch.zeros(1, requires_grad=True)
+w = torch.tensor([1.0, 2.0], requires_grad=True)
+b = torch.tensor([0.5], requires_grad=True)
 opt = torch.optim.SGD([w, b], lr=0.5)
 
 for step in range(300):
     out = torch.sigmoid(x @ w + b)      # x: [16, 2]
-    loss = ((out - target) ** 2).mean()
+    loss = ((out - target) ** 2).mean()  # target: [16], 0 or 1
     opt.zero_grad()
     loss.backward()
     opt.step()`,
   experiments: [
     { id: 'hand', text: 'Get all 16 points right on “Two sides” by hand, without pressing Train.' },
     { id: 'wrong', text: 'Get every single point wrong. How far is that from being right?' },
-    { id: 'xor', text: 'Give XOR 300 training steps. How many of its corners can one line get right?' },
+    { id: 'xor', text: 'Give XOR 300 training steps. Then take over by hand: can one line get 12 of the 16 points right?' },
     { id: 'flat', text: 'Break it: train with the step activation for 60 steps and see what moves.' },
   ],
   mount({ stage, ui, achieve, say }) {
-    const plane = ui.panel(stage, 'The line it draws', { note: 'Drag any point. Circles should land on orange, squares on blue.' });
+    const plane = ui.panel(stage, 'The line it draws', { note: 'Move the weights and bias until circles sit on orange and squares on blue. You can drag the points too.' });
     const sum = ui.panel(stage, 'The sum for the ringed point', { note: 'Orange pushes towards yes, blue towards no.' });
     const perf = ui.panel(stage, 'Performance', { wide: true });
 
     let g = ui.group('The neuron');
-    const touched = () => { neuron.w.data[0] = w1.value; neuron.w.data[1] = w2.value; neuron.b.data[0] = b.value; steps = 0; trainer.pause(); paint(); if (kind.value === 'sides' && !moved && neuron.accuracy(pts, act.value) === 1) achieve('hand'); };
+    const touched = () => { neuron.w.data[0] = w1.value; neuron.w.data[1] = w2.value; neuron.b.data[0] = b.value; steps = 0; trainer.pause(); paint();
+      const a = neuron.accuracy(pts, act.value); if (a < 0.8) helped = false; // the learner has undone the training
+      if (kind.value === 'sides' && !moved && !helped && a === 1) achieve('hand');
+      if (kind.value === 'xor' && !moved && tried && a >= 0.75) achieve('xor'); };
     const w1 = ui.slider({ key: 'w1', label: 'Weight on x (w₁)', min: -8, max: 8, step: 0.1, value: 1, parent: g }, touched);
     const w2 = ui.slider({ key: 'w2', label: 'Weight on y (w₂)', min: -8, max: 8, step: 0.1, value: 2, parent: g }, touched);
     const b = ui.slider({ key: 'b', label: 'Bias (b)', min: -8, max: 8, step: 0.1, value: 0.5, parent: g }, touched);
     const act = ui.select({ key: 'act', label: 'Activation', options: ['step', 'sigmoid', 'tanh', 'relu'], value: 'sigmoid', parent: g }, () => { steps = 0; chart.clear(); say(''); paint(); });
     g = ui.group('Points');
-    const kind = ui.select({ key: 'data', label: 'Pattern', options: [['sides', 'Two sides'], ['and', 'AND'], ['or', 'OR'], ['xor', 'XOR']], value: 'sides', parent: g }, () => { pts = makePoints(kind.value); moved = false; steps = 0; chart.clear(); say(''); paint(); });
+    const kind = ui.select({ key: 'data', label: 'Pattern', options: [['sides', 'Two sides'], ['and', 'AND'], ['or', 'OR'], ['xor', 'XOR']], value: 'sides', parent: g }, () => { pts = makePoints(kind.value); moved = tried = false; steps = 0; chart.clear(); say(''); paint(); });
     const pick = ui.slider({ key: 'point', label: 'Ringed point', min: 1, max: 16, step: 1, value: 4, hint: 'With the picture focused, arrow keys move this point.', parent: g }, () => paint());
     g = ui.group('Training');
     const lr = ui.slider({ key: 'lr', label: 'Learning rate', min: 0.01, max: 10, log: true, value: 0.5, parent: g });
 
-    let pts = makePoints(kind.value), moved = false, steps = 0, held = false;
+    let pts = makePoints(kind.value), moved = false, steps = 0, held = false, helped = false, tried = false; // helped: training set the line; tried: XOR has had its 300 steps
     const neuron = new Neuron(w1.value, w2.value, b.value);
     const cv = ui.canvas(plane, { label: 'Square split by the neuron’s line, with sixteen points and the weight arrow', height: (w) => Math.min(w, 420), draw: drawPlane, onPointer(e) {
       const x = e.x / cv.w * 2 - 1, y = 1 - e.y / cv.h * 2;
@@ -103,7 +106,7 @@ for step in range(300):
     cv.el.addEventListener('keydown', (e) => { const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (d) { e.preventDefault(); const p = pts[pick.value - 1]; move(p.x + d[0] * 0.05, p.y + d[1] * 0.05); } });
     const sumCv = ui.canvas(sum, { label: 'Bars adding w1 times x, w2 times y and the bias, then the activation curve', height: (w) => Math.min(Math.max(w, 330), 420), draw: drawSum });
     const stats = ui.stats(perf, ['right', 'loss', 'steps']);
-    const chart = ui.chart(perf, { label: 'Loss and share of points right during training', series: [{ name: 'loss', color: 'ink' }, { name: 'share right', color: 'good' }], min: 0, max: 1, height: 140 });
+    const chart = ui.chart(perf, { label: 'Loss and share of points right during training', series: [{ name: 'loss', color: 'ink' }, { name: 'share right', color: 'good' }], min: 0, height: 140 });
 
     function move(x, y) { const c = (v) => Math.max(-0.97, Math.min(0.97, v)); Object.assign(pts[pick.value - 1], { x: c(x), y: c(y) }); moved = true; paint(); }
     function paint() {
@@ -169,12 +172,12 @@ for step in range(300):
       if (save) s.set(+v.toFixed(3), true); s.value = v; s.el.querySelector('input').value = v; s.el.querySelector('output').textContent = fmt(v);
     });
     const trainer = ui.trainer({ parent: g, stepsPerFrame: 1, autoplay: false, maxSteps: 1200,
-      step() { const l = neuron.train(pts, act.value, lr.value); steps++; chart.push({ loss: l, 'share right': neuron.accuracy(pts, act.value) }); return l; },
-      restart() { const r = rng(Date.now()); neuron.w.data.set([r.normal() * 1.5, r.normal() * 1.5]); neuron.b.data[0] = r.normal() * 0.5; steps = 0; chart.clear(); },
+      step() { const l = neuron.train(pts, act.value, lr.value); steps++; helped = true; chart.push({ loss: l, 'share right': neuron.accuracy(pts, act.value) }); return l; },
+      restart() { const r = rng(Date.now()); neuron.w.data.set([r.normal() * 1.5, r.normal() * 1.5]); neuron.b.data[0] = r.normal() * 0.5; steps = 0; helped = false; chart.clear(); },
       onFrame() {
         mirror(!trainer.playing); paint();
         if (act.value === 'step' && steps >= 60) { achieve('flat'); say('Nothing moved. The step is flat on both sides, so its slope is zero and training has no direction to follow.'); }
-        if (kind.value === 'xor' && !moved && steps >= 300 && act.value !== 'step' && neuron.accuracy(pts, act.value) <= 0.76) achieve('xor');
+        if (kind.value === 'xor' && !moved && steps >= 300 && act.value !== 'step' && !tried) { tried = true; say(`After 300 steps the line gets ${Math.round(neuron.accuracy(pts, act.value) * 16)} of 16 right. Now move the weights and bias by hand and look for 12.`); }
       } });
     const pause = trainer.pause; trainer.pause = () => { const was = trainer.playing; pause(); if (was) mirror(true); };
     paint();
