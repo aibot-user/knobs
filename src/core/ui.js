@@ -143,7 +143,7 @@ export function createUI({ controls, state, say = () => {} }) {
     const c = el('canvas', { role: 'img', 'aria-label': label }), g = c.getContext('2d');
     const api = { el: c, w: 0, h: 0 };
     let queued = false;
-    const paint = () => { queued = false; if (!api.w) return; const d = devicePixelRatio || 1; g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, api.w, api.h); g.font = '12px ui-monospace, Menlo, Consolas, monospace'; draw(g, api.w, api.h); };
+    const paint = () => { queued = false; if (!api.w) return; const d = devicePixelRatio || 1; g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, api.w, api.h); g.save(); g.font = '12px ui-monospace, Menlo, Consolas, monospace'; try { draw(g, api.w, api.h); } finally { g.restore(); } };
     api.redraw = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
     const fit = () => {
       const w = Math.floor(c.parentElement?.clientWidth ? c.getBoundingClientRect().width : 0); if (!w) return;
