@@ -1,5 +1,6 @@
 // Opens labs in headless Chrome, moves every control, checks for errors, overflow and leaks. No dependencies.
 // Usage: node test/browser.mjs [labId ...] [--shots dir]     (no ids = every lab whose file exists)
+// --complete also fails if a lab in the catalogue has not been built.
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
@@ -9,6 +10,7 @@ import { extname, join, normalize } from 'node:path';
 import { labs } from '../src/labs/index.js';
 
 const root = new URL('..', import.meta.url).pathname, args = process.argv.slice(2);
+const c = args.indexOf('--complete'), complete = c >= 0 && !!args.splice(c, 1);
 const s = args.indexOf('--shots'), shots = s >= 0 ? args.splice(s, 2)[1] : null;
 if (shots) mkdirSync(shots, { recursive: true });
 const all = !args.length, ids = all ? labs.map((l) => l.id).filter((id) => existsSync(join(root, `src/labs/${id}.js`))) : args;
@@ -78,6 +80,6 @@ async function check(id) {
 
 let bad = 0; const queue = all ? ['', ...ids] : [...ids];
 await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const id = queue.shift(), p = await check(id); if (p.length) bad++; console.log(`${p.length ? 'FAIL' : 'ok  '} ${id || 'home'}${p.map((x) => `\n       ${x}`).join('')}`); } }));
-if (all && missing.length) { bad++; console.log(`FAIL missing labs: ${missing}`); }
+if (all && missing.length) { if (complete) bad++; console.log(`${complete ? 'FAIL' : 'note'} labs not built yet: ${missing}`); }
 ws.close(); server.close(); chrome.kill(); await new Promise((r) => chrome.once('exit', r)); try { rmSync(profile, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ }
 process.exit(bad ? 1 : 0);
