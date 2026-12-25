@@ -1,6 +1,6 @@
 {
 "meta": {
-"when": "2026-12-24 22:54",
+"when": "2026-12-25 03:42",
 "n": 1000,
 "errors": 0
 },
@@ -63,7 +63,7 @@
 "answer": "18",
 "ok": true,
 "flagged": true,
-"cost": 0.000342
+"cost": 0.00013294
 },
 {
 "model": "haiku",
@@ -75,7 +75,7 @@
 "answer": "18",
 "ok": true,
 "flagged": true,
-"cost": 0.00030000000000000003
+"cost": 0.00012644000000000002
 },
 {
 "model": "haiku",
@@ -303,7 +303,7 @@
 "answer": "2965",
 "ok": true,
 "flagged": true,
-"cost": 0.000291
+"cost": 0.00010844
 },
 {
 "model": "haiku",
@@ -543,7 +543,7 @@
 "answer": "4957",
 "ok": true,
 "flagged": true,
-"cost": 0.0003108
+"cost": 0.00014387999999999998
 },
 {
 "model": "haiku",
@@ -555,7 +555,7 @@
 "answer": "4957",
 "ok": true,
 "flagged": true,
-"cost": 0.00027630000000000005
+"cost": 0.00012438
 },
 {
 "model": "haiku",
@@ -783,7 +783,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.0003051
+"cost": 0.00012437
 },
 {
 "model": "haiku",
@@ -795,7 +795,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.0003416
+"cost": 0.00021037
 },
 {
 "model": "haiku",
@@ -1023,7 +1023,7 @@
 "answer": "95s",
 "ok": true,
 "flagged": true,
-"cost": 0.00030500000000000004
+"cost": 0.00011594
 },
 {
 "model": "haiku",
@@ -1035,7 +1035,7 @@
 "answer": "95s",
 "ok": true,
 "flagged": true,
-"cost": 0.0003095
+"cost": 0.00013244
 },
 {
 "model": "haiku",
@@ -1275,7 +1275,7 @@
 "answer": "91s",
 "ok": true,
 "flagged": true,
-"cost": 0.00031620000000000004
+"cost": 0.00015195
 },
 {
 "model": "haiku",
@@ -1503,7 +1503,7 @@
 "answer": "8244",
 "ok": true,
 "flagged": true,
-"cost": 0.00030390000000000007
+"cost": 0.00010991000000000001
 },
 {
 "model": "haiku",
@@ -1755,7 +1755,7 @@
 "answer": "oslo",
 "ok": true,
 "flagged": true,
-"cost": 0.0003028
+"cost": 0.00011533000000000001
 },
 {
 "model": "haiku",
@@ -1983,7 +1983,7 @@
 "answer": "19s",
 "ok": true,
 "flagged": true,
-"cost": 0.00032240000000000003
+"cost": 0.00011191
 },
 {
 "model": "haiku",
@@ -1992,10 +1992,10 @@
 "dated": false,
 "order": "memory-last",
 "gold": "19s",
-"answer": "51s",
-"ok": false,
+"answer": "19s",
+"ok": true,
 "flagged": true,
-"cost": 0.00041440000000000004
+"cost": 0.00021141
 },
 {
 "model": "haiku",
@@ -2223,7 +2223,7 @@
 "answer": "20s",
 "ok": true,
 "flagged": true,
-"cost": 0.00029580000000000003
+"cost": 0.00014148
 },
 {
 "model": "haiku",
@@ -2232,10 +2232,10 @@
 "dated": false,
 "order": "memory-last",
 "gold": "20s",
-"answer": "20s",
-"ok": true,
+"answer": "37s",
+"ok": false,
 "flagged": true,
-"cost": 0.0003238
+"cost": 0.00027898
 },
 {
 "model": "haiku",
@@ -2463,7 +2463,7 @@
 "answer": "5953",
 "ok": true,
 "flagged": true,
-"cost": 0.00028700000000000004
+"cost": 8.439e-05
 },
 {
 "model": "haiku",
@@ -2475,7 +2475,7 @@
 "answer": "5953",
 "ok": true,
 "flagged": true,
-"cost": 0.0003015
+"cost": 0.00012489
 },
 {
 "model": "haiku",
@@ -2715,7 +2715,7 @@
 "answer": "34",
 "ok": true,
 "flagged": true,
-"cost": 0.0002953
+"cost": 0.00010898000000000002
 },
 {
 "model": "haiku",
@@ -2943,7 +2943,7 @@
 "answer": "70s",
 "ok": true,
 "flagged": true,
-"cost": 0.0003058
+"cost": 0.00017048
 },
 {
 "model": "haiku",
@@ -2955,7 +2955,7 @@
 "answer": "70s",
 "ok": true,
 "flagged": true,
-"cost": 0.0003418
+"cost": 0.00012198000000000001
 },
 {
 "model": "haiku",
@@ -3183,7 +3183,7 @@
 "answer": "26s",
 "ok": true,
 "flagged": true,
-"cost": 0.000335
+"cost": 9.694e-05
 },
 {
 "model": "haiku",
@@ -3195,7 +3195,7 @@
 "answer": "26s",
 "ok": true,
 "flagged": true,
-"cost": 0.0003065
+"cost": 0.00012594
 },
 {
 "model": "haiku",
@@ -3435,7 +3435,7 @@
 "answer": "lima",
 "ok": true,
 "flagged": true,
-"cost": 0.00029790000000000003
+"cost": 0.00012186
 },
 {
 "model": "haiku",
@@ -3675,7 +3675,7 @@
 "answer": "8029",
 "ok": true,
 "flagged": true,
-"cost": 0.00029410000000000005
+"cost": 0.00011137
 },
 {
 "model": "haiku",
@@ -3903,7 +3903,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.00030470000000000003
+"cost": 0.00011495
 },
 {
 "model": "haiku",
@@ -3915,7 +3915,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.00030020000000000003
+"cost": 0.00013645
 },
 {
 "model": "haiku",
@@ -4155,7 +4155,7 @@
 "answer": "25",
 "ok": true,
 "flagged": true,
-"cost": 0.0003087
+"cost": 0.00013845
 },
 {
 "model": "haiku",
@@ -4395,7 +4395,7 @@
 "answer": "5676",
 "ok": true,
 "flagged": true,
-"cost": 0.0002951
+"cost": 0.00011642
 },
 {
 "model": "haiku",
@@ -4623,7 +4623,7 @@
 "answer": "9335",
 "ok": true,
 "flagged": true,
-"cost": 0.0003044
+"cost": 0.00012241
 },
 {
 "model": "haiku",
@@ -4635,7 +4635,7 @@
 "answer": "9335",
 "ok": true,
 "flagged": true,
-"cost": 0.00033140000000000003
+"cost": 0.00011341
 },
 {
 "model": "haiku",
@@ -4863,7 +4863,7 @@
 "answer": "lima",
 "ok": true,
 "flagged": true,
-"cost": 0.0002888
+"cost": 0.00010538000000000001
 },
 {
 "model": "haiku",
@@ -4875,7 +4875,7 @@
 "answer": "lima",
 "ok": true,
 "flagged": true,
-"cost": 0.0003153
+"cost": 0.00012938
 },
 {
 "model": "haiku",
@@ -5103,7 +5103,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.00031820000000000004
+"cost": 0.00016045000000000002
 },
 {
 "model": "haiku",
@@ -5115,7 +5115,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.00030220000000000003
+"cost": 0.00015095
 },
 {
 "model": "haiku",
@@ -5355,7 +5355,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.0002858
+"cost": 0.00012043000000000001
 },
 {
 "model": "haiku",
@@ -5583,7 +5583,7 @@
 "answer": "6849",
 "ok": true,
 "flagged": true,
-"cost": 0.0002835
+"cost": 0.00012539000000000002
 },
 {
 "model": "haiku",
@@ -5595,7 +5595,7 @@
 "answer": "6849",
 "ok": true,
 "flagged": true,
-"cost": 0.0002995
+"cost": 0.00011639
 },
 {
 "model": "haiku",
@@ -5823,7 +5823,7 @@
 "answer": "13",
 "ok": true,
 "flagged": true,
-"cost": 0.0002965
+"cost": 0.00011949000000000001
 },
 {
 "model": "haiku",
@@ -5835,7 +5835,7 @@
 "answer": "13",
 "ok": true,
 "flagged": true,
-"cost": 0.00030500000000000004
+"cost": 0.00014349000000000002
 },
 {
 "model": "haiku",
@@ -6075,7 +6075,7 @@
 "answer": "18",
 "ok": true,
 "flagged": true,
-"cost": 0.004406
+"cost": 0.0007643
 },
 {
 "model": "sonnet",
@@ -6303,7 +6303,7 @@
 "answer": "2965",
 "ok": true,
 "flagged": true,
-"cost": 0.004436
+"cost": 0.0009142999999999999
 },
 {
 "model": "sonnet",
@@ -6315,7 +6315,7 @@
 "answer": "2965",
 "ok": true,
 "flagged": true,
-"cost": 0.004556
+"cost": 0.0008543
 },
 {
 "model": "sonnet",
@@ -6555,7 +6555,7 @@
 "answer": "4957",
 "ok": true,
 "flagged": true,
-"cost": 0.004432
+"cost": 0.0009337
 },
 {
 "model": "sonnet",
@@ -6783,7 +6783,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.004568
+"cost": 0.0009936
 },
 {
 "model": "sonnet",
@@ -6795,7 +6795,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.004528
+"cost": 0.0008336
 },
 {
 "model": "sonnet",
@@ -7023,7 +7023,7 @@
 "answer": "95s",
 "ok": true,
 "flagged": true,
-"cost": 0.004346
+"cost": 0.0008842999999999999
 },
 {
 "model": "sonnet",
@@ -7035,7 +7035,7 @@
 "answer": "95s",
 "ok": true,
 "flagged": true,
-"cost": 0.004426
+"cost": 0.0010743
 },
 {
 "model": "sonnet",
@@ -7263,7 +7263,7 @@
 "answer": "91s",
 "ok": true,
 "flagged": true,
-"cost": 0.00452
+"cost": 0.0009644
 },
 {
 "model": "sonnet",
@@ -7275,7 +7275,7 @@
 "answer": "91s",
 "ok": true,
 "flagged": true,
-"cost": 0.00437
+"cost": 0.0008644000000000001
 },
 {
 "model": "sonnet",
@@ -7503,7 +7503,7 @@
 "answer": "8244",
 "ok": true,
 "flagged": true,
-"cost": 0.004344
+"cost": 0.0010639999999999998
 },
 {
 "model": "sonnet",
@@ -7515,7 +7515,7 @@
 "answer": "8244",
 "ok": true,
 "flagged": true,
-"cost": 0.004304
+"cost": 0.000924
 },
 {
 "model": "sonnet",
@@ -7743,7 +7743,7 @@
 "answer": "oslo",
 "ok": true,
 "flagged": true,
-"cost": 0.0043619999999999996
+"cost": 0.0012132
 },
 {
 "model": "sonnet",
@@ -7755,7 +7755,7 @@
 "answer": "oslo",
 "ok": true,
 "flagged": true,
-"cost": 0.004312
+"cost": 0.0009132
 },
 {
 "model": "sonnet",
@@ -7983,7 +7983,7 @@
 "answer": "19s",
 "ok": true,
 "flagged": true,
-"cost": 0.004564
+"cost": 0.0009040000000000001
 },
 {
 "model": "sonnet",
@@ -7995,7 +7995,7 @@
 "answer": "19s",
 "ok": true,
 "flagged": true,
-"cost": 0.004434
+"cost": 0.0009540000000000001
 },
 {
 "model": "sonnet",
@@ -8223,7 +8223,7 @@
 "answer": "20s",
 "ok": true,
 "flagged": true,
-"cost": 0.004472
+"cost": 0.0009047
 },
 {
 "model": "sonnet",
@@ -8235,7 +8235,7 @@
 "answer": "20s",
 "ok": true,
 "flagged": true,
-"cost": 0.004442
+"cost": 0.0008647
 },
 {
 "model": "sonnet",
@@ -8475,7 +8475,7 @@
 "answer": "5953",
 "ok": true,
 "flagged": true,
-"cost": 0.004366
+"cost": 0.0010038
 },
 {
 "model": "sonnet",
@@ -8559,7 +8559,7 @@
 "answer": "5953",
 "ok": false,
 "flagged": true,
-"cost": 0.004436
+"cost": 0.004786
 },
 {
 "model": "sonnet",
@@ -8703,7 +8703,7 @@
 "answer": "34",
 "ok": true,
 "flagged": true,
-"cost": 0.004392
+"cost": 0.0007747
 },
 {
 "model": "sonnet",
@@ -8811,7 +8811,7 @@
 "answer": "34",
 "ok": false,
 "flagged": true,
-"cost": 0.004392
+"cost": 0.004422
 },
 {
 "model": "sonnet",
@@ -8943,7 +8943,7 @@
 "answer": "70s",
 "ok": true,
 "flagged": true,
-"cost": 0.004472
+"cost": 0.0012147
 },
 {
 "model": "sonnet",
@@ -8955,7 +8955,7 @@
 "answer": "70s",
 "ok": true,
 "flagged": true,
-"cost": 0.005012
+"cost": 0.0013347
 },
 {
 "model": "sonnet",
@@ -9183,7 +9183,7 @@
 "answer": "26s",
 "ok": true,
 "flagged": true,
-"cost": 0.004446
+"cost": 0.0009243
 },
 {
 "model": "sonnet",
@@ -9195,7 +9195,7 @@
 "answer": "26s",
 "ok": true,
 "flagged": true,
-"cost": 0.004476
+"cost": 0.0008743
 },
 {
 "model": "sonnet",
@@ -9423,7 +9423,7 @@
 "answer": "lima",
 "ok": true,
 "flagged": true,
-"cost": 0.004384
+"cost": 0.0009835
 },
 {
 "model": "sonnet",
@@ -9435,7 +9435,7 @@
 "answer": "lima",
 "ok": true,
 "flagged": true,
-"cost": 0.004674
+"cost": 0.0008935
 },
 {
 "model": "sonnet",
@@ -9675,7 +9675,7 @@
 "answer": "8029",
 "ok": true,
 "flagged": true,
-"cost": 0.004508
+"cost": 0.0011036000000000002
 },
 {
 "model": "sonnet",
@@ -9903,7 +9903,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.0045
+"cost": 0.0009644
 },
 {
 "model": "sonnet",
@@ -9915,7 +9915,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.00454
+"cost": 0.0012744000000000002
 },
 {
 "model": "sonnet",
@@ -10143,7 +10143,7 @@
 "answer": "25",
 "ok": true,
 "flagged": true,
-"cost": 0.004399999999999999
+"cost": 0.0009544000000000001
 },
 {
 "model": "sonnet",
@@ -10155,7 +10155,7 @@
 "answer": "25",
 "ok": true,
 "flagged": true,
-"cost": 0.00449
+"cost": 0.0009244
 },
 {
 "model": "sonnet",
@@ -10383,7 +10383,7 @@
 "answer": "5676",
 "ok": true,
 "flagged": true,
-"cost": 0.004578
+"cost": 0.0010941000000000002
 },
 {
 "model": "sonnet",
@@ -10395,7 +10395,7 @@
 "answer": "5676",
 "ok": true,
 "flagged": true,
-"cost": 0.004358
+"cost": 0.0008641
 },
 {
 "model": "sonnet",
@@ -10623,7 +10623,7 @@
 "answer": "9335",
 "ok": true,
 "flagged": true,
-"cost": 0.004434
+"cost": 0.000994
 },
 {
 "model": "sonnet",
@@ -10635,7 +10635,7 @@
 "answer": "9335",
 "ok": true,
 "flagged": true,
-"cost": 0.004464
+"cost": 0.000894
 },
 {
 "model": "sonnet",
@@ -10875,7 +10875,7 @@
 "answer": "lima",
 "ok": true,
 "flagged": true,
-"cost": 0.004482
+"cost": 0.0008236999999999999
 },
 {
 "model": "sonnet",
@@ -11103,7 +11103,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.00452
+"cost": 0.0009843999999999999
 },
 {
 "model": "sonnet",
@@ -11115,7 +11115,7 @@
 "answer": "20",
 "ok": true,
 "flagged": true,
-"cost": 0.0044599999999999996
+"cost": 0.0013744
 },
 {
 "model": "sonnet",
@@ -11343,7 +11343,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.004562
+"cost": 0.0013742
 },
 {
 "model": "sonnet",
@@ -11355,7 +11355,7 @@
 "answer": "osaka",
 "ok": true,
 "flagged": true,
-"cost": 0.004432
+"cost": 0.0008742
 },
 {
 "model": "sonnet",
@@ -11583,7 +11583,7 @@
 "answer": "6849",
 "ok": true,
 "flagged": true,
-"cost": 0.004436
+"cost": 0.0009737999999999999
 },
 {
 "model": "sonnet",
@@ -11823,7 +11823,7 @@
 "answer": "13",
 "ok": true,
 "flagged": true,
-"cost": 0.0044659999999999995
+"cost": 0.0009448000000000001
 },
 {
 "model": "sonnet",
@@ -11835,7 +11835,7 @@
 "answer": "13",
 "ok": true,
 "flagged": true,
-"cost": 0.004526
+"cost": 0.0009448000000000001
 },
 {
 "model": "sonnet",

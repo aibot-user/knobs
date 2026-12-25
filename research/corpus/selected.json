@@ -221,6 +221,54 @@
   "cites": 58
  },
  {
+  "id": "2609.36012",
+  "theme": "survey",
+  "title": "In-Context Learning for Robots: Methods and Applications",
+  "date": "2026-09-28",
+  "authors": [
+   "Haojian Huang",
+   "Zexi Li",
+   "Junhao Guo",
+   "Yehang Zhang",
+   "Wenxuan Peng",
+   "Bohan Zhou",
+   "Weilin Ruan",
+   "Leyi Wu",
+   "Chenxu Wang",
+   "Jianchong Su",
+   "Binghui Xie",
+   "Wosong Chen",
+   "Yingjie Xu",
+   "Tianhao Zhou",
+   "Suzeyu Chen",
+   "Pukun Zhao",
+   "Jiaqi He",
+   "Xinyi Li",
+   "Runze Li",
+   "Peiran Dong",
+   "Shaoxiang Dang",
+   "Jing Huang",
+   "Yingbing Chen",
+   "Yifan Chang",
+   "Tianyi Zhang",
+   "Shiyuan Deng",
+   "Haozhi Wang",
+   "Yangkai Wei",
+   "Wenqian Li",
+   "Han Yang",
+   "Kaiwen Zhou",
+   "Huaping Liu",
+   "James Cheng",
+   "Rui Shao",
+   "Donglin Wang",
+   "Yaochu Jin",
+   "Jianye Hao",
+   "Ying-Cong Chen",
+   "Yinchuan Li"
+  ],
+  "cites": 11
+ },
+ {
   "id": "2610.19366",
   "theme": "survey",
   "title": "Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory",
@@ -310,78 +358,74 @@
   "cites": 10
  },
  {
-  "id": "2610.29357",
+  "id": "2610.40191",
   "theme": "survey",
-  "title": "Memory-Centric Continual Learning for AI Agents",
-  "date": "2026-10-21",
+  "title": "Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement",
+  "date": "2026-10-29",
   "authors": [
-   "Dongfang Li",
-   "Zhuoen Chen",
-   "Bonian Jia",
-   "Zixuan Liu",
-   "Zhengxuan Lu",
-   "Can Deng",
-   "Yukun Shi",
-   "Yuhang Meng",
-   "Xin Zhang",
-   "Jiahe Huang",
-   "Fuhao Li",
-   "Junmai Wang",
-   "Shunyao Wen",
-   "Jingjun Sun",
-   "Jiaxu Tian",
-   "Jiangling Zhang",
-   "Zihan Wang",
-   "Liangyou Li",
-   "Yitong Yao",
-   "Shuangyong Song",
-   "Beilun Wang",
-   "Pengxu Wei",
-   "Hanlin Xu",
-   "Chang Liu",
-   "Yongxiang Li",
-   "Baotian Hu",
-   "Xiangyang Ji",
-   "Min Zhang"
+   "Liaoyuan Fan",
+   "Yuhao Zheng",
+   "Dongxing Mao",
+   "Hangyu Ran",
+   "Siyuan Hu",
+   "Weijia Mao",
+   "Rui Zhao",
+   "Weijia Wu",
+   "Guian Fang",
+   "Yanzhe Chen",
+   "Zeyu Zhu",
+   "Yuxin Jiang",
+   "Yiren Song",
+   "Yuchao Gu",
+   "Junchao Yi",
+   "Qi Hu",
+   "Dan Kong",
+   "Alex Jinpeng Wang",
+   "Kevin Qinghong Lin",
+   "Mike Zheng Shou",
+   "Wei Liu"
   ],
-  "cites": 2
+  "cites": 8
  },
  {
-  "id": "2610.01195",
+  "id": "2610.00093",
   "theme": "survey",
-  "title": "Federated Agent Optimization",
-  "date": "2026-10-01",
+  "title": "Safety in Self-Evolving Agents: A Survey",
+  "date": "2026-09-08",
   "authors": [
-   "Qiang Yang",
-   "Zhiqiang Kou",
-   "Xueyi Zhang",
-   "Dong-Dong Wu",
-   "Hanlin Gu",
-   "Jing Guo",
-   "Yang Liu",
-   "Di Jiang",
-   "Qian Xu"
+   "Jiahao Chen",
+   "Zhou Feng",
+   "Oubo Ma",
+   "Yichen Yan",
+   "Ruixiao Lin",
+   "Hangtao Zhang",
+   "Linkang Du",
+   "Hengyu An",
+   "Yong Yang",
+   "Jun Liu",
+   "Junhao Li",
+   "Naen Xu",
+   "Chunyi Zhou",
+   "Yuan Su",
+   "Zehao Jin",
+   "Qianli Ma",
+   "Leyi Qi",
+   "Yiming Wang",
+   "Zhe Ma",
+   "Yuwen Pu",
+   "Mengyao Du",
+   "Yuanyi Song",
+   "Enhao Huang",
+   "Zhihui Fu",
+   "Jun Wang",
+   "Jinfeng Li",
+   "Yuefeng Chen",
+   "Hui Xue",
+   "Yiming Li",
+   "Tianyu Du",
+   "Shouling Ji"
   ],
-  "cites": 2
- },
- {
-  "id": "2611.03157",
-  "theme": "survey",
-  "title": "Toward Knowledge-Centric AI: Discovering, Internalizing, and Using Explicit Knowledge Across Agents and Generations",
-  "date": "2026-11-02",
-  "authors": [
-   "Yisen Gao",
-   "Haoyu Huang",
-   "Zhongwei Xie",
-   "Yufei Li",
-   "Hong Ting Tsang",
-   "Boyi Zhang",
-   "Qiao Xiao",
-   "Tianshi Zheng",
-   "Jiaxin Bai",
-   "Yangqiu Song"
-  ],
-  "cites": 2
+  "cites": 3
  },
  {
   "id": "2604.05333",
@@ -698,6 +742,22 @@
   "cites": 75
  },
  {
+  "id": "2609.24663",
+  "theme": "benchmark",
+  "title": "Beyond Endpoint Performance: Process-Level Evaluation of Self-Evolving Agents",
+  "date": "2026-09-21",
+  "authors": [
+   "Hongqiang Lin",
+   "Chao Liu",
+   "Xiaofan Bai",
+   "Xuan Jin",
+   "Yuhong Li",
+   "Nenggan Zheng",
+   "Xipeng Cao"
+  ],
+  "cites": 11
+ },
+ {
   "id": "2610.04433",
   "theme": "benchmark",
   "title": "What Does a Harness Buy? Tokens, Mostly",
@@ -733,22 +793,6 @@
   "cites": 9
  },
  {
-  "id": "2610.18052",
-  "theme": "benchmark",
-  "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
-  "date": "2026-10-13",
-  "authors": [
-   "Bofan Xie",
-   "Chaokun Wang",
-   "Guanchen Ge",
-   "Songyao Wang",
-   "Fang Niu",
-   "Hang Zhang",
-   "Wei Wang"
-  ],
-  "cites": 7
- },
- {
   "id": "2601.01885",
   "theme": "training",
   "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
@@ -763,6 +807,31 @@
    "Libing Wu"
   ],
   "cites": 113
+ },
+ {
+  "id": "2605.06614",
+  "theme": "training",
+  "title": "SkillOS: Learning Skill Curation for Self-Evolving Agents",
+  "date": "2026-05-07",
+  "authors": [
+   "Siru Ouyang",
+   "Jun Yan",
+   "Yanfei Chen",
+   "Rujun Han",
+   "Zifeng Wang",
+   "Bhavana Dalvi Mishra",
+   "Rui Meng",
+   "Chun-Liang Li",
+   "Yizhu Jiao",
+   "Kaiwen Zha",
+   "Maohao Shen",
+   "Vishy Tirumalashetty",
+   "George Lee",
+   "Jiawei Han",
+   "Tomas Pfister",
+   "Chen-Yu Lee"
+  ],
+  "cites": 75
  },
  {
   "id": "2607.05378",
@@ -795,22 +864,6 @@
   "cites": 37
  },
  {
-  "id": "2601.10744",
-  "theme": "training",
-  "title": "Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration",
-  "date": "2026-01-11",
-  "authors": [
-   "Sen Wang",
-   "Bangwei Liu",
-   "Zhenkun Gao",
-   "Lizhuang Ma",
-   "Xuhong Wang",
-   "Yuan Xie",
-   "Xin Tan"
-  ],
-  "cites": 35
- },
- {
   "id": "2610.02163",
   "theme": "training",
   "title": "AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
@@ -823,6 +876,24 @@
    "Xin Dong"
   ],
   "cites": 9
+ },
+ {
+  "id": "2611.15766",
+  "theme": "training",
+  "title": "Prior-as-Skill: Remember Outside and Read Inside with On-Policy Self-Distillation for Self-Evolving VLM Agents",
+  "date": "2026-11-11",
+  "authors": [
+   "Yan Lin",
+   "Jingyu Sun",
+   "Yifei Qian",
+   "Zhengtao Yao",
+   "Yuxia Wang",
+   "Daizong Liu",
+   "Chun Pong Lau",
+   "Zhongliang Guo",
+   "Stephen McGough"
+  ],
+  "cites": 7
  },
  {
   "id": "2609.27334",
@@ -854,23 +925,6 @@
    "Shenghua Liu"
   ],
   "cites": 5
- },
- {
-  "id": "2609.24259",
-  "theme": "training",
-  "title": "MemCalib: Benchmarking and Optimizing Memory Use in LLM Agents",
-  "date": "2026-09-21",
-  "authors": [
-   "Ruike Cao",
-   "Fanyu Zhao",
-   "Fugen Yao",
-   "Liang Dong",
-   "Jian Xu",
-   "Yifei Zhao",
-   "Han Zhang",
-   "Li Xiao"
-  ],
-  "cites": 4
  },
  {
   "id": "2606.19348",
@@ -1914,6 +1968,26 @@
   "cites": 515
  },
  {
+  "id": "2604.25850",
+  "theme": "context-engineering",
+  "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+  "date": "2026-04-28",
+  "authors": [
+   "Jiahang Lin",
+   "Shichun Liu",
+   "Chengjun Pan",
+   "Lizhi Lin",
+   "Shihan Dou",
+   "Zhiheng Xi",
+   "Xuanjing Huang",
+   "Hang Yan",
+   "Zhenhua Han",
+   "Tao Gui",
+   "Yu-Gang Jiang"
+  ],
+  "cites": 225
+ },
+ {
   "id": "2609.24972",
   "theme": "context-engineering",
   "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
@@ -1937,38 +2011,21 @@
   "cites": 91
  },
  {
-  "id": "2602.14878",
+  "id": "2605.09998",
   "theme": "context-engineering",
-  "title": "Model Context Protocol (MCP) Tool Descriptions Are Smelly! Towards Improving AI Agent Efficiency with Augmented MCP Tool Descriptions",
-  "date": "2026-02-16",
-  "authors": [
-   "Mohammed Mehedi Hasan",
-   "Hao Li",
-   "Gopi Krishnan Rajbahadur",
-   "Bram Adams",
-   "Ahmed E. Hassan"
-  ],
-  "cites": 41
- },
- {
-  "id": "2608.23552",
-  "theme": "context-engineering",
-  "title": "Prime Agent: A Self-Improving RLM Harness",
-  "date": "2026-08-24",
+  "title": "Continual Harness: Online Adaptation for Self-Improving Foundation Agents",
+  "date": "2026-05-11",
   "authors": [
    "Seth Karten",
-   "Alex L. Zhang",
-   "Kevin Thomas",
-   "Sebastian Müller",
-   "Elie Bakouch",
-   "Daniel Auras",
-   "Mika Senghaas",
-   "Fares Obeid",
-   "Konstantin Dunas",
-   "Johannes Hagemann",
-   "Sami Jaghouar"
+   "Joel Zhang",
+   "Tersoo Upaa",
+   "Ruirong Feng",
+   "Wenzhe Li",
+   "Chengshuai Shi",
+   "Chi Jin",
+   "Kiran Vodrahalli"
   ],
-  "cites": 38
+  "cites": 85
  },
  {
   "id": "2609.20804",
@@ -2034,21 +2091,31 @@
   "cites": 20
  },
  {
-  "id": "2609.32459",
+  "id": "2609.32862",
   "theme": "context-engineering",
-  "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+  "title": "RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents",
   "date": "2026-09-26",
   "authors": [
-   "Haichuan Hu",
-   "Quanjun Zhang",
-   "Shengcheng Yu",
-   "Zhifei Chen",
-   "Tianyu Luo",
-   "Chunrong Fang",
-   "Zhenyu Chen",
-   "Liang Xiao"
+   "Jingsong Liang",
+   "Shuhao Liao",
+   "Shizhe Zhang",
+   "Diyuan Hou",
+   "Yuxin Cai",
+   "Xinjian Deng",
+   "Chengyang He",
+   "Wenhui Huang",
+   "Runjia Tan",
+   "Zhidong Wang",
+   "Lan Yu",
+   "Xuesong Tian",
+   "Guillaume Sartoretti",
+   "Jie Luo",
+   "Yao Mu",
+   "Wenjun Wu",
+   "Wanhua Li",
+   "Chen Lv"
   ],
-  "cites": 11
+  "cites": 16
  },
  {
   "id": "2604.01658",
@@ -2247,25 +2314,47 @@
   "cites": 192
  },
  {
-  "id": "2603.01145",
+  "id": "2601.03192",
   "theme": "learning",
-  "title": "AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution",
-  "date": "2026-03-01",
+  "title": "MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory",
+  "date": "2026-01-06",
   "authors": [
-   "Yutao Yang",
-   "Junsong Li",
-   "Qianjun Pan",
-   "Bihao Zhan",
-   "Yuxuan Cai",
-   "Lin Du",
-   "Jie Zhou",
-   "Kai Chen",
-   "Qin Chen",
-   "Xin Li",
-   "Bo Zhang",
-   "Liang He"
+   "Shengtao Zhang",
+   "Jiaqian Wang",
+   "Ruiwen Zhou",
+   "Junwei Liao",
+   "Yuchen Feng",
+   "Zhuo Li",
+   "Yujie Zheng",
+   "Weinan Zhang",
+   "Ying Wen",
+   "Zhiyu Li",
+   "Feiyu Xiong",
+   "Yutao Qi",
+   "Bo Tang",
+   "Muning Wen"
   ],
-  "cites": 155
+  "cites": 166
+ },
+ {
+  "id": "2610.18867",
+  "theme": "learning",
+  "title": "EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence",
+  "date": "2026-10-13",
+  "authors": [
+   "Wenyi Li",
+   "Yizhe Chi",
+   "Youjie Zheng",
+   "Chunyu Liu",
+   "Xiaoqiu Wang",
+   "Mingju Gao",
+   "Zheng Jiang",
+   "Deyao Hong",
+   "Calvin Xiao",
+   "Kaisen Yang",
+   "Qinhuai Na"
+  ],
+  "cites": 45
  },
  {
   "id": "2609.14857",
@@ -2292,53 +2381,33 @@
   "cites": 34
  },
  {
-  "id": "2611.41444",
+  "id": "2609.27612",
   "theme": "learning",
-  "title": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory",
-  "date": "2026-11-30",
+  "title": "RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement",
+  "date": "2026-09-23",
   "authors": [
-   "Mengzhuo Chen",
-   "Zhe Liu",
-   "Chunyang Chen",
-   "Junjie Wang",
-   "Yangguang Xue",
-   "Boyu Wu",
-   "Yuekai Huang",
-   "Libin Wu",
-   "Qing Wang"
+   "Kailin Wang",
+   "Haoxiang Jie",
+   "Yaoyuan Yan",
+   "Zhiyou Heng",
+   "Zhaosong Li"
   ],
-  "cites": 9
+  "cites": 30
  },
  {
-  "id": "2610.11794",
+  "id": "2610.10498",
   "theme": "learning",
-  "title": "Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks",
-  "date": "2026-10-08",
+  "title": "EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution",
+  "date": "2026-10-07",
   "authors": [
-   "Haoyu Zhao",
-   "Zhengxu Yu",
-   "Zhiyuan He",
-   "Meng Fang",
-   "Rasul Tutunov",
-   "Haitham Bou-Ammar",
-   "Weilin Luo",
-   "Jun Wang"
+   "Python Song",
+   "Zhixuan Liang",
+   "Kelsey Fu",
+   "Mengdi Wang",
+   "Junfeng Yang",
+   "Shilong Liu"
   ],
-  "cites": 7
- },
- {
-  "id": "2609.11060",
-  "theme": "learning",
-  "title": "Grounding Agent Memory: Environment-Probing Curation for Enterprise Agents",
-  "date": "2026-09-10",
-  "authors": [
-   "Susheel Suresh",
-   "Hazel Mak",
-   "Sahil Bhatnagar",
-   "Chhaya Methani",
-   "Alejandro Gutierrez Munoz"
-  ],
-  "cites": 5
+  "cites": 23
  },
  {
   "id": "2601.02553",

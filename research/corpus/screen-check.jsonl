@@ -38,163 +38,163 @@
 {"id": "2612.15556", "include": true, "theme": "survey", "claim": "Source review finds six agent-memory systems publish no error rates for merge decisions; fifteen of sixteen accountability criteria are unmet, one partial.", "open": false}
 {"id": "2609.30884", "include": true, "theme": "model-level", "claim": "Version-aware partial recomputation of stale KV caches cuts KL divergence 92.4% versus stale reuse, recomputing only 5.44% of layers.", "open": false}
 {"id": "2606.06938", "include": false, "theme": "model-level", "claim": "Adaptively weighted counterattacks across multiple image views substantially improve CLIP's adversarial robustness at test time without tuning.", "open": true}
-{"id": "2609.34633", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.24117", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.10590", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.00033", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.35542", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.26010", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.13426", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.03610", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.17888", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.05698", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.03416", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.12648", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.10062", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.10400", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.09119", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.02453", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.33005", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.14875", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.08756", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.13735", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.30181", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.11377", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.00791", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.26637", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.01194", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.33128", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.19578", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.08596", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.30130", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.27286", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.32545", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.08793", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.12260", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.26122", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.22953", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.21893", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.26805", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.09885", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.31224", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.15274", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.16215", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.12062", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.17911", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.27825", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.05386", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.24026", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.26162", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.23211", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.21970", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.15943", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.29805", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.04758", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.28201", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.00224", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.14470", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.24836", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.10233", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.15654", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.00450", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.26721", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.29960", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.00822", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.02163", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.30813", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.16859", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.04555", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.19547", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.27373", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.05326", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.09827", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.20339", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.07577", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.17831", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.10441", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.10674", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.27626", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.10716", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.19138", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.12550", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.31678", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.09730", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.25115", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.36219", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.26622", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.24437", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.18071", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.12518", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.04098", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.04391", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.11224", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.10263", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.01564", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.29231", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.19916", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.19947", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.05336", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.16579", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.15257", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.01498", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.30230", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.07778", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.36826", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.14270", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.01920", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.27377", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.25901", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.08622", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.01146", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.20487", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.30095", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.03128", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.27056", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.11188", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.27765", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.28773", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.12124", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.00394", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.12123", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.06285", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.35428", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.25389", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.09093", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.30711", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.11243", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.04096", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.26358", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.10156", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.09461", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.19933", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.00523", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.24786", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.11231", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.01348", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.05940", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.08531", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.01766", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.20902", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.06500", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.28876", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.11558", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.06627", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.27725", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.01248", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.25002", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.27611", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.19359", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.21378", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.15095", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.16098", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.24422", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.20270", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.00235", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.21842", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.06943", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.11611", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.04202", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.18217", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.14621", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.13293", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.15516", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2609.34633", "include": true, "theme": "architecture", "claim": "GenMem manages agent memory by generating stable symbolic identifiers for stored content, trained with reinforcement learning and evaluated against memory-augmented baselines.", "open": false}
+{"id": "2605.24117", "include": true, "theme": "benchmark", "claim": "Current agents rarely form robust reusable skills from experience; reusing raw trajectories frequently outperforms distilled skills.", "open": false}
+{"id": "2610.10590", "include": true, "theme": "compression", "claim": "Reversibly replacing old tool results with notes cut tokens substantially in one noisy debugging case, but savings depended on the workload.", "open": false}
+{"id": "2608.00033", "include": false, "theme": "safety", "claim": "SIRIN unifies several methods for detecting responses unsupported by evidence, including use as a faithfulness gate in long-term memory systems.", "open": true}
+{"id": "2610.35542", "include": true, "theme": "retrieval", "claim": "Selecting evidence from a document hypergraph within a budget outperforms state-of-the-art baselines on long-context multimodal document question answering.", "open": false}
+{"id": "2612.26010", "include": true, "theme": "benchmark", "claim": "On long-horizon personal errands, the best success rate is 78%; proactive cross-domain query planning is the main bottleneck.", "open": false}
+{"id": "2608.13426", "include": false, "theme": "model-level", "claim": "Reducing matrix products based on the input trades accuracy for efficiency without training; attention computations are more reducible than MLP ones.", "open": false}
+{"id": "2604.03610", "include": false, "theme": "context-engineering", "claim": "A debugging agent that probes live program execution patches about 90% of evaluated security bugs, over 30% better than baselines.", "open": false}
+{"id": "2609.17888", "include": true, "theme": "retrieval", "claim": "Distilled state space models select demonstrations with 14.2 times fewer FLOPs and 6.48% better accuracy than baseline selection methods.", "open": false}
+{"id": "2606.05698", "include": true, "theme": "model-level", "claim": "Document-specific LoRA adapters add little when the KV cache is intact but become increasingly useful as document context is evicted.", "open": false}
+{"id": "2606.03416", "include": false, "theme": "context-engineering", "claim": "MeDxAgent gains 10.3% diagnostic accuracy over baseline, with design choices such as summarized dialogue working fully only in combination.", "open": false}
+{"id": "2612.12648", "include": false, "theme": "benchmark", "claim": "SysAudit's execution-grounded agent auditing found 18 confirmed compatibility bugs, versus 12 for direct LLM auditing and 8 for Syzkaller.", "open": false}
+{"id": "2603.10062", "include": true, "theme": "multi-agent", "claim": "Position paper framing multi-agent memory as computer architecture, arguing that memory consistency is the most pressing open challenge.", "open": false}
+{"id": "2607.10400", "include": true, "theme": "benchmark", "claim": "Seven vision language models degrade sharply with document length, show positional sensitivity, and lose chart comprehension in long documents.", "open": false}
+{"id": "2608.09119", "include": false, "theme": "model-level", "claim": "Motif 3, a 314B-parameter Mixture-of-Experts model, performs competitively with leading open-weight models and trains with contexts up to 256K tokens.", "open": false}
+{"id": "2602.02453", "include": false, "theme": "context-engineering", "claim": "Reasoning with comics beats image-based reasoning on multi-step temporal and causal tasks and is substantially more efficient than video.", "open": false}
+{"id": "2611.33005", "include": true, "theme": "architecture", "claim": "Utility-focused agent memory Leto beats the strongest compared system by 16.3 points on PrefEval and leads on MemoryArena on average.", "open": false}
+{"id": "2606.14875", "include": true, "theme": "compression", "claim": "Readable symbolic rewriting of retrieved passages beats three matched-budget compression baselines by 13 to 20 F1 points on multi-hop QA.", "open": false}
+{"id": "2604.08756", "include": false, "theme": "architecture", "claim": "In reinforcement learning, environmental artifacts such as observed spatial paths can reduce the memory needed to learn a performant policy.", "open": false}
+{"id": "2610.13735", "include": true, "theme": "model-level", "claim": "Orthros attention switches between linear prefilling and full-attention decoding, giving 21.9 times faster prefilling while preserving long-context recall.", "open": false}
+{"id": "2612.30181", "include": true, "theme": "training", "claim": "Replaying past questions as an RL retention reward, prioritized by answer variance, reduces silent forgetting and improves accuracy and retention on three benchmarks.", "open": false}
+{"id": "2607.11377", "include": false, "theme": "architecture", "claim": "A robot gateway design separates high-level agent reasoning from low-level execution, allowing interfaces, robot bodies and policies to be plugged in.", "open": false}
+{"id": "2609.00791", "include": false, "theme": "model-level", "claim": "A fully open Mixture-of-Experts model trained on AMD GPUs outperforms prior fully open models and is competitive with open-weight baselines.", "open": true}
+{"id": "2607.26637", "include": true, "theme": "architecture", "claim": "Organized filesystem memory roughly halves retrieval cost on large material, but organization erodes for most agents and does not improve answers.", "open": false}
+{"id": "2604.01194", "include": false, "theme": "safety", "claim": "Attributing agent outputs to a few context segments and applying explicit rules detects prompt injection effectively while keeping utility without attacks.", "open": true}
+{"id": "2610.33128", "include": true, "theme": "benchmark", "claim": "When memory and skill files conflict, neither consistently wins, outcomes depend on conflict type, model and order, and agents usually disclose nothing.", "open": true}
+{"id": "2601.19578", "include": true, "theme": "context-engineering", "claim": "A hierarchical agent framework with sub-agents, semantic summaries of finished sub-goals and a supervisor achieves state-of-the-art deep research benchmark results.", "open": true}
+{"id": "2606.08596", "include": false, "theme": "learning", "claim": "Distilling LLM reasoning into a refinable policy tree raises Overcooked-AI reward while cutting LLM queries and latency.", "open": false}
+{"id": "2611.30130", "include": true, "theme": "compression", "claim": "Rendering text as images saves input tokens but makes reasoning models generate longer outputs, which can raise total cost above text input.", "open": true}
+{"id": "2609.27286", "include": true, "theme": "compression", "claim": "Hidden states before actions encode compression and recall needs; using them cuts context consumption while keeping task performance competitive.", "open": false}
+{"id": "2611.32545", "include": true, "theme": "model-level", "claim": "Dependency-aware scheduling and KV-cache management cut mean time to first token 2.55 to 5.26 times versus S-LoRA on controlled workflows.", "open": false}
+{"id": "2610.08793", "include": true, "theme": "learning", "claim": "In a simulated drift test, reflective memory components modestly reduce behavioral oscillation and feedback variance, showing a stability-agility trade-off.", "open": false}
+{"id": "2605.12260", "include": true, "theme": "retrieval", "claim": "Training-free graph memory retrieval with compression beats same-protocol baselines on LoCoMo accuracy using a ten times smaller context budget.", "open": false}
+{"id": "2603.26122", "include": true, "theme": "learning", "claim": "A multi-agent dermatology system with self-evolving memory improves diagnostic accuracy over state-of-the-art models, including on rare skin diseases.", "open": false}
+{"id": "2606.22953", "include": true, "theme": "compression", "claim": "Sensitivity to the plan exchange fades quickly in Llama models, and preserving only plans does not recover performance lost to naive eviction.", "open": false}
+{"id": "2610.21893", "include": true, "theme": "benchmark", "claim": "Ten LLM compressors fall well short of full-context performance, while conditioning compression on the target goal consistently improves accuracy.", "open": true}
+{"id": "2604.26805", "include": true, "theme": "context-engineering", "claim": "Skills that select event-specific data and knowledge cut alert volume 75% and halve resolution time in a deployed search engine.", "open": true}
+{"id": "2608.09885", "include": false, "theme": "safety", "claim": "Evolving separate safety harness components from failed trajectories cuts attack success 3.1 times versus a static harness while improving benign utility.", "open": false}
+{"id": "2609.31224", "include": true, "theme": "model-level", "claim": "Replacing older acoustic KV states with transcripts cuts peak cache size 64.6% and improves transcription, question answering and summarization.", "open": false}
+{"id": "2612.15274", "include": false, "theme": "safety", "claim": "Checking tool-call targets against pre-untrusted-data model state blocks unapproved attacker targets and asks users 15% to 19% less often.", "open": false}
+{"id": "2603.16215", "include": false, "theme": "multi-agent", "claim": "A four-agent interview evaluation system reached 90.47% accuracy, 83.33% recall and 84.41% candidate satisfaction.", "open": false}
+{"id": "2611.12062", "include": true, "theme": "model-level", "claim": "KV caches can be translated between hybrid-attention models, reaching native quality in some pairs and much faster first tokens than re-reading.", "open": false}
+{"id": "2608.17911", "include": true, "theme": "retrieval", "claim": "Adding sparse links to memories that similarity search misses raised mean LLM-judge scores in every system-level setting tested.", "open": false}
+{"id": "2605.27825", "include": true, "theme": "safety", "claim": "Using multiple recall probes, an attack infers what is in a chat agent's memory and consistently outperforms baselines.", "open": false}
+{"id": "2611.05386", "include": true, "theme": "benchmark", "claim": "In small models, reconstructing information degraded much faster than retrieving it as context grew, and more parameters did not necessarily help.", "open": false}
+{"id": "2604.24026", "include": false, "theme": "learning", "claim": "A structured representation of agent skills improved skill discovery and risk assessment over text-only baselines.", "open": false}
+{"id": "2612.26162", "include": false, "theme": "model-level", "claim": "Better-calibrated draft trees and split verification give up to 4.19x lossless speedup over autoregressive decoding.", "open": true}
+{"id": "2601.23211", "include": false, "theme": "survey", "claim": "Argues multi-agent systems should be analysed as principal-agent problems because of information asymmetry and misaligned goals.", "open": false}
+{"id": "2612.21970", "include": false, "theme": "training", "claim": "Rewriting tasks during agentic RL to match the policy's ability raised Terminal-Bench 2.1 scores well above fixed-task RL.", "open": false}
+{"id": "2606.15943", "include": false, "theme": "context-engineering", "claim": "Proposes graphical probabilistic models, called Generation Networks, to document and reason about generative flows in LLM-based software.", "open": false}
+{"id": "2609.29805", "include": true, "theme": "model-level", "claim": "Speaker-temporal conditioning and fixed-size speaker and conversation memories give complementary benefits for multi-speaker speech recognition; robust speaker tracking remains a key challenge.", "open": false}
+{"id": "2607.04758", "include": false, "theme": "context-engineering", "claim": "A stage-aware agent framework for chip physical design achieves the best timing among evaluated tuners, with competitive power and area.", "open": false}
+{"id": "2605.28201", "include": true, "theme": "safety", "claim": "Adversarial content can lie dormant in agent state and be triggered later by benign queries; state-of-the-art agents remain vulnerable.", "open": true}
+{"id": "2605.00224", "include": false, "theme": "training", "claim": "Weighting preference optimization by reasoning topology and uncertainty improves judge win-rates, faithfulness and calibration over DPO.", "open": false}
+{"id": "2606.14470", "include": true, "theme": "learning", "claim": "Memory of past problems helps only on near-duplicate problems, not new ones; git storage adds auditability and merging without losing accuracy.", "open": false}
+{"id": "2612.24836", "include": true, "theme": "model-level", "claim": "Letting a reasoning agent write memory directly into a world action model's KV cache yields over 92% success on two memory benchmarks.", "open": false}
+{"id": "2606.10233", "include": false, "theme": "long-context", "claim": "Multi-resolution autoregressive modeling improves speech quality prediction on partial audio, cutting PLCMOS error 48% on 2-second prefixes.", "open": false}
+{"id": "2602.15654", "include": true, "theme": "safety", "claim": "One-time indirect injection can persist in a self-evolving agent's long-term memory and later cause unauthorized actions; per-session filtering is insufficient.", "open": false}
+{"id": "2610.00450", "include": true, "theme": "safety", "claim": "Separating memory into trust zones cuts persistent memory attack success from 372/480 to 6/480 while retaining utility in 458/480 trials.", "open": true}
+{"id": "2606.26721", "include": false, "theme": "survey", "claim": "Proposes pull requests where external contributions are distilled into human-confirmed knowledge and code is regenerated by the project's own trusted agent.", "open": false}
+{"id": "2605.29960", "include": true, "theme": "safety", "claim": "MemPoison plants triggerable backdoors in agent long-term memory through dialogue, bypassing selective extraction and rewriting, with attack success rates up to 0.95.", "open": true}
+{"id": "2603.00822", "include": true, "theme": "context-engineering", "claim": "Compiling agent instruction files into executable checks reached 88.3% constraint compliance on SWE-bench Lite, versus 67.0% for prompt-only and 50.3% for reflection.", "open": true}
+{"id": "2610.02163", "include": true, "theme": "training", "claim": "Training coding agents to decide when and how to compact context improved SWE-bench Verified pass rates by 9.2% over the base model.", "open": false}
+{"id": "2609.30813", "include": true, "theme": "multi-agent", "claim": "No non-oracle admission policy for shared agent memory consistently rejects false claims across verbatim copies, paraphrases, and paraphrases declared authoritative.", "open": false}
+{"id": "2608.16859", "include": false, "theme": "benchmark", "claim": "An agent-based pipeline for evaluating world models produces verifiable diagnoses whose judgments closely align with human preferences.", "open": true}
+{"id": "2606.04555", "include": true, "theme": "architecture", "claim": "Organising conversation memory as a temporally ordered segment tree improves answer quality over flat, graph, and tree memory baselines on three benchmarks.", "open": false}
+{"id": "2602.19547", "include": false, "theme": "safety", "claim": "Code interpreter agents resist explicit threats but fail against implicit semantic hazards, and natural language attacks succeed more often than explicit code.", "open": false}
+{"id": "2609.27373", "include": true, "theme": "model-level", "claim": "Reusing early-stabilising attention support in recurrent-depth models nearly matches full-attention accuracy and raises decode throughput up to 6.46x under memory pressure.", "open": true}
+{"id": "2608.05326", "include": true, "theme": "model-level", "claim": "Keeping less important KV-cache windows quantized and recoverable, instead of deleting them, improves information retention over eviction and quantization baselines.", "open": false}
+{"id": "2610.09827", "include": true, "theme": "model-level", "claim": "Paired query and key transforms enable prunable 2-bit KV caches, giving 6.8x compression at 128K context and up to 3.75x decoding throughput.", "open": false}
+{"id": "2612.20339", "include": false, "theme": "safety", "claim": "SBX, a Linux process sandbox for self-evolving agents, blocked every tested thread-based race attack and starts much faster than a Docker container.", "open": false}
+{"id": "2606.07577", "include": true, "theme": "model-level", "claim": "Modality-aware, perturbation-based KV-cache compression for audio-visual LLMs improves accuracy 2-4% over training-free baselines under the same memory budgets.", "open": false}
+{"id": "2603.17831", "include": true, "theme": "retrieval", "claim": "Retrieving action rules and filtering episodic memory by current state improves embodied agent planning; unfiltered episodic memory can harm some tasks.", "open": false}
+{"id": "2607.10441", "include": true, "theme": "model-level", "claim": "A cache that adds slots only for novel items matches full attention on a character-level task while attending to about half the tokens.", "open": false}
+{"id": "2604.10674", "include": true, "theme": "training", "claim": "Summarising an agent's past trajectories into skills that condition only a teacher during self-distillation substantially outperforms standard RL baselines.", "open": false}
+{"id": "2603.27626", "include": false, "theme": "context-engineering", "claim": "Vocabulary constraints on language model reasoning changed task performance, and an ensemble of constrained agents covered more debugging ground truth than the control.", "open": false}
+{"id": "2606.10716", "include": false, "theme": "long-context", "claim": "Adding information from out-of-context chunks to token representations consistently improves keyphrase extraction from long documents.", "open": false}
+{"id": "2601.19138", "include": true, "theme": "retrieval", "claim": "An agentic code reviewer with security-focused semantic memory beats static LLM, multi-agent and static analysis baselines at detecting immature vulnerabilities.", "open": false}
+{"id": "2607.12550", "include": true, "theme": "model-level", "claim": "Jointly allocating tensor rank and bit-width compresses KV caches 2-3x with under 0.2% perplexity degradation, without retraining.", "open": false}
+{"id": "2609.31678", "include": true, "theme": "model-level", "claim": "Under KV-cache compression, keyword-measured refusals can drop while classifier refusals stay high, though the gap depends on the setting.", "open": false}
+{"id": "2606.09730", "include": true, "theme": "training", "claim": "Fine-tuning on harness-guided delegation trajectories yields a 30B model scoring 68.1 on BrowseComp and 73.3 on BrowseComp-ZH, best at comparable scale.", "open": false}
+{"id": "2606.25115", "include": true, "theme": "architecture", "claim": "Scoring memory entries by net value per byte cuts memory 2.7x and uplink 2.4x, and drives injection success from 0.75 to zero.", "open": false}
+{"id": "2611.36219", "include": false, "theme": "model-level", "claim": "A looped Transformer that shares parameters matches larger robot world action models with fewer parameters and a smaller memory footprint.", "open": false}
+{"id": "2604.26622", "include": true, "theme": "architecture", "claim": "Storing agent history as annotated images and retrieving exact text from selected regions gives consistent gains on long-horizon benchmarks under strict context limits.", "open": false}
+{"id": "2606.24437", "include": true, "theme": "multi-agent", "claim": "Ranked, diversely routed reasoning memory lets Mixture-of-Agents keep gaining with depth, consistently outperforming prior variants on five reasoning benchmarks.", "open": false}
+{"id": "2604.18071", "include": true, "theme": "context-engineering", "claim": "A study of 70 agent projects finds file-persistent, hybrid and hierarchical context strategies are favoured, and identifies five recurring architectural patterns.", "open": false}
+{"id": "2605.12518", "include": false, "theme": "retrieval", "claim": "A two-stage reasoning framework with event memory and targeted retrieval beats LLM baselines on open-domain timeline summarization and matches or exceeds them on closed-domain.", "open": false}
+{"id": "2609.04098", "include": true, "theme": "model-level", "claim": "Fully 4-bit quantizing a hybrid LLM, including its recurrent layers, matches BF16 within seed noise, and quantization error does not compound over context.", "open": false}
+{"id": "2607.04391", "include": true, "theme": "architecture", "claim": "An auditable memory system where the agent queries a relational database is reported running in a year-long deployment over one scholar's corpus.", "open": false}
+{"id": "2608.11224", "include": true, "theme": "learning", "claim": "Persistent memory of facts and skills nearly doubles GPT-5.2 success on materials tool tasks and reduces repeated errors, tokens and tool calls.", "open": false}
+{"id": "2609.10263", "include": true, "theme": "architecture", "claim": "Keeping a full source archive while building query-specific memory views helps handle changing facts; removing forgetting or query conditioning lowers scores most.", "open": false}
+{"id": "2603.01564", "include": false, "theme": "survey", "claim": "Surveys threats, including memory attacks, and defenses for agentic AI, and how risks amplify in an agentic web.", "open": false}
+{"id": "2603.29231", "include": false, "theme": "benchmark", "claim": "Reliability diverges from capability as tasks lengthen, and memory scaffolds hurt long-horizon performance across all 10 models tested.", "open": false}
+{"id": "2601.19916", "include": false, "theme": "benchmark", "claim": "Models struggle with sparse long-document error auditing; grounding reviews in detected errors aligns assessments more closely with human judgments.", "open": true}
+{"id": "2607.19947", "include": false, "theme": "context-engineering", "claim": "A multi-agent framework generates visually consistent, interactive theater programs from scripts and outperforms existing approaches in the authors' evaluations.", "open": false}
+{"id": "2606.05336", "include": true, "theme": "training", "claim": "Self-supervised training of user profile generators matches or beats closed-source APIs and label-dependent methods on the LaMP benchmark.", "open": false}
+{"id": "2605.16579", "include": false, "theme": "model-level", "claim": "Hybrid linear attention gives video diffusion constant-size cross-frame memory, up to 2.26 times speedup, 54% less memory, and comparable quality.", "open": false}
+{"id": "2607.15257", "include": true, "theme": "context-engineering", "claim": "Externalizing search progress into shared persistent state lets a multi-agent system lead all evaluated baselines on WideSearch and GISA.", "open": false}
+{"id": "2606.01498", "include": false, "theme": "benchmark", "claim": "On multi-turn time series tasks, agent performance drops sharply on decision-oriented work, partly due to memory failures.", "open": false}
+{"id": "2611.30230", "include": true, "theme": "training", "claim": "Independently distilled memory-writing and retrieval policies compose well without joint training, reaching 73.1% on a LongMemEval-based benchmark versus 36.2%.", "open": true}
+{"id": "2602.07778", "include": true, "theme": "compression", "claim": "Attention-guided compression of user history nearly matches full-context performance on personalization tasks while using 50 times fewer tokens.", "open": false}
+{"id": "2610.36826", "include": false, "theme": "learning", "claim": "Co-evolving behavioral rubrics with agent harnesses beats strong harness-evolution baselines, particularly on unseen held-out tasks.", "open": false}
+{"id": "2608.14270", "include": false, "theme": "benchmark", "claim": "A live time series benchmark shows LLM agents have recurring failures in temporal validity, exogenous context use, and adaptation.", "open": true}
+{"id": "2605.01920", "include": true, "theme": "context-engineering", "claim": "Proposes ACDL, a standard language with visualizations for precisely describing the structure of agent LLM contexts and how they evolve.", "open": true}
+{"id": "2610.27377", "include": true, "theme": "learning", "claim": "Managing what to store, when to recall and what to forget raised coding-task resolution from 24.9% to 27.6% at 17% lower cost.", "open": false}
+{"id": "2605.25901", "include": false, "theme": "context-engineering", "claim": "A tool-driven agent that retrieves only relevant objects improves zero-shot 3D visual grounding accuracy over SeeGround.", "open": true}
+{"id": "2612.08622", "include": true, "theme": "compression", "claim": "Correcting attention bias and keeping phrases intact consistently improves attention-based prompt compression for long-context inference.", "open": true}
+{"id": "2602.01146", "include": true, "theme": "safety", "claim": "Across 18 LLMs, long-term memory caused median failure rates of 53% on cross-domain leakage and 97% on sycophancy samples.", "open": false}
+{"id": "2604.20487", "include": true, "theme": "model-level", "claim": "Injecting structured knowledge directly into attention as key-value memory consistently outperforms RAG and GraphRAG on multiple QA benchmarks.", "open": false}
+{"id": "2612.30095", "include": true, "theme": "retrieval", "claim": "Rarity-weighted exact token matching beats dense retrieval for conversational memory, improving on the strongest prior memory system.", "open": false}
+{"id": "2602.03128", "include": false, "theme": "benchmark", "claim": "With the model held fixed, multi-agent framework design strongly affects latency, accuracy, coordination and recall.", "open": false}
+{"id": "2607.27056", "include": true, "theme": "benchmark", "claim": "Memory systems do well at simple fact recall but worse on episodes, and worse still on behaviour patterns and personality traits.", "open": false}
+{"id": "2610.11188", "include": true, "theme": "safety", "claim": "Filtering which memories enter context reduces judged failures and cross-domain leakage, but increases personalization failures.", "open": false}
+{"id": "2612.27765", "include": true, "theme": "model-level", "claim": "Allocating KV-cache precision by expected future distortion lowers next-token divergence about 10–12% versus allocating by current output error.", "open": false}
+{"id": "2605.28773", "include": true, "theme": "architecture", "claim": "A memory graph whose connections evolve with feedback achieves state-of-the-art results on LoCoMo, Mind2Web and GAIA.", "open": false}
+{"id": "2610.12124", "include": true, "theme": "architecture", "claim": "A proposed intent-structured hierarchical memory consolidates experience, letting agents recover details and learn without parameter updates.", "open": false}
+{"id": "2607.00394", "include": true, "theme": "architecture", "claim": "LRU and LFU underperform FIFO on semantic retrieval buffers; a learned replacement policy improves on FIFO by 5–75% at tight sizes.", "open": false}
+{"id": "2608.12123", "include": false, "theme": "context-engineering", "claim": "Keeping agent routing decisions on the GPU is 1.19–2.39x faster (row medians) than dispatching from the host.", "open": false}
+{"id": "2612.06285", "include": false, "theme": "training", "claim": "An API-first phone agent trained on mocked apps beats GUI-based and frontier baselines on success versus efficiency.", "open": false}
+{"id": "2612.35428", "include": false, "theme": "training", "claim": "A 284B open-weight model co-trained with its agent harness beats a same-base model on 13 of 14 agentic benchmarks.", "open": true}
+{"id": "2605.25389", "include": true, "theme": "learning", "claim": "Evo-Attacker, which uses an evolving attack memory and reinforcement learning to attack multi-agent systems through tools, consistently outperforms baselines.", "open": false}
+{"id": "2601.09093", "include": false, "theme": "compression", "claim": "Pruning reasoning traces using hidden states cuts latency 45%-70% on average versus self-consistency, while improving accuracy.", "open": true}
+{"id": "2605.30711", "include": true, "theme": "architecture", "claim": "A novelty gate for memory writes beats Mem0 on token-F1 with open-weight models and cuts GPT-4o-mini add-phase cost and latency.", "open": true}
+{"id": "2602.11243", "include": true, "theme": "benchmark", "claim": "Simple retrieval struggles with structured memory tasks; memory agents solve them when told how to organize, but don't always recognize structure unprompted.", "open": false}
+{"id": "2607.04096", "include": false, "theme": "context-engineering", "claim": "Contract-checked reasoning programs improve tool-calling accuracy by a median 32% over directly prompting the same base model.", "open": false}
+{"id": "2611.26358", "include": false, "theme": "long-context", "claim": "Beam, a sparse mixture-of-experts model with a 1M-token context, delivers frontier reasoning with 3-4x less inference compute than many peers.", "open": false}
+{"id": "2610.10156", "include": true, "theme": "benchmark", "claim": "Hours-long surgical video questions remain far from solved by ten frontier vision-language models, with temporal grounding especially hard.", "open": false}
+{"id": "2606.09461", "include": true, "theme": "benchmark", "claim": "A multimodal benchmark of human-human conversations shows advanced agents have substantial limits in building, keeping and using memory.", "open": false}
+{"id": "2611.19933", "include": true, "theme": "learning", "claim": "A training-free framework with verified visual evidence and self-evolving memory outperforms competing methods on knowledge-based visual question answering.", "open": false}
+{"id": "2609.00523", "include": true, "theme": "safety", "claim": "End-to-end optimized memory poisoning raises attack utilization by 19.1 points and stays effective under eight defenses.", "open": false}
+{"id": "2605.24786", "include": true, "theme": "model-level", "claim": "Confidence-based KV cache eviction uses near sliding-window memory, stays within 1.5–2.1 perplexity points of full KV, and beats sliding windows and H2O at retrieval.", "open": false}
+{"id": "2609.11231", "include": true, "theme": "context-engineering", "claim": "A surgical voice multi-agent system uses KV cache prefix reuse, parallel parsing and filtered prompts to cut latency and work within 16,384 tokens.", "open": false}
+{"id": "2604.01348", "include": true, "theme": "retrieval", "claim": "Retrieving procedural subroutines from 32 million stored entries during reasoning beats other retrieval methods and compute-matched test-time scaling on six benchmarks.", "open": true}
+{"id": "2610.05940", "include": true, "theme": "retrieval", "claim": "Training-free compression and retrieval of visual memory helps vision-language models retain long context in streaming video, achieving state-of-the-art benchmark results.", "open": false}
+{"id": "2606.08531", "include": false, "theme": "safety", "claim": "Automated evaluation of 12 LLM agents across 1,072 scenarios finds substantial behavioral safety risks, with average attack success rate of 47.1%.", "open": false}
+{"id": "2602.01766", "include": true, "theme": "model-level", "claim": "A dual-memory Transformer module gives constant memory and linear time, retrieving passkeys anywhere in 1M tokens after fine-tuning on 32k contexts.", "open": true}
+{"id": "2610.20902", "include": true, "theme": "architecture", "claim": "Storing exploit-chain reasoning in a Neo4j graph cut the reasoning payload about 98% on a token proxy, in illustrative single-run measurements.", "open": false}
+{"id": "2611.06500", "include": true, "theme": "compression", "claim": "Compressing tool outputs into latent tokens cuts agent token use 70–89% and runtime 24–56% while improving web-search QA performance.", "open": true}
+{"id": "2605.28876", "include": true, "theme": "benchmark", "claim": "For CI log diagnosis, hybrid grep+tail reducers give the best cost-quality tradeoff, and agent tool use greatly narrows quality differences between reducers.", "open": true}
+{"id": "2611.11558", "include": false, "theme": "learning", "claim": "An agentic harness optimizes LLM training infrastructure using experience across trials, achieving up to 2.75x speedup and outperforming existing tuners and coding agents.", "open": false}
+{"id": "2604.06627", "include": true, "theme": "compression", "claim": "Diffusion-based parallel pruning cuts prompt length up to 80% while maintaining or improving accuracy.", "open": false}
+{"id": "2609.27725", "include": false, "theme": "learning", "claim": "An LLM agent that reconfigures genetic algorithms for controller tuning succeeded on all eight benchmarks with far fewer evaluations than Cascade-GA.", "open": false}
+{"id": "2607.01248", "include": false, "theme": "survey", "claim": "Proposes an auditing framework to reduce cognitive risks of LLM use, including generated content polluting long-term memory.", "open": false}
+{"id": "2605.25002", "include": true, "theme": "safety", "claim": "Watermarking agent memory-write decisions allows ownership attribution from final snapshots while largely preserving memory utility.", "open": false}
+{"id": "2612.27611", "include": false, "theme": "long-context", "claim": "Low-rank compression degrades agent capabilities, including use of interaction history; aligning attention distributions improves performance in most evaluated settings.", "open": false}
+{"id": "2607.19359", "include": true, "theme": "architecture", "claim": "Profile-graph memory with compression residuals outperforms Mem0, A-Mem, HippoRAG and RAG on multi-hop and LoCoMo benchmarks.", "open": true}
+{"id": "2609.21378", "include": true, "theme": "learning", "claim": "Tournament ranking propagates credit to key steps and maintains reusable skill memory, with experiments validating effectiveness on open-ended agent tasks.", "open": false}
+{"id": "2610.15095", "include": true, "theme": "model-level", "claim": "Cross-family KV-cache transfer between agents, without receiver prefill, beats text communication in accuracy and speed when combined with cache compaction.", "open": false}
+{"id": "2609.16098", "include": false, "theme": "safety", "claim": "Tool filtering, tool recall and prompting defenses sharply reduce attack success on tool-using agents while preserving task success.", "open": true}
+{"id": "2611.24422", "include": true, "theme": "context-engineering", "claim": "Rendering past interactions as images with relevance-based resolution cuts token use over 50% without hurting task performance.", "open": false}
+{"id": "2603.20270", "include": true, "theme": "context-engineering", "claim": "Splitting simulation generation into steps with minimal context, plus planner-designer-critic refinement, improves prompt alignment and code quality and reduces runtime errors.", "open": true}
+{"id": "2604.00235", "include": true, "theme": "model-level", "claim": "Reusing attention from similar recent queries cuts KV accesses by up to 99% and speeds long-context decoding while maintaining quality.", "open": true}
+{"id": "2606.21842", "include": true, "theme": "safety", "claim": "Timing leaks in non-prefix KV cache fusion allow extraction of private prompts; the proposed padding and constant-time defense flattens the signal.", "open": false}
+{"id": "2612.06943", "include": true, "theme": "training", "claim": "Rewarding faithfulness at each memory operation, without downstream QA signals, yields 68.00% QA accuracy and 11.83% hallucination rate on HaluMem.", "open": false}
+{"id": "2607.11611", "include": false, "theme": "safety", "claim": "A sound, complete, mechanized incorrectness logic lets LLM agents certify real concurrency bugs with proofs, for under a dollar per seeded bug.", "open": false}
+{"id": "2606.04202", "include": false, "theme": "multi-agent", "claim": "An open StarCraft benchmark with natural language communication evaluates how LLM agents coordinate and trust each other, including with deceptive teammates.", "open": true}
+{"id": "2612.18217", "include": true, "theme": "safety", "claim": "Admitting only values found in visible source text into reusable memory cuts lexical contamination from 13.67% to zero while keeping tentative answers.", "open": false}
+{"id": "2608.14621", "include": true, "theme": "architecture", "claim": "No single memory architecture wins across tasks; automated text-feedback search finds task-adaptive designs beating the strongest human-designed baselines by 2.8 points on average.", "open": false}
+{"id": "2611.13293", "include": true, "theme": "model-level", "claim": "Keeping KV cache local while distributing one model copy across nodes raises long-context throughput up to 1.7 times over decode context parallelism.", "open": false}
+{"id": "2607.15516", "include": true, "theme": "compression", "claim": "Pairing query-agnostic compression with explicit prompt caching was cheapest in all 16 LongBench-v2 configurations, with quality within 0.05 of uncompressed.", "open": false}

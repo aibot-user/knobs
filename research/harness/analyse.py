@@ -31,7 +31,9 @@ def lines(name, title, series, xs, xlabel):
     for i, x in enumerate(xs): s.append(f'<text x="{X(i)}" y="{H - B + 18}" text-anchor="middle" fill="#666">{x}</text>')
     s.append(f'<text x="{(L + W - RR) / 2}" y="{H - 6}" text-anchor="middle" fill="#444">{xlabel}</text>'); used = []
     for c, (lab, p) in zip(COL, series.items()):
-        p = sorted(p); s.append(f'<polygon points="{" ".join(f"{X(i):.1f},{Y(h):.1f}" for i, m, l, h in p)} {" ".join(f"{X(i):.1f},{Y(l):.1f}" for i, m, l, h in reversed(p))}" fill="{c}" opacity=".13"/><polyline points="{" ".join(f"{X(i):.1f},{Y(m):.1f}" for i, m, l, h in p)}" fill="none" stroke="{c}" stroke-width="2"/>')
+        p = sorted(p)
+        if not p: continue
+        s.append(f'<polygon points="{" ".join(f"{X(i):.1f},{Y(h):.1f}" for i, m, l, h in p)} {" ".join(f"{X(i):.1f},{Y(l):.1f}" for i, m, l, h in reversed(p))}" fill="{c}" opacity=".13"/><polyline points="{" ".join(f"{X(i):.1f},{Y(m):.1f}" for i, m, l, h in p)}" fill="none" stroke="{c}" stroke-width="2"/>')
         s += [f'<circle cx="{X(i):.1f}" cy="{Y(m):.1f}" r="3.5" fill="{c}"/>' for i, m, l, h in p]; y = Y(p[-1][1]) + 4
         while any(abs(y - u) < 14 for u in used): y += 3
         used.append(y); s.append(f'<text x="{X(p[-1][0]) + 10:.1f}" y="{y:.1f}" fill="{c}" font-weight="600">{lab}</text>')

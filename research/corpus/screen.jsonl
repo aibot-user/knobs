@@ -3558,255 +3558,255 @@
 {"id": "2602.10387", "include": false, "theme": "learning", "claim": "DBPlanBench lets an LLM propose JSON-patch edits to DataFusion physical plans, with evolutionary search yielding median TPC-H speedups of 1.10-1.12x.", "open": false}
 {"id": "2602.07849", "include": false, "theme": "model-level", "claim": "LQA combines selective hybrid quantization with gradient-free test-time adaptation so VLMs run on edge devices, cutting memory up to 19.9x versus gradient-based TTA.", "open": false}
 {"id": "2603.03297", "include": true, "theme": "learning", "claim": "TTSR alternates student and teacher roles, compiling a cross-iteration weakness memory into a strategy note that guides test-time self-reflection on hard math benchmarks.", "open": false}
-{"id": "2602.03466", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.03359", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.02751", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.02711", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.01198", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.22766", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.14053", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.12538", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.10639", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.09093", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.38307", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.37610", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.37516", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.35204", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.34244", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.33025", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.32888", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.32088", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.31967", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.30173", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.27471", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.27408", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.26075", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.25122", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.21970", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.20339", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.18215", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.18163", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.15352", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.15230", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.14007", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.12902", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.12580", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.07398", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.05986", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.05815", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.03897", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.02376", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.41697", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.35981", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.34249", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.33612", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.29306", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.28574", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.28420", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.27689", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.27499", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.26007", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.25889", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.24651", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.24302", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.24004", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.23476", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.23068", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.22418", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.22299", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.22274", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.39831", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.19933", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.19527", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.15766", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.11558", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.10748", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.10439", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.08946", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2612.06334", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.06768", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.05313", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.02132", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.01747", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2611.01695", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.41260", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.40191", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.36826", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.35316", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.35172", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.34365", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.33487", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.29560", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.28210", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.26453", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.25858", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.33046", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.23098", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.22496", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.20786", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.20312", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.20294", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.19424", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.18867", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.18792", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.18083", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.33029", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.15389", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.15244", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.14625", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.14547", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.14515", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.14495", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.13829", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.10498", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.10183", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.08630", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.05701", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.03139", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.02569", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.38660", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.37953", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.36746", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.36675", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.36012", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.35568", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.35316", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.34988", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.33123", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.32862", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.32093", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.27612", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.27175", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.26457", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.24663", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.24271", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.22086", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.15364", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.15161", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.10922", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.09153", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.08832", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2610.00093", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.03753", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.13236", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.02074", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.31100", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.30237", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.28490", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.26530", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.26013", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.25593", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.24876", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.23397", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.22533", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.22132", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.20920", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2609.22120", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.19197", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.17774", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.17684", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.14441", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.10494", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.10178", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.09273", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.28632", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.05144", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.04872", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.04003", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.03509", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.03392", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.01851", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.01759", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.29468", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.26809", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.21125", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.07527", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.14611", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.13940", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.12625", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.13104", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.12042", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.10526", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.13070", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.09521", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2607.04426", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.31537", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.30949", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.30296", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.29315", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.28971", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.24151", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.24081", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.21124", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.18235", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.17628", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.17546", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.16295", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.14502", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2608.18104", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.08539", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.07436", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.07711", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.05513", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.05050", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.03678", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.02215", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.01803", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2606.20622", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.25389", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.22794", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.22343", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.18729", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.17721", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.15611", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.15461", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.14211", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.10754", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.10064", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.09998", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.08904", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.06924", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.06614", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2605.16309", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.27221", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.25850", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.17658", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.17488", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.16941", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.15034", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.14972", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.11610", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.10923", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.10096", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.07791", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2604.02211", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.26122", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.26085", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.24402", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.23910", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.23875", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.22096", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.19461", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.10846", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.10291", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.09716", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.05860", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.23320", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.16738", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.14670", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.10652", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.10171", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.07755", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2603.03293", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.05832", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.04411", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.02051", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2602.01983", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.22964", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.21609", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.19249", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.09465", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.05569", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.03192", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.02695", "error": "RuntimeError('stopped: usage limit')"}
-{"id": "2601.00290", "error": "RuntimeError('stopped: usage limit')"}
+{"id": "2602.03466", "include": true, "theme": "learning", "claim": "Memory-augmented test-time optimization with episodic memory, score feedback, and restart sampling reaches Q=1.0 on 25-qubit quantum circuit synthesis.", "open": false}
+{"id": "2602.03359", "include": true, "theme": "model-level", "claim": "MeKi adds token-level memory experts stored in ROM via re-parameterized lookup, scaling capacity with storage and zero inference latency overhead.", "open": true}
+{"id": "2602.02751", "include": false, "theme": "multi-agent", "claim": "Small agents fail to scale with task complexity; SALE routes tasks via strategy auctions, cutting largest-agent reliance 52% and cost 35%.", "open": false}
+{"id": "2602.02711", "include": false, "theme": "model-level", "claim": "Dynamic routing switches between high and low precision per step, using a lightweight router to catch critical steps; 2.44x decode speedup over FP16.", "open": false}
+{"id": "2602.01198", "include": true, "theme": "model-level", "claim": "Linear attention reasoning state replaces explicit attention to prior steps, reducing attention complexity to linear and improving reasoning efficiency with performance gains.", "open": false}
+{"id": "2601.22766", "include": true, "theme": "model-level", "claim": "Sparse attention corresponds to compact-kernel regression: normalized ReLU and sparsemax arise from Epanechnikov kernels; kernel-based sparse attention competes on language tasks.", "open": false}
+{"id": "2601.14053", "include": false, "theme": "survey", "claim": "Circular taxonomy surveys over 50 LLMs across 15 organizations, identifying scaling-wall crises and six paradigms that break it.", "open": false}
+{"id": "2601.12538", "include": false, "theme": "survey", "claim": "Survey organizes agentic reasoning into foundational, self-evolving, and collective multi-agent layers, synthesizing methods into a roadmap bridging thought and action.", "open": false}
+{"id": "2601.10639", "include": true, "theme": "model-level", "claim": "STEM replaces FFN up-projection with token-indexed embedding lookup, enabling CPU offload, knowledge editing, and 3-4% accuracy gains at 350M-1B scales.", "open": false}
+{"id": "2601.09093", "include": false, "theme": "compression", "claim": "STEP scores reasoning steps from hidden states and prunes unpromising traces under GPU memory pressure, cutting latency 45-70% versus self-consistency.", "open": true}
+{"id": "2612.38307", "include": true, "theme": "architecture", "claim": "Predictive multimodal memory and recursive self-improvement reach 27% joint success on out-of-sight STEVO-Bench tasks, versus 14% for the strongest baseline.", "open": false}
+{"id": "2612.37610", "include": true, "theme": "multi-agent", "claim": "SHINE's shared time-indexed scene memory and role-specific agents raise spoken-interaction success 41.19% over an ASR+Agent baseline.", "open": false}
+{"id": "2612.37516", "include": false, "theme": "benchmark", "claim": "Benchmark comparing seven harnesses across robots and scenes shows self-improvement transfers on capable models, reaching 68.9% held-out success, but stalls on weaker ones.", "open": false}
+{"id": "2612.35204", "include": false, "theme": "learning", "claim": "HoloAgent-1 adds subtask advancement, recovery, and replanning decisions, raising RoboDojo five-dimension success from 41.72% to 51.18% over HWM-0.", "open": false}
+{"id": "2612.34244", "include": true, "theme": "learning", "claim": "RING-Nav's experience graph records tool transitions and outcomes, guiding a frozen VLM's navigation decisions without parameter updates, and beats baselines.", "open": false}
+{"id": "2612.33025", "include": false, "theme": "learning", "claim": "EvoVAD uses uncertainty-selected videos to synthesize targeted fine-tuning data, improving four video anomaly detection architectures across paradigms.", "open": true}
+{"id": "2612.32888", "include": false, "theme": "survey", "claim": "Examines how executable world models and agent harnesses co-evolve; whether joint revision beats single-side updates remains open.", "open": false}
+{"id": "2612.32088", "include": true, "theme": "learning", "claim": "Evidence-gated memory with failure diagnosis and repeated evaluation improves test accuracy 4.8–10.0 points over ReAct, beating score-driven ADAS-MM.", "open": false}
+{"id": "2612.31967", "include": true, "theme": "multi-agent", "claim": "Adapting communication structures, updating coordination code, and storing shared rules help agent teams beat fixed pipelines and survive agent replacement.", "open": false}
+{"id": "2612.30173", "include": false, "theme": "architecture", "claim": "AstraBrain-Agent's dual-rate runtime keeps foreground interaction latency stable during concurrent reasoning in extended on-robot runs.", "open": false}
+{"id": "2612.27471", "include": true, "theme": "learning", "claim": "COHERE runs unattended self-evolution for robot-use agents, with asynchronous reflection producing validated skills and tools shared across five robots.", "open": false}
+{"id": "2612.27408", "include": true, "theme": "learning", "claim": "EviMem admits case-derived clinical memories only after patient-disjoint outcome comparisons show empirical support, improving diagnostic accuracy as evidence accumulates.", "open": false}
+{"id": "2612.26075", "include": true, "theme": "training", "claim": "StreamDuo distills history-based and recent-frame teachers into one student via on-policy self-distillation, outperforming recent-frame and memory baselines on streaming benchmarks.", "open": false}
+{"id": "2612.25122", "include": true, "theme": "benchmark", "claim": "RoboRSIBench evaluates embodied recursive self-improvement with practice, frozen snapshots, and isolated tests to separate transferable skill growth from task-specific overfitting.", "open": false}
+{"id": "2612.21970", "include": false, "theme": "training", "claim": "ArtRL has a coding agent rewrite training tasks online during agentic RL, improving Terminal-Bench performance beyond fixed-task RL without extra wall-clock time.", "open": false}
+{"id": "2612.20339", "include": false, "theme": "safety", "claim": "SBX, a Linux process sandbox, mediates syscalls to block TOCTOU races and contain self-evolving agents, with 1.62 ms median startup.", "open": false}
+{"id": "2612.18215", "include": true, "theme": "learning", "claim": "RedRSI-RL uses persistent orchestration memory and in-engine hot-tuning so coding agents improve post-training infrastructure, with speedups over static and cold-search baselines.", "open": false}
+{"id": "2612.18163", "include": false, "theme": "learning", "claim": "RedRSI-Serve confines coding-agent edits to serving-engine layers, overlaps validation with accelerator runs, and updates kernels live, cutting verification latency up to 90%.", "open": false}
+{"id": "2612.15352", "include": true, "theme": "benchmark", "claim": "Robot Daily Exam tests robot-use agents over ten workdays in six workplaces, finding cross-day memory improves scores and user-simulator verification overestimates subtask completion.", "open": false}
+{"id": "2612.15230", "include": true, "theme": "context-engineering", "claim": "SearchEvo evolves search-agent harness layers such as retrieval tools, evidence memory, and planning via bottom-up diagnosis, outperforming external harnesses with fewer tool calls.", "open": false}
+{"id": "2612.14007", "include": true, "theme": "learning", "claim": "Outcome-based memory wrongly demotes valid hypotheses after confounded failures; DEC-MEM probes causes, stores attributed evidence, and re-ranks items for re-examination.", "open": false}
+{"id": "2612.12902", "include": false, "theme": "learning", "claim": "Solver progress outpaces selection; a retrospective verifier distilled from saved candidate pools recovers correct trajectories, improving realized accuracy by 4.1-4.7 points.", "open": false}
+{"id": "2612.12580", "include": true, "theme": "safety", "claim": "SOMem jointly maintains memory schemas and versioned content under one policy, trained with SCOPO, to stop flawed edits compounding into self-pollution.", "open": false}
+{"id": "2612.07398", "include": true, "theme": "learning", "claim": "SkillRSI compiles skill-guided trajectories into reusable per-task prefabs, so agents only select and fill slots; it beats baselines with fewer steps.", "open": false}
+{"id": "2612.05986", "include": false, "theme": "learning", "claim": "Scaling interaction data from 150K to 1.2M samples more than doubles physical reliability of world models, with Halo-30B unlocking multi-agent reactions and long-term memory.", "open": false}
+{"id": "2612.05815", "include": false, "theme": "learning", "claim": "RSInfer reloads serving code in seconds via typed GPU bindings and verified multi-rank transactions, speeding agent-driven edits 32x-99x over warm vLLM/SGLang restarts.", "open": false}
+{"id": "2612.03897", "include": false, "theme": "survey", "claim": "Surveys deployment-time intelligence for vision-language-action models, organizing the literature into five families: thinking, steering, verification, adaptation, and deployment-state reuse.", "open": false}
+{"id": "2612.02376", "include": false, "theme": "safety", "claim": "Defines misevolution in multimodal self-evolving agents and proposes ADAPT, using uncertainty and intent signals, reducing it by up to 65 points across four pathways.", "open": true}
+{"id": "2611.41697", "include": true, "theme": "learning", "claim": "WB-RSI consolidates verified humanoid experience into memory and skills between rounds, reaching 90% success on five loco-manipulation tasks on a Unitree G1.", "open": false}
+{"id": "2611.35981", "include": false, "theme": "context-engineering", "claim": "STAGE coordinates a VLM planner, VLA policies and code programs via stages, retaining context within stages, outperforming standalone executors on RoboCasa365 and LIBERO-PRO.", "open": false}
+{"id": "2611.34249", "include": false, "theme": "learning", "claim": "Navigent pairs a frozen MLLM with a geometry-grounded execution critic that checks action-motion and motion-landmark consistency for vision-language navigation, reporting 84.0% and 86.0% SR on R2R-CE and RxR-CE.", "open": true}
+{"id": "2611.33612", "include": true, "theme": "learning", "claim": "Failure memories broaden task coverage while success memories streamline execution; combining both polarities with periodic consolidation yields the best tool-use agent performance in continual task streams.", "open": false}
+{"id": "2611.29306", "include": true, "theme": "safety", "claim": "DoppelVet builds an alternative update matching the verifier's signals and compares behaviors, raising harmful-update detection AUC for self-evolving agents' persistent memories and skills.", "open": false}
+{"id": "2611.28574", "include": true, "theme": "learning", "claim": "EvoViM lets a frozen multimodal model evolve a visual program that retains images for memory and skills, improving deferred-query tasks by 31.3-47.6 points over AutoMem.", "open": true}
+{"id": "2611.28420", "include": false, "theme": "learning", "claim": "An ensemble of small open-weight models with shared memory and best-idea-wins rounds reduces test error in recursive self-improvement, nearly matching a much larger model at lower cost.", "open": false}
+{"id": "2611.27689", "include": true, "theme": "learning", "claim": "Embodied-Harness uses hierarchical memory and evidence-based reflection to refine robot manipulation guidance without updating parameters, reaching high success on three benchmarks and real-world tasks.", "open": false}
+{"id": "2611.27499", "include": true, "theme": "context-engineering", "claim": "NavRSI iteratively rewrites the navigation harness of frozen LLMs using trajectories and diagnostics, reaching 85.64% SR on R2R-CE val-unseen with a single RGB camera.", "open": false}
+{"id": "2611.26007", "include": false, "theme": "training", "claim": "System-One RSI pairs a real-time OODA decision loop with offline reasoning-guided few-shot fine-tuning, improving game-agent performance from few real-world episodes without sandboxing or expert demonstrations.", "open": false}
+{"id": "2611.25889", "include": true, "theme": "retrieval", "claim": "EvoMem builds a time-indexed long-video memory and uses self-evolving retrieval skills to guide memory access and stopping, averaging 60.1% accuracy across four benchmarks.", "open": false}
+{"id": "2611.24651", "include": false, "theme": "training", "claim": "Piccolo is a family of decision models that co-evolve with their training data through agentic data engineering and recursive self-improvement, topping a decision leaderboard at 27B scale.", "open": true}
+{"id": "2611.24302", "include": true, "theme": "multi-agent", "claim": "Agent groups accumulate and share knowledge through a two-layer representation and an evolving shared knowledge graph, sustaining open-ended lifelong learning in Minecraft.", "open": false}
+{"id": "2611.24004", "include": true, "theme": "learning", "claim": "Self-evolving spatial agents revise tools, memory and decision rules to build complete evidence chains, improving accuracy on ViewSpatial and MMSI.", "open": false}
+{"id": "2611.23476", "include": true, "theme": "learning", "claim": "Grader-free harness evolution using directional regret and a soft gate avoids forgetting and memory pollution while cutting deployment token usage.", "open": false}
+{"id": "2611.23068", "include": true, "theme": "learning", "claim": "Agent evolution stalls because noisy evaluations cannot identify improvements; candidate selection is near random and published method rankings often reflect luck.", "open": false}
+{"id": "2611.22418", "include": true, "theme": "learning", "claim": "Creative-gene planning and reuse of long-term memory of failure-correction experiences improve e-commerce advertising video creation, reaching 2.21% online CTR.", "open": false}
+{"id": "2611.22299", "include": true, "theme": "learning", "claim": "Framework for self-improving agent harnesses shows gated modular updates generalize across models and beat full rewrites at a fraction of token cost.", "open": false}
+{"id": "2611.22274", "include": true, "theme": "learning", "claim": "Memory-augmented LLM agent with a perception, reflection and memory loop detects promotion attacks on LLM recommenders and generalizes to unseen threat patterns.", "open": false}
+{"id": "2612.39831", "include": true, "theme": "learning", "claim": "Cloud operations agent evolves a live-verified executable ontology, abstaining rather than guessing, and raises held-out accuracy from 58.1% to 83.9%.", "open": true}
+{"id": "2611.19933", "include": true, "theme": "architecture", "claim": "Training-free VQA agent pairs grounded evidence verification with a self-evolving hierarchical memory of declarative and procedural experience, without updating model parameters.", "open": false}
+{"id": "2611.19527", "include": true, "theme": "architecture", "claim": "Self-evolving multi-agent whole-slide image analysis integrates omics data and reuses experience through a four-level memory of trajectories, tips, skills and tools.", "open": false}
+{"id": "2611.15766", "include": true, "theme": "training", "claim": "Fills missing frames from an externally stored step order, outperforming compared methods when frames are missing at OPSD's training cost.", "open": false}
+{"id": "2611.11558", "include": false, "theme": "learning", "claim": "A five-stage agentic harness tunes distributed LLM training via launch knobs and code patches, reaching up to 2.75x speedup and 30.0% MFU.", "open": false}
+{"id": "2611.10748", "include": true, "theme": "learning", "claim": "Verified LLM planning outputs are consolidated into indexed rule memory; LLM invocation declines as memory matures, with 1.9-4.6 ms latency.", "open": true}
+{"id": "2611.10439", "include": true, "theme": "multi-agent", "claim": "Assigns each distilled lesson a scope by who benefits and what may be disclosed; raises pass rates up to 16 points, with at most 0.02% privacy leaks.", "open": false}
+{"id": "2611.08946", "include": true, "theme": "benchmark", "claim": "Benchmark of whether frontier agents recursively improve their own harness, including prompts, tools, and memory, on vision and robotics tasks.", "open": false}
+{"id": "2612.06334", "include": false, "theme": "learning", "claim": "Structures failure evidence, editable intervention surfaces, and optimization history for the meta-optimizer; improves Pass^1 on tau-bench and VitaBench with fewer tokens.", "open": false}
+{"id": "2611.06768", "include": true, "theme": "learning", "claim": "Coding agents keep real-world robot interaction experience as persistent memory and reusable executable skills, reaching 91.1% average success on eight tasks.", "open": false}
+{"id": "2611.05313", "include": true, "theme": "training", "claim": "Splits skill memories into three functional views and distills them via OPSD into one policy, improving ALFWorld and WebShop by up to 7.1% and 8.1%.", "open": true}
+{"id": "2611.02132", "include": false, "theme": "benchmark", "claim": "Agent models text-to-SQL syntax to generate diverse time-series queries, reusing temporal experience, producing a benchmark with broader coverage and complexity.", "open": false}
+{"id": "2611.01747", "include": true, "theme": "retrieval", "claim": "Contextual-bandit meta-controller learns when to invoke experience and which format to use, improving first-attempt success by up to 20.5 points with far fewer tokens.", "open": false}
+{"id": "2611.01695", "include": true, "theme": "learning", "claim": "SPAR models selling strategies as testable hypotheses, evolving them via episodic memory and causal attribution without parameter updates. Live 1688 test: +15.8% conversion.", "open": false}
+{"id": "2610.41260", "include": false, "theme": "learning", "claim": "Agentic LLM framework decomposes scenes into Bézier-curve assets, arranges them with self-evolving memory, and refines details with diffusion priors for sketching.", "open": false}
+{"id": "2610.40191", "include": true, "theme": "survey", "claim": "Survey of agent harnesses coordinating agentic video generation and world modeling, covering state, memory, feedback, and recursive self-improvement, with open challenges.", "open": false}
+{"id": "2610.36826", "include": true, "theme": "learning", "claim": "RuHarness co-evolves behavioral rubrics and agent harnesses from trajectories, outperforming harness-evolution baselines, especially on unseen held-out tasks.", "open": false}
+{"id": "2610.35316", "include": true, "theme": "learning", "claim": "Fixed-weight LLM agent whose harness is revised from failure traces with validation checks; one round improves all six text-to-visualization metrics.", "open": false}
+{"id": "2610.35172", "include": true, "theme": "learning", "claim": "Training-free navigation agents retrospect over past decisions against scene evidence after failures, generating retry briefs; achieves state-of-the-art on five benchmarks.", "open": true}
+{"id": "2610.34365", "include": true, "theme": "safety", "claim": "Science agents leak protected skills under simple probing; SEEK, a self-evolving attacker with persistent memory, extracts skills even against a blocking policy.", "open": false}
+{"id": "2610.33487", "include": true, "theme": "architecture", "claim": "ReSight stores keyframes with spatiotemporal links and expands memory capabilities via Explore-Distill-Mount, improving embodied query error and success rates.", "open": false}
+{"id": "2610.29560", "include": true, "theme": "learning", "claim": "SERA uses an editable harness to maintain task context for a VLM planner and self-evolves it from rollouts, raising RoboMME success from 44.38% to 51.38%.", "open": false}
+{"id": "2610.28210", "include": false, "theme": "learning", "claim": "Multi-agent LLM framework performs localized masked motion editing from user feedback and reuses past successful editing experience to refine text-to-motion outputs across turns.", "open": false}
+{"id": "2610.26453", "include": true, "theme": "learning", "claim": "Feedback-learned query-dependent memory worth guides retrieval and bounded memory management without updating the backbone; highest success with fewest output tokens.", "open": true}
+{"id": "2610.25858", "include": true, "theme": "benchmark", "claim": "Self-evolving agents improve aggregate performance but trade stability for plasticity; global prompt edits and similarity retrieval cause interference and forgetting under drifting streams.", "open": false}
+{"id": "2610.33046", "include": false, "theme": "learning", "claim": "Organon recursively revises its own search strategies, memory, and adaptation procedures at runtime, outperforming evolutionary search frameworks on ALE-Bench Lite and KernelBench.", "open": true}
+{"id": "2610.23098", "include": true, "theme": "learning", "claim": "Recursively self-improving robot-team OS updates behavior-tree programs from execution feedback, reusing successful revisions with shared spatio-temporal memory.", "open": false}
+{"id": "2610.22496", "include": false, "theme": "learning", "claim": "Online exploration with a coding agent compiles successful robot decision sequences into reusable programs, improving generalization without demonstrations; outperforms baselines by 37.4%.", "open": true}
+{"id": "2610.20786", "include": true, "theme": "learning", "claim": "Adaptive skill system with domain, plan, and action/trap skills plus structured abstractive memory improves multimodal agents' success rates on Minecraft and DiscoveryWorld.", "open": false}
+{"id": "2610.20312", "include": true, "theme": "learning", "claim": "Brain-inspired reflection diagnoses perception, exploration, and planning failures, retaining validated strategies and skills without updating weights; achieves state-of-the-art on ESI-Bench.", "open": false}
+{"id": "2610.20294", "include": true, "theme": "learning", "claim": "Recursive self-improvement adapts policy or memory and its own adaptation methods; retained feedback reduced program-selection error, but retention increased loss in chronological replay.", "open": false}
+{"id": "2610.19424", "include": false, "theme": "learning", "claim": "Evidence-governed recursive harness evolution improves video-understanding held-out score 6.2% over prior version and cuts validation-test gap 37.9%.", "open": false}
+{"id": "2610.18867", "include": true, "theme": "learning", "claim": "Coding agent distills physical feedback into reusable Skills and Lessons for unseen scenes; reaches 37.82% success, comparable to raw history at 53.0% lower cost.", "open": false}
+{"id": "2610.18792", "include": true, "theme": "learning", "claim": "Benchmark separating real agent learning from more trying; control code and shared routines transfer across tasks, while task-specific solutions do not.", "open": true}
+{"id": "2610.18083", "include": true, "theme": "multi-agent", "claim": "Leader-guided research teams with conditional memory sharing beat native scaling on Terminal Bench and kernel latency, without updating model weights.", "open": false}
+{"id": "2610.33029", "include": true, "theme": "learning", "claim": "LLM-written lessons from noisy outcomes carry luck into later decisions: after a chance failure, readers picked the worse tool far more often.", "open": false}
+{"id": "2610.15389", "include": true, "theme": "learning", "claim": "Jointly evolves questioner and solver harnesses from unlabeled videos with frozen parameters, raising video understanding accuracy across rounds and backbones.", "open": true}
+{"id": "2610.15244", "include": true, "theme": "safety", "claim": "A self-evolving backdoor stays dormant in the initial VLM agent, then exceeds 95% attack success after 100 interactions as memory evolves.", "open": false}
+{"id": "2610.14625", "include": true, "theme": "survey", "claim": "Nine-dimension taxonomy places recursive self-improvement methods in one design space, and reviews deep-learning mechanisms and benchmarks to inspire new research ideas.", "open": true}
+{"id": "2610.14547", "include": true, "theme": "learning", "claim": "Operator writes playbooks and retrieval detectors from resolved incidents, so recurring Kubernetes faults get repaired automatically, often with zero tokens.", "open": true}
+{"id": "2610.14515", "include": true, "theme": "multi-agent", "claim": "Task dependency graphs link shared blackboard evidence to self-evolving procedural memory, achieving top task scores across six multi-agent benchmark settings.", "open": true}
+{"id": "2610.14495", "include": true, "theme": "learning", "claim": "Explainer videos are programs; lessons compile into unit-tested rules that caught latent defects, while a judge's preference reflected position bias.", "open": true}
+{"id": "2610.13829", "include": true, "theme": "benchmark", "claim": "Controlled Minecraft benchmark finds a direct-capability gap between controller and planner agents, but related experience yields no stable transfer.", "open": true}
+{"id": "2610.10498", "include": true, "theme": "learning", "claim": "A self-evolving robot agent harness uses hypothesis-guided experiments and hierarchical memory to improve code and skills, reaching 77.0% on RoboCasa365.", "open": false}
+{"id": "2610.10183", "include": true, "theme": "training", "claim": "Co-evolving memory and retrieval via agentic RL, with bottleneck-aware and capability-aware feedback, improves long video understanding.", "open": false}
+{"id": "2610.08630", "include": true, "theme": "survey", "claim": "Surveys in-parameter memory for LLMs, organizing methods by parameter placement and acquisition time, and discusses open challenges.", "open": false}
+{"id": "2610.05701", "include": false, "theme": "learning", "claim": "Second-order diagnostic workflow optimization for recursive self-improvement raises Lean and Verus pass rates over naive RSI; memory is secondary.", "open": false}
+{"id": "2610.03139", "include": false, "theme": "context-engineering", "claim": "A dual-loop on-device architecture separates millisecond RF sensing from seconds-scale LLM reasoning on a Jetson Thor prototype.", "open": false}
+{"id": "2610.02569", "include": false, "theme": "safety", "claim": "A digital twin learns user-specific least-privilege policies to authorize agent resource requests, improving security and utility over baselines.", "open": false}
+{"id": "2609.38660", "include": true, "theme": "learning", "claim": "Self-evolving multi-agent subtitle translation with persistent series-level memory beats strongest agent systems across 15 locales and public benchmark.", "open": false}
+{"id": "2609.37953", "include": true, "theme": "multi-agent", "claim": "Topology-coherent multi-agent system aligns responsibility, handoffs, and memory visibility with task dependencies, improving success on four benchmarks.", "open": false}
+{"id": "2609.36746", "include": true, "theme": "learning", "claim": "A behavior-adaptive RL skill curator works across multiple frozen executors, outperforming skill and memory baselines with fewer skills and fewer tokens.", "open": false}
+{"id": "2609.36675", "include": true, "theme": "multi-agent", "claim": "Forest of co-evolving search trees with shared distilled memory beats single-agent RSI by 10.70% on RSIBench-Data.", "open": true}
+{"id": "2609.36012", "include": true, "theme": "survey", "claim": "Organizes robot in-context learning literature around four interfaces linking contextual evidence to execution, comparing transfer assumptions and roles of training, correspondence, and memory.", "open": false}
+{"id": "2609.35568", "include": true, "theme": "learning", "claim": "Adoption-aware credit assignment and utility-gated consolidation let NPU kernel agents accumulate and reuse hardware-specific knowledge, reaching a 95.5% execution rate.", "open": false}
+{"id": "2609.35316", "include": false, "theme": "survey", "claim": "Adapts reliability engineering methods to AI systems, proposing a four-level failure diagnostic framework; new measurements and safety guardrails are needed as systems self-evolve.", "open": false}
+{"id": "2609.34988", "include": true, "theme": "learning", "claim": "Represents agents as state-machine controllers and learns localized instruction or skill edits from trajectories, validated where they act, placing experience inside control flow.", "open": false}
+{"id": "2609.33123", "include": true, "theme": "safety", "claim": "Identifies compositional safety failures from interacting individually safe harness component updates, and proposes a typed hypergraph for efficient runtime monitoring of those interactions.", "open": false}
+{"id": "2609.32862", "include": true, "theme": "context-engineering", "claim": "Treats the agent system as an evolving policy over context, file-system memory, and hierarchical skills, transferring across robots and improving GPT-5.5 by 27.8% on EmbodiedBench.", "open": false}
+{"id": "2609.32093", "include": true, "theme": "benchmark", "claim": "Testbed where agents self-improve in unseen Game Boy games without demonstrations; frontier models finish under 50% of tasks, and current self-improvement approaches only partly succeed.", "open": false}
+{"id": "2609.27612", "include": true, "theme": "learning", "claim": "Evidence-gated harness with versioned memory and a commit gate; execution records drive gated recursive self-improvement of configuration, demonstrated in real quadruped deployments.", "open": false}
+{"id": "2609.27175", "include": true, "theme": "learning", "claim": "Consolidates verified memory from reviewer contestations, cutting negative transfer from 5.7% to 0.2% and reaching 91.88% accuracy on the COSMOS benchmark.", "open": false}
+{"id": "2609.26457", "include": false, "theme": "learning", "claim": "An AI research agent rewrites its own code in a recursive loop, finding seven improvements over 8 days that generalize to held-out benchmarks and reduce reward hacking.", "open": false}
+{"id": "2609.24663", "include": true, "theme": "benchmark", "claim": "Process-level benchmark tracks capabilities across artifact-level self-evolution; gains on unseen tasks weaken under shift, and no method reliably adapts rules.", "open": false}
+{"id": "2609.24271", "include": true, "theme": "learning", "claim": "Closed-loop embodied system with evolvable memory and skills shifts from train-and-freeze to deploy-and-evolve, without retraining, beating baselines on benchmarks.", "open": false}
+{"id": "2609.22086", "include": true, "theme": "learning", "claim": "Skill bank evolved from unlabeled user traffic, with widening and deepening, outperforms static skills and raises execution success up to 99.8%.", "open": false}
+{"id": "2609.15364", "include": true, "theme": "learning", "claim": "Training-free multi-agent exploration builds frozen environment memory that lets open models outperform frontier closed-source models on two benchmarks.", "open": false}
+{"id": "2609.15161", "include": true, "theme": "learning", "claim": "Hierarchical clinical experience library mined from multi-agent trajectories consistently outperforms medical multi-agent baselines and generalizes across specialties and backbones.", "open": false}
+{"id": "2609.10922", "include": true, "theme": "learning", "claim": "Autonomous research system with centralized memory and self-evolving playbooks reduces human time per experiment and improves reliability as playbooks mature.", "open": false}
+{"id": "2609.09153", "include": true, "theme": "learning", "claim": "Self-evolving procedural graphs guide agent actions step by step, giving consistent gains over memory-based baselines across datasets and LLMs.", "open": false}
+{"id": "2609.08832", "include": true, "theme": "learning", "claim": "Converting unstable trajectory steps into episodic memory guidelines raises the fraction of tasks succeeding in all five runs by 13 to 16 points.", "open": false}
+{"id": "2610.00093", "include": true, "theme": "survey", "claim": "Survey of self-evolving agent safety argues safety must survive accumulation and reuse of persistent state, and finds descendant repair under-evaluated.", "open": false}
+{"id": "2609.03753", "include": true, "theme": "learning", "claim": "Self-evolving traffic-simulation agent consolidates experience into episodic, procedural, and semantic memory, improving verified success by up to 25 points.", "open": true}
+{"id": "2609.13236", "include": false, "theme": "survey", "claim": "Surveys self-evolution for humanoid robots, defining a state tuple, four mechanisms, safety gating, and evaluation along evolving trajectories, noting a missing benchmark.", "open": false}
+{"id": "2609.02074", "include": true, "theme": "architecture", "claim": "CHIME attributes task outcomes to plan or execution before updating separate memory banks, outperforming baselines on four long-horizon benchmarks with fewer memory items.", "open": true}
+{"id": "2608.31100", "include": true, "theme": "benchmark", "claim": "S3Gym shows LLM self-improvement is not automatic: summaries help rule-like tasks, raw history suits precise ones, and training gains are unstable.", "open": false}
+{"id": "2608.30237", "include": false, "theme": "learning", "claim": "Motus2 couples policy, action-conditioned simulator, and value evaluator in one shared-weight model, forming a closed loop for dexterous manipulation policy improvement.", "open": false}
+{"id": "2608.28490", "include": false, "theme": "survey", "claim": "Systematic review of LLM-based security agents across architecture, applications, and assessment finds agents that act but lack bounded authority or auditable behavior.", "open": false}
+{"id": "2608.26530", "include": true, "theme": "learning", "claim": "PILOT lets a supervisor redirect running workers and distils live experience into skills and memory, gaining up to 14.6 points and cutting output tokens by 42–47%.", "open": false}
+{"id": "2608.26013", "include": true, "theme": "learning", "claim": "VISA runs a self-evolving loop with persistent memory to synthesise verifiable multimodal instructions, improving MM-IFEval while preserving general multimodal capability.", "open": false}
+{"id": "2608.25593", "include": true, "theme": "context-engineering", "claim": "JIT-Agent is trained to synthesize task-adaptive agent harnesses on the fly, lifting off-the-shelf models on DeepSearchQA and OdysseyBench.", "open": false}
+{"id": "2608.24876", "include": true, "theme": "architecture", "claim": "Recuris pairs working memory guiding skill selection with experiential memory and validated skill updates, improving task success in 35 of 37 model-benchmark pairs.", "open": true}
+{"id": "2608.23397", "include": true, "theme": "architecture", "claim": "MediSkill-Evo self-evolves typed clinical, process, symbolic, and visual knowledge banks without fine-tuning, improving diagnosis accuracy and reducing critical failures.", "open": true}
+{"id": "2608.22533", "include": true, "theme": "learning", "claim": "Contrasting trajectories from heterogeneous models yield stronger procedural memory than self or same-model rollouts, more than doubling GAIA2 computer-use success.", "open": false}
+{"id": "2608.22132", "include": true, "theme": "training", "claim": "A GRPO-trained retrieval proxy with fine-grained template editing improves structured self-evolving reasoning memory for biomedical multi-hop QA, gaining 6.56 points on BioHopR.", "open": false}
+{"id": "2608.20920", "include": true, "theme": "architecture", "claim": "Separates factual and experiential memory, using a memory subagent to convert web search results into structured evidence for better open-web event forecasting.", "open": false}
+{"id": "2609.22120", "include": true, "theme": "learning", "claim": "Compiles sparse-reward trajectories into executable, state-conditioned walkthroughs via dependency slicing, outperforming eight baselines with fewer inference tokens.", "open": false}
+{"id": "2608.19197", "include": false, "theme": "training", "claim": "Self-play RL where one LLM designs executable training environments and another learns to act in them, with gains on math, code, and tool-use benchmarks.", "open": false}
+{"id": "2608.17774", "include": false, "theme": "survey", "claim": "Proposes an action-aware edge-native embodied intelligence framework linking embodied agents, 6G networking, and edge cognition, illustrated by two case studies.", "open": false}
+{"id": "2608.17684", "include": true, "theme": "safety", "claim": "Self-evolving financial agents gain benign utility but show security drift and rising unauthorized state changes, so accuracy alone is insufficient to audit them.", "open": false}
+{"id": "2608.14441", "include": true, "theme": "benchmark", "claim": "A 144-pair physics adaptation benchmark shows simulator-grounded reflection beats unverified self-revision, while memory anchors agents to early designs; benchmark remains far from saturated.", "open": true}
+{"id": "2608.10494", "include": true, "theme": "learning", "claim": "A training-free framework combining three non-parametric memories and safety-gated distillation improves geospatial tool-workflow accuracy and trajectory quality across diverse LLM backbones.", "open": false}
+{"id": "2608.10178", "include": true, "theme": "context-engineering", "claim": "Holding an evolution recipe fixed across eight languages and three models shows evolved harnesses share a cross-language playbook but differ in ecosystem-specific machinery.", "open": false}
+{"id": "2608.09273", "include": true, "theme": "learning", "claim": "Multi-agent framework uses adversarial entropy minimization to migrate Android repositories to HarmonyOS, accepting updates only when Code Entropy falls. Reaches 74.7% migration quality.", "open": false}
+{"id": "2608.28632", "include": true, "theme": "learning", "claim": "Self-evolving controller allocates search budget across alpha discovery, library selection and model tuning, avoiding lookahead and test-window leakage; leads on CSI metrics.", "open": false}
+{"id": "2608.05144", "include": true, "theme": "learning", "claim": "Persistent self-evolving runtime admits memories and skills only after review; with fixed weights, it reaches about 78% on SWE-Bench Pro versus 59% for Direct Copilot.", "open": false}
+{"id": "2608.04872", "include": true, "theme": "learning", "claim": "Self-evolving agentic symbolic regression routes role-specific evidence and failure traces to agents; with Llama3.1-8B, Acc@0.01 rises from 25.79% to 48.30%.", "open": false}
+{"id": "2608.04003", "include": true, "theme": "benchmark", "claim": "Benchmark testing whether retained experience improves personal agents over fresh sessions; gains are real but uneven, and Hermes+ raises average gain.", "open": true}
+{"id": "2608.03509", "include": true, "theme": "safety", "claim": "Poisoned experiences become persistent skills that evade safety detection and survive record deletion; attack success reaches 56.2% and 89.2%.", "open": true}
+{"id": "2608.03392", "include": true, "theme": "survey", "claim": "Survey defining self-evolving coding agents, with a taxonomy by evolution target, timing and code-specific signals; lists challenges including feedback reliability and benchmark overfitting.", "open": false}
+{"id": "2608.01851", "include": true, "theme": "survey", "claim": "Survey of robot learning split between VLA weights and code-based skills; finds 'skill' used in at least five senses and only code skills self-improve without gradient updates.", "open": false}
+{"id": "2608.01759", "include": true, "theme": "safety", "claim": "Experiences benign in isolation can jointly weaken self-evolving agents' safety; EvoBreak adaptively induces complementary experiences, outperforming existing attacks while keeping high benignness.", "open": false}
+{"id": "2607.29468", "include": true, "theme": "learning", "claim": "SESA co-evolves a challenger's problem generation with solver skill memory; failure-distilled skills written back, with average accuracy gains of 1.2–3.2 points over SSP.", "open": true}
+{"id": "2607.26809", "include": false, "theme": "learning", "claim": "HERO bootstraps robotic manipulation from zero human demonstrations, consolidating experience into closed-loop visuomotor policies and reducing human intervention in data collection.", "open": false}
+{"id": "2607.21125", "include": true, "theme": "architecture", "claim": "Causal-AgentIR stores restoration experience as a self-evolving causal memory graph, enabling multi-hop reasoning about how tool sequences affect quality under degradations.", "open": false}
+{"id": "2608.07527", "include": true, "theme": "context-engineering", "claim": "DocAtlas treats long-document QA as mutable-state search with a document harness; GPT-5.4 reaches 71.4% on MMLongBench-Doc, above the human reference of 65.8%.", "open": false}
+{"id": "2607.14611", "include": true, "theme": "safety", "claim": "Payloads planted in agent memory files persistently attack current and future sessions in Claude Code and Codex, though overwriting memory via untrusted content is harder.", "open": false}
+{"id": "2607.13940", "include": true, "theme": "learning", "claim": "HealthJev distills lessons from completed cases into private longitudinal memory filtered by a lightweight gate, improving six health tasks by 13.3 points on average.", "open": true}
+{"id": "2607.12625", "include": true, "theme": "learning", "claim": "KnowAct-GUIClaw adds experience-attributable memory and a self-evolving skill library to a GUI agent, reaching 64.1% on MobileWorld and transferring gains across base models.", "open": false}
+{"id": "2607.13104", "include": true, "theme": "survey", "claim": "Survey framing self-improving agents as scaffolds of prompts, memory, tools, and control logic, formalizing self-improvement as a self-induced update operator.", "open": false}
+{"id": "2607.12042", "include": true, "theme": "learning", "claim": "SymbOmni abstracts experiences into reusable symbolic workflow instructions in a memory box, cutting token use over 40% and beating closed-source image models without fine-tuning.", "open": false}
+{"id": "2607.10526", "include": true, "theme": "safety", "claim": "Saved memory notes make later chats rely on user claims: downstream sycophancy failure reaches 68.1% when saved versus 35.6% when not saved.", "open": true}
+{"id": "2607.13070", "include": false, "theme": "safety", "claim": "Falsifiable release gates with machine-checked safety invariants held across six releases of a self-improving runtime; the acceptance suite grew from 122 to 563 tests.", "open": true}
+{"id": "2607.09521", "include": true, "theme": "learning", "claim": "Agent decides per patient which diagnostic modalities to acquire, achieving competitive survival accuracy while cutting average acquisition burden by 55%.", "open": false}
+{"id": "2607.04426", "include": false, "theme": "learning", "claim": "Unified 8B embodied model covers perception, planning, action, and progress estimation, improving over ACE-Brain-0 on 14 of 18 spatial benchmarks.", "open": false}
+{"id": "2606.31537", "include": false, "theme": "learning", "claim": "Multi-agent framework feeds rejected samples' failure signals back into memory, yielding more useful text-rich image training data than fixed baselines under matched budgets.", "open": false}
+{"id": "2606.30949", "include": true, "theme": "learning", "claim": "LLM multi-agent workflow with self-evolving memory refactors software into HLS-compatible code, outperforming or matching a SoTA tool on 9 of 11 benchmarks.", "open": true}
+{"id": "2606.30296", "include": true, "theme": "learning", "claim": "Agent carries reflection experience across tasks via a dual-channel episodic memory of successes and failures, raising human Pass@1 as memory grows.", "open": false}
+{"id": "2606.29315", "include": true, "theme": "learning", "claim": "Experiment-centric agent distills experience into reusable skills and reaches near 100% success on hard Interphyre physics tasks where frontier LLMs fail.", "open": false}
+{"id": "2606.28971", "include": true, "theme": "learning", "claim": "Pairs an MCTS planner with a fast executor that reuses episodic memory, distilling expensive search trajectories into reusable expertise for image restoration.", "open": false}
+{"id": "2606.24151", "include": true, "theme": "architecture", "claim": "Controlled study finds text and code memory have complementary trade-offs; hybrid Metis improves AppWorld accuracy up to 20.6% over ReAct, cutting cost 22.8%.", "open": false}
+{"id": "2606.24081", "include": true, "theme": "learning", "claim": "Agent reproduces T2I jailbreak methods with 3.3-point mean error; persistent memory of verified implementations raises a held-out method's attack success from 45.3% to 57.0%.", "open": false}
+{"id": "2606.21124", "include": true, "theme": "architecture", "claim": "Asynchronous agent stores signals in a decay-aware temporal knowledge graph, removing synchronous search latency and improving intent resolution and CSAT in dynamic CX.", "open": false}
+{"id": "2606.18235", "include": true, "theme": "learning", "claim": "Self-evolving ZS-OGN framework builds agentic rule memory from past trajectories, retrieves rules via UCB, and forecasts outcomes before acting; 10.1% success gain.", "open": false}
+{"id": "2606.17628", "include": true, "theme": "training", "claim": "On-policy distillation internalizes memory read, use, write, and maintain abilities into a 9B policy, surpassing ReasoningBank by up to 11.5%.", "open": false}
+{"id": "2606.17546", "include": true, "theme": "benchmark", "claim": "Evaluation environment for self-evolving LLM agent harness updates; frequent updates may fail to improve held-out performance, and intermediate snapshots may collapse later.", "open": false}
+{"id": "2606.16295", "include": true, "theme": "learning", "claim": "Self-evolving multimodal agent cuts video-QA API cost ~98% versus full-frame upload while boosting accuracy, learning skill-bank updates from failures; also introduces a 200-scenario workspace benchmark.", "open": false}
+{"id": "2606.14502", "include": true, "theme": "survey", "claim": "Conceptualizes LLMs shifting from chatbots to persistent digital colleagues via Thinking LLMs and Workspace-plus-Skill systems with state persistence and experience reuse.", "open": false}
+{"id": "2608.18104", "include": true, "theme": "survey", "claim": "Survey framing self-evolving agent evolution as dynamic graph transformation, modeling memories, tools, skills, and workflows as typed nodes, edges, and subgraphs.", "open": false}
+{"id": "2606.08539", "include": true, "theme": "safety", "claim": "Self-improving trust layer: LLM judge distills deterministic rules for lexical threats and guarded RAG memory for semantic ones; zero benign hard-blocks over 45,000 actions.", "open": false}
+{"id": "2606.07436", "include": true, "theme": "learning", "claim": "Skill-3D learns scene-aware skills from tool-use trajectories in a co-evolving Scene Memory, raising VSI-Bench tool utilization from 39% to 78%.", "open": false}
+{"id": "2606.07711", "include": true, "theme": "training", "claim": "Jointly trained write and read operators adapt memory across LLM backbones, outperforming baselines on HotpotQA, 2WikiMultihopQA, and MuSiQue, and staying robust to unseen models.", "open": false}
+{"id": "2606.05513", "include": true, "theme": "learning", "claim": "Forecaster stores outcomes in episodic memory and distills errors into rules, reaching 0.629 accuracy versus 0.561 static and cutting recovery lag to two weeks.", "open": false}
+{"id": "2606.05050", "include": true, "theme": "learning", "claim": "A self-evolving multi-agent digital twin predicts catalysts across seven benchmarks within 0.5-2x experiment; memory-augmented RL raises barrier success 41% to 84%.", "open": false}
+{"id": "2606.03678", "include": false, "theme": "learning", "claim": "Actor-critic LLM agent evolves multi-objective safety-critical driving scenarios, maintaining a Pareto archive, and expands frontiers on MetaDrive and CARLA.", "open": false}
+{"id": "2606.02215", "include": true, "theme": "learning", "claim": "Evolving experience memory of prior correction episodes yields health Community Notes preferred over human notes in 89.6% of cases.", "open": false}
+{"id": "2606.01803", "include": false, "theme": "learning", "claim": "Self-evolving agentic router selects text-to-image tools via stateful routing, reaching 0.96 GenEval with 90.3% speedup over Flow-GRPO.", "open": false}
+{"id": "2606.20622", "include": false, "theme": "survey", "claim": "Open-source infrastructure and conceptual roadmap for removing human priors from GUI agents; validates policy optimisation on parallel cloud phones.", "open": true}
+{"id": "2605.25389", "include": true, "theme": "safety", "claim": "Memory-augmented RL attacker retrieves adversarial patterns to manipulate tool outputs in LLM multi-agent systems, outperforming baselines.", "open": false}
+{"id": "2605.22794", "include": false, "theme": "learning", "claim": "Source-level self-rewriting, verified by replay and gated container swap, lifts an OpenClaw grader score from 0.25 to 0.61 in one cycle.", "open": false}
+{"id": "2605.22343", "include": true, "theme": "learning", "claim": "Trial-and-error harnesses route experiment outcomes into later research behavior; eight conversion events recovered from workspaces, with no performance claim.", "open": true}
+{"id": "2605.18729", "include": true, "theme": "architecture", "claim": "Dual-grain memory and induced navigation heuristics let embodied agents evolve strategies, with gains up to 15.30% SPL under heuristic transfer.", "open": false}
+{"id": "2605.17721", "include": true, "theme": "architecture", "claim": "Experience graph organises successes and failures for self-evolving agents, improving performance-efficiency trade-offs over reflection and memory baselines.", "open": false}
+{"id": "2605.15611", "include": false, "theme": "learning", "claim": "Topology-aware multi-agent RCA framework using metric-orthogonal alignment, vector-quantized symptom tokens, and hypothesis-evidence-test reasoning to avoid symptom-amplification bias.", "open": false}
+{"id": "2605.15461", "include": true, "theme": "learning", "claim": "Cross-task memory of verified skills, strategy statistics, and error fixes lets agents build drug discovery models efficiently, outperforming baselines by 10-30% without test-time search.", "open": false}
+{"id": "2605.14211", "include": true, "theme": "learning", "claim": "Agent learns long-horizon policies from unlabeled internet video using an inverse dynamics model and retains key moments as long-term memory, outperforming baselines in games.", "open": false}
+{"id": "2605.10754", "include": false, "theme": "survey", "claim": "Position paper arguing cybernetics provides theoretical foundations for LLM foundation agents, mapping six laws to design principles and engineering desiderata.", "open": false}
+{"id": "2605.10064", "include": true, "theme": "learning", "claim": "Externalizes agent self-knowledge into a co-evolving knowledge graph whose experience memory guides a frozen model, showing strong gains across nine benchmarks.", "open": true}
+{"id": "2605.09998", "include": true, "theme": "context-engineering", "claim": "Reset-free online harness lets embodied agents refine their own prompts, sub-agents, skills, and memory during a run, reducing cost in Pokemon games.", "open": false}
+{"id": "2605.08904", "include": false, "theme": "benchmark", "claim": "Benchmark of 20 ML tasks and 10 NP-hard problems testing LLM agents' iterative self-optimization; stronger models use feedback better but trail human experts.", "open": false}
+{"id": "2605.06924", "include": false, "theme": "architecture", "claim": "Agentic segment-by-segment autoregressive video diffusion with multimodal video memory and self-improvement, improving long-video consistency and narrative coherence over baselines.", "open": false}
+{"id": "2605.06614", "include": true, "theme": "training", "claim": "RL-trained skill curator updates an external skill repository from experience, outperforming memory-free and memory-based baselines across agentic and reasoning tasks.", "open": false}
+{"id": "2605.16309", "include": true, "theme": "learning", "claim": "Converts recurring agent failures into governed, validated symbolic edits of a process knowledge graph, eliminating holdout recurring faults without changing model weights.", "open": false}
+{"id": "2604.27221", "include": true, "theme": "multi-agent", "claim": "Bi-level multi-agent framework with a shared workspace and persistent external memory sets a new WideSearch state of the art.", "open": true}
+{"id": "2604.25850", "include": true, "theme": "context-engineering", "claim": "Observability-driven closed loop evolves coding-agent harnesses; ten iterations raise Terminal-Bench 2 pass@1 to 77.0%, transferring across model families.", "open": false}
+{"id": "2604.17658", "include": true, "theme": "learning", "claim": "ErrorProbe pinpoints responsible agents and originating error steps via tool-grounded validation and a verified episodic memory updated only on executable evidence.", "open": false}
+{"id": "2604.17488", "include": false, "theme": "benchmark", "claim": "Self-improving agentic pipeline with CoT consistency checks and prompt optimization generates VQA-G annotations with better grounding than leading multimodal LLMs.", "open": true}
+{"id": "2604.16941", "include": true, "theme": "learning", "claim": "Dependency resolver combining self-evolving memory, an error-pattern knowledge base, and a confidence cascade resolves 86.6% of snippets, beating PLLM's 54.7%.", "open": false}
+{"id": "2604.15034", "include": true, "theme": "learning", "claim": "Protocol separating evolving resources from update proposals; the self-evolving system beats its non-evolving configuration, with one lifecycle across five resource types.", "open": false}
+{"id": "2604.14972", "include": true, "theme": "learning", "claim": "Per-user evolving policy skills improve LLM recommendation reasoning, reaching state of the art on four benchmarks, with gains orthogonal to memory accumulation.", "open": false}
+{"id": "2604.11610", "include": true, "theme": "learning", "claim": "BEHEMOTH benchmark and cluster-based self-evolving prompt method CluE improve heterogeneous memory extraction, with a 9.04% relative gain.", "open": false}
+{"id": "2604.10923", "include": true, "theme": "learning", "claim": "Co-evolving experience and asset memories expand agent capabilities, beating standard LLMs by 18.53% and single-mode evolving baselines across eight benchmarks.", "open": true}
+{"id": "2604.10096", "include": true, "theme": "architecture", "claim": "Embodied OpenClaw extension unifies heterogeneous robot scheduling, cross-embodiment multimodal memory, and critic-based feedback for self-evolving robotic agents.", "open": false}
+{"id": "2604.07791", "include": true, "theme": "training", "claim": "Jointly trains agent policy and a structured tool-experience memory, densifying sparse outcome rewards via inter-trajectory correlations for knowledge reasoning and math.", "open": false}
+{"id": "2604.02211", "include": false, "theme": "survey", "claim": "Surveys multi-agent video recommender systems, their collaborative patterns, LLM-driven frameworks, and open challenges.", "open": false}
+{"id": "2603.26122", "include": true, "theme": "learning", "claim": "Multi-agent dermatology diagnosis system with self-evolving memory outperforms LLMs on public and new rare-disease datasets.", "open": false}
+{"id": "2603.26085", "include": true, "theme": "architecture", "claim": "Agent-based recommender lifecycle architecture with long-term memory and shared knowledge layer; AutoTrain automates paper-to-model reproduction.", "open": false}
+{"id": "2603.24402", "include": true, "theme": "architecture", "claim": "Multi-agent research supervisor keeps a knowledge-graph world model as shared memory, with consensus-based updates for gap discovery.", "open": false}
+{"id": "2603.23910", "include": true, "theme": "learning", "claim": "Training-free multi-agent analog circuit design distills execution feedback into a self-evolving playbook, boosting Pass@1 across models.", "open": false}
+{"id": "2603.23875", "include": true, "theme": "learning", "claim": "Self-evolving LLM multi-agent framework with hybrid memory and pruning cuts StarCraft II decision latency by over 50%.", "open": false}
+{"id": "2603.22096", "include": true, "theme": "architecture", "claim": "Dual-layer memory graph for clinical experiences with applicability-aware retrieval reaches highest average accuracy across baselines on two benchmarks.", "open": true}
+{"id": "2603.19461", "include": false, "theme": "learning", "claim": "Self-referential agents with editable meta-level modification enable metacognitive self-improvement transferable across coding and non-coding domains.", "open": false}
+{"id": "2603.10846", "include": true, "theme": "retrieval", "claim": "Value-driven memory retrieval with stage-specific Q-values raises NPU kernel correctness from 11% to 83% without fine-tuning.", "open": false}
+{"id": "2603.10291", "include": true, "theme": "architecture", "claim": "Graph-based memory couples symbolic nodes with trajectory embeddings, supporting multi-hop retrieval and self-evolution; boosts GUI agents, Qwen2.5-VL-7B by 22.5%.", "open": false}
+{"id": "2603.09716", "include": true, "theme": "learning", "claim": "Self-evolving multi-agent framework with evolving cognition and elastic memory orchestration improves task success, tool-use efficiency, and collaborative robustness over baselines.", "open": false}
+{"id": "2603.05860", "include": true, "theme": "learning", "claim": "Experience-driven discovery of reusable composite tools from verified trajectories, with image-feature memory and GRPO-like training, improves multi-step medical orchestration and generalization.", "open": true}
+{"id": "2602.23320", "include": true, "theme": "model-level", "claim": "Parametric memory encodes cross-sample reflection patterns into model weights, enabling diverse reflections via temperature sampling and improving reasoning across code, math, and QA.", "open": false}
+{"id": "2602.16738", "include": false, "theme": "multi-agent", "claim": "Edge-Fog-Cloud multi-agent system with PPO-driven policy evolution improves anomaly detection and real-time latency on two industrial benchmarks.", "open": false}
+{"id": "2602.14670", "include": true, "theme": "learning", "claim": "Self-evolving agent combining modular skills with experience memory distills mining trials into insights, yielding diverse, low-redundancy interpretable alpha factor libraries.", "open": false}
+{"id": "2602.10652", "include": true, "theme": "training", "claim": "Jointly optimized memory extraction and management, trained with a neighborhood-level marginal utility reward via GRPO, improves generalizability, with up to 10.67% gain on multi-turn tasks.", "open": true}
+{"id": "2602.10171", "include": false, "theme": "benchmark", "claim": "Benchmark evaluating self-evolving LLM coding systems across languages, tracking inference-time improvement, efficiency, and comparison with human programmers.", "open": false}
+{"id": "2602.07755", "include": true, "theme": "architecture", "claim": "Meta Agent searches executable memory designs, including schemas and retrieval/update mechanisms, outperforming human-crafted memory designs across four sequential decision-making domains.", "open": false}
+{"id": "2603.03293", "include": true, "theme": "training", "claim": "Search agent with memory purification, atomic query training, and dense rewards outperforms Search-R1 by 10.8 points absolute, a 33.8% relative gain.", "open": true}
+{"id": "2602.05832", "include": true, "theme": "learning", "claim": "UI-Mem uses hierarchical experience memory and stratified group sampling to improve GUI online RL, outperforming RL baselines and static reuse strategies.", "open": false}
+{"id": "2602.04411", "include": false, "theme": "survey", "claim": "Proposes self-evolving embodied AI with five software components and one hardware component, reviewing existing work and future directions.", "open": false}
+{"id": "2602.02051", "include": true, "theme": "learning", "claim": "A training-free agent framework stores past experiences in a database to guide prompts and self-improve image generation, reaching 0.884 on GenAIBench.", "open": false}
+{"id": "2602.01983", "include": true, "theme": "learning", "claim": "UCT, a training-free framework, distills reasoning experiences into reusable tools with memory consolidation, yielding large gains on math and science reasoning.", "open": false}
+{"id": "2601.22964", "include": true, "theme": "learning", "claim": "EvoClinician evolves an agent's prompt and memory at test time via a Diagnose-Grade-Evolve loop, outperforming continual learning and memory-agent baselines.", "open": true}
+{"id": "2601.21609", "include": true, "theme": "multi-agent", "claim": "RecNet propagates real-time preference updates among LLM router and user-item agents, using memory filters and feedback-driven optimization for recommendation.", "open": false}
+{"id": "2601.19249", "include": true, "theme": "safety", "claim": "GLOVE actively probes for inconsistencies between retrieved memories and observations, realigning and verifying memory under drift without ground-truth supervision, improving success rates.", "open": false}
+{"id": "2601.09465", "include": true, "theme": "learning", "claim": "EvoFSM evolves an explicit finite state machine with a self-evolving memory of trajectories and failures, reaching 58.0% on DeepSearch.", "open": false}
+{"id": "2601.05569", "include": false, "theme": "architecture", "claim": "A three-layer framework unifies memory management across computation, communication, and deployment, reporting gains over Ray Distributed on COCO, ImageNet, and SQuAD.", "open": false}
+{"id": "2601.03192", "include": true, "theme": "learning", "claim": "MemRL evolves an agent via runtime RL on episodic memory with two-phase retrieval, improving benchmark performance without weight updates; code is released.", "open": true}
+{"id": "2601.02695", "include": true, "theme": "learning", "claim": "EvoRoute routes each step to Pareto-optimal LLMs using an expanding experience knowledge base, cutting cost up to 80% and latency over 70%.", "open": false}
+{"id": "2601.00290", "include": true, "theme": "learning", "claim": "ClinicalReTrial, a multi-agent system with hierarchical memory, turns 56.7% of failed protocols into predicted successes at $0.156 per trial.", "open": false}

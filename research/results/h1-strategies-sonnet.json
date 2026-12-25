@@ -1,0 +1,3764 @@
+{
+"meta": {
+"budgets": [
+400,
+1500
+],
+"history_tokens": [
+10230,
+10009,
+9984,
+10073,
+10064
+],
+"when": "2026-12-25 04:05",
+"n": 936,
+"errors": 936
+},
+"rows": [
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('none', 0), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('full', 0), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 400), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('recent', 1500), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 400), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('summary', 1500), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 400), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger', 1500), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 400), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('search', 1500), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 400), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('recall', 'How many times will lumen try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('recall', 'Where is dune hosted?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('recall', 'How long does dune wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('update', 'What number does cobalt listen on now?', '7992'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('update', 'Who is responsible for cobalt now?', 'Oskar'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('update', 'How many times will ember try again now?', '24'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('previous', 'Before any change was made: What number does cobalt listen on (the very first value recorded)?', '4621'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Kavya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('previous', 'Before any change was made: Who is responsible for harbor (the very first value recorded)?', 'Chen'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on lumen? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('two-hop', 'How long does the service that Noor is currently responsible for wait before giving up?', '11s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('absent', 'How long does ember wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('absent', 'Who is responsible for ember?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 0, ('ledger+search', 1500), ('absent', 'Where is ember hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('none', 0), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('full', 0), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 400), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('recent', 1500), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 400), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('previous', 'Before any change was made: How many times will junip"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('previous', 'Before any change was made: What number does falcon l"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('previous', 'Before any change was made: Who is responsible for co"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('count', 'In how many sessions was there an outage on ember? Give "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('two-hop', 'How many times will the service that Noor is currently"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('two-hop', 'What number does the service that Bruno is currently r"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('summary', 1500), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 400), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger', 1500), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 400), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('search', 1500), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 400), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('recall', 'How long does garnet wait before giving up?', '88s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('recall', 'How many times will cobalt try again?', '37'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('recall', 'How many times will ember try again?', '9'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('update', 'Where is ember hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('update', 'How many times will juniper try again now?', '36'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('update', 'Where is beacon hosted now?', 'perth'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('previous', 'Before any change was made: How many times will juniper try again (the very first value recorded)?', '8'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('previous', 'Before any change was made: What number does falcon listen on (the very first value recorded)?', '7155'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('previous', 'Before any change was made: Who is responsible for cobalt (the very first value recorded)?', 'Luca'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '5'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('two-hop', 'How many times will the service that Noor is currently responsible for try again?', '23'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('two-hop', 'What number does the service that Bruno is currently responsible for listen on?', '5753'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('absent', 'Who is responsible for dune?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('absent', 'How long does dune wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 1, ('ledger+search', 1500), ('absent', 'What number does dune listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('none', 0), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('full', 0), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 400), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('recent', 1500), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 400), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('previous', 'Before any change was made: How long does harbor wait"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('previous', 'Before any change was made: What number does garnet l"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('previous', 'Before any change was made: How long does kestrel wai"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('count', 'In how many sessions was there an outage on kestrel? Giv"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('count', 'In how many sessions was there an outage on falcon? Give"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('two-hop', 'Where is the service that Luca is currently responsibl"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('two-hop', 'How many times will the service that Hana is currently"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('summary', 1500), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('previous', 'Before any change was made: How long does harbor wait b"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('previous', 'Before any change was made: What number does garnet lis"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('previous', 'Before any change was made: How long does kestrel wait "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('count', 'In how many sessions was there an outage on kestrel? Give "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('count', 'In how many sessions was there an outage on falcon? Give a"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('two-hop', 'Where is the service that Luca is currently responsible "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('two-hop', 'How many times will the service that Hana is currently r"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 400), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('previous', 'Before any change was made: How long does harbor wait "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('previous', 'Before any change was made: What number does garnet li"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('previous', 'Before any change was made: How long does kestrel wait"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('count', 'In how many sessions was there an outage on kestrel? Give"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('count', 'In how many sessions was there an outage on falcon? Give "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('two-hop', 'Where is the service that Luca is currently responsible"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('two-hop', 'How many times will the service that Hana is currently "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN')"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger', 1500), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN')"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 400), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('previous', 'Before any change was made: How long does harbor wait before giving up (the very first value recorded)?', '87s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('previous', 'Before any change was made: What number does garnet listen on (the very first value recorded)?', '6222'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('previous', 'Before any change was made: How long does kestrel wait before giving up (the very first value recorded)?', '61s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('count', 'In how many sessions was there an outage on kestrel? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('count', 'In how many sessions was there an outage on falcon? Give a number.', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('two-hop', 'Where is the service that Luca is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('two-hop', 'How many times will the service that Hana is currently responsible for try again?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('absent', 'How long does indigo wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('search', 1500), ('absent', 'How long does falcon wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('update', 'How many times will garnet try again now?', '35'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('previous', 'Before any change was made: How long does harbor"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('previous', 'Before any change was made: What number does gar"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('previous', 'Before any change was made: How long does kestre"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on kestrel"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on falcon?"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('two-hop', 'Where is the service that Luca is currently respo"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('two-hop', 'How many times will the service that Hana is curr"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('absent', 'How long does indigo wait before giving up?', 'UNK"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 400), ('absent', 'How long does falcon wait before giving up?', 'UNK"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('recall', 'Who is responsible for atlas?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('recall', 'What number does atlas listen on?', '6650'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('recall', 'How many times will harbor try again?', '16'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('update', 'What number does garnet listen on now?', '3046'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('update', 'Where is indigo hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('update', 'How many times will garnet try again now?', '35')"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('previous', 'Before any change was made: How long does harbo"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('previous', 'Before any change was made: What number does ga"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('previous', 'Before any change was made: How long does kestr"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on kestre"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on falcon"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('two-hop', 'Where is the service that Luca is currently resp"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('two-hop', 'How many times will the service that Hana is cur"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('absent', 'How long does indigo wait before giving up?', 'UN"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('absent', 'Where is falcon hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 2, ('ledger+search', 1500), ('absent', 'How long does falcon wait before giving up?', 'UN"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Imran'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '38'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('previous', 'Before any change was made: How long does cobalt wait before giving up (the very first value recorded)?', '30s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('count', 'In how many sessions was there an outage on dune? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('two-hop', 'Where is the service that Bruno is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('two-hop', 'Where is the service that Jonas is currently responsible for hosted?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('none', 0), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Imran'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '38'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('previous', 'Before any change was made: How long does cobalt wait before giving up (the very first value recorded)?', '30s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('count', 'In how many sessions was there an outage on dune? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('two-hop', 'Where is the service that Bruno is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('two-hop', 'Where is the service that Jonas is currently responsible for hosted?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('full', 0), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Imran'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '38'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('previous', 'Before any change was made: How long does cobalt wait before giving up (the very first value recorded)?', '30s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('count', 'In how many sessions was there an outage on dune? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('two-hop', 'Where is the service that Bruno is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('two-hop', 'Where is the service that Jonas is currently responsible for hosted?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 400), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Imran'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '38'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('previous', 'Before any change was made: How long does cobalt wait before giving up (the very first value recorded)?', '30s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('count', 'In how many sessions was there an outage on dune? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('two-hop', 'Where is the service that Bruno is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('two-hop', 'Where is the service that Jonas is currently responsible for hosted?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('recent', 1500), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('previous', 'Before any change was made: Who is responsible for dun"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('previous', 'Before any change was made: How many times will ember "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('previous', 'Before any change was made: How long does cobalt wait "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('count', 'In how many sessions was there an outage on dune? Give a "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('count', 'In how many sessions was there an outage on cobalt? Give "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('two-hop', 'Where is the service that Bruno is currently responsibl"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('two-hop', 'Where is the service that Jonas is currently responsibl"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 400), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('previous', 'Before any change was made: Who is responsible for du"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('previous', 'Before any change was made: How many times will ember"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('previous', 'Before any change was made: How long does cobalt wait"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('count', 'In how many sessions was there an outage on dune? Give a"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('two-hop', 'Where is the service that Bruno is currently responsib"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('two-hop', 'Where is the service that Jonas is currently responsib"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN')"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('summary', 1500), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('previous', 'Before any change was made: Who is responsible for dune"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('previous', 'Before any change was made: How many times will ember t"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('previous', 'Before any change was made: How long does cobalt wait b"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('count', 'In how many sessions was there an outage on dune? Give a n"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('two-hop', 'Where is the service that Bruno is currently responsible"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('two-hop', 'Where is the service that Jonas is currently responsible"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 400), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('previous', 'Before any change was made: Who is responsible for dun"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('previous', 'Before any change was made: How many times will ember "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('previous', 'Before any change was made: How long does cobalt wait "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('count', 'In how many sessions was there an outage on dune? Give a "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('two-hop', 'Where is the service that Bruno is currently responsibl"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('two-hop', 'Where is the service that Jonas is currently responsibl"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger', 1500), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Imran'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '38'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('previous', 'Before any change was made: How long does cobalt wait before giving up (the very first value recorded)?', '30s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('count', 'In how many sessions was there an outage on dune? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('two-hop', 'Where is the service that Bruno is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('two-hop', 'Where is the service that Jonas is currently responsible for hosted?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 400), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('previous', 'Before any change was made: Who is responsible for dune (the very first value recorded)?', 'Imran'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '38'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('previous', 'Before any change was made: How long does cobalt wait before giving up (the very first value recorded)?', '30s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('count', 'In how many sessions was there an outage on dune? Give a number.', '2'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('count', 'In how many sessions was there an outage on cobalt? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('two-hop', 'Where is the service that Bruno is currently responsible for hosted?', 'cairo'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('two-hop', 'Where is the service that Jonas is currently responsible for hosted?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('absent', 'How long does lumen wait before giving up?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('search', 1500), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('previous', 'Before any change was made: Who is responsible f"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('previous', 'Before any change was made: How many times will "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('previous', 'Before any change was made: How long does cobalt"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on dune? G"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on cobalt?"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('two-hop', 'Where is the service that Bruno is currently resp"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('two-hop', 'Where is the service that Jonas is currently resp"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('absent', 'How long does lumen wait before giving up?', 'UNKN"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 400), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('recall', 'How many times will falcon try again?', '39'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('recall', 'What number does garnet listen on?', '7847'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('recall', 'What number does indigo listen on?', '5450'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('update', 'Where is juniper hosted now?', 'quito'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('update', 'Where is falcon hosted now?', 'lima'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('update', 'How many times will lumen try again now?', '3'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('previous', 'Before any change was made: Who is responsible "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('previous', 'Before any change was made: How many times will"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('previous', 'Before any change was made: How long does cobal"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on dune? "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on cobalt"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('two-hop', 'Where is the service that Bruno is currently res"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('two-hop', 'Where is the service that Jonas is currently res"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('absent', 'Who is responsible for garnet?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('absent', 'How long does lumen wait before giving up?', 'UNK"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 3, ('ledger+search', 1500), ('absent', 'Where is cobalt hosted?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('previous', 'Before any change was made: How many times will atlas try again (the very first value recorded)?', '34'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('previous', 'Before any change was made: How long does atlas wait before giving up (the very first value recorded)?', '58s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('count', 'In how many sessions was there an outage on ember? Give a number.', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('count', 'In how many sessions was there an outage on dune? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('two-hop', 'How many times will the service that Mina is currently responsible for try again?', '10'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('none', 0), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('previous', 'Before any change was made: How many times will atlas try again (the very first value recorded)?', '34'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('previous', 'Before any change was made: How long does atlas wait before giving up (the very first value recorded)?', '58s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('count', 'In how many sessions was there an outage on ember? Give a number.', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('count', 'In how many sessions was there an outage on dune? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('two-hop', 'How many times will the service that Mina is currently responsible for try again?', '10'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('full', 0), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('previous', 'Before any change was made: How many times will atlas try again (the very first value recorded)?', '34'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('previous', 'Before any change was made: How long does atlas wait before giving up (the very first value recorded)?', '58s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('count', 'In how many sessions was there an outage on dune? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('two-hop', 'How many times will the service that Mina is currently responsible for try again?', '10'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 400), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('previous', 'Before any change was made: How many times will atlas try again (the very first value recorded)?', '34'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('previous', 'Before any change was made: How long does atlas wait before giving up (the very first value recorded)?', '58s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('count', 'In how many sessions was there an outage on dune? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('two-hop', 'How many times will the service that Mina is currently responsible for try again?', '10'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('recent', 1500), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('previous', 'Before any change was made: How many times will atlas "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('previous', 'Before any change was made: How many times will ember "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('previous', 'Before any change was made: How long does atlas wait b"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('count', 'In how many sessions was there an outage on ember? Give a"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('count', 'In how many sessions was there an outage on dune? Give a "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('two-hop', 'How many times will the service that Mina is currently "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 400), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('previous', 'Before any change was made: How many times will atlas"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('previous', 'Before any change was made: How many times will ember"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('previous', 'Before any change was made: How long does atlas wait "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('count', 'In how many sessions was there an outage on ember? Give "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('count', 'In how many sessions was there an outage on dune? Give a"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('two-hop', 'How many times will the service that Mina is currently"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('summary', 1500), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('previous', 'Before any change was made: How many times will atlas t"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('previous', 'Before any change was made: How many times will ember t"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('previous', 'Before any change was made: How long does atlas wait be"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('count', 'In how many sessions was there an outage on ember? Give a "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('count', 'In how many sessions was there an outage on dune? Give a n"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('two-hop', 'How many times will the service that Mina is currently r"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 400), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('previous', 'Before any change was made: How many times will atlas "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('previous', 'Before any change was made: How many times will ember "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('previous', 'Before any change was made: How long does atlas wait b"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('count', 'In how many sessions was there an outage on ember? Give a"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('count', 'In how many sessions was there an outage on dune? Give a "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('two-hop', 'How many times will the service that Mina is currently "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger', 1500), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('previous', 'Before any change was made: How many times will atlas try again (the very first value recorded)?', '34'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('previous', 'Before any change was made: How long does atlas wait before giving up (the very first value recorded)?', '58s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('count', 'In how many sessions was there an outage on ember? Give a number.', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('count', 'In how many sessions was there an outage on dune? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('two-hop', 'How many times will the service that Mina is currently responsible for try again?', '10'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 400), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('previous', 'Before any change was made: How many times will atlas try again (the very first value recorded)?', '34'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('previous', 'Before any change was made: How many times will ember try again (the very first value recorded)?', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('previous', 'Before any change was made: How long does atlas wait before giving up (the very first value recorded)?', '58s'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('count', 'In how many sessions was there an outage on ember? Give a number.', '4'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('count', 'In how many sessions was there an outage on dune? Give a number.', '1'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('two-hop', 'How many times will the service that Mina is currently responsible for try again?', '10'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('search', 1500), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('previous', 'Before any change was made: How many times will "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('previous', 'Before any change was made: How many times will "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('previous', 'Before any change was made: How long does atlas "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on ember? "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('count', 'In how many sessions was there an outage on dune? G"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('two-hop', 'How many times will the service that Mina is curr"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 400), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('recall', 'What number does dune listen on?', '4808'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('recall', 'How many times will garnet try again?', '12'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('recall', 'Who is responsible for juniper?', 'Priya'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('update', 'Who is responsible for ember now?', 'Bruno'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('update', 'What number does beacon listen on now?', '6681'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('update', 'How many times will ember try again now?', '29'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('previous', 'Before any change was made: How many times will"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('previous', 'Before any change was made: How many times will"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('previous', 'Before any change was made: How long does atlas"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on ember?"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('count', 'In how many sessions was there an outage on dune? "
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('two-hop', 'How many times will the service that Mina is cur"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('absent', 'What number does juniper listen on?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('absent', 'Who is responsible for harbor?', 'UNKNOWN'))"
+},
+{
+"error": "RuntimeError('stopped: usage limit')",
+"item": "('sonnet', 4, ('ledger+search', 1500), ('absent', 'Who is responsible for atlas?', 'UNKNOWN'))"
+}
+]
+}
